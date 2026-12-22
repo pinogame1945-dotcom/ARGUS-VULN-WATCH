@@ -36,6 +36,6 @@ jobs:
           fi
           git config user.name "argus-vuln-watch[bot]"
           git config user.email "argus-vuln-watch@users.noreply.github.com"
-          git add data/ledger.json index.html
+          git add data/ledger.json index.html cve
           git commit -m "vuln-watch: ledger update $(date -u +%Y-%m-%dT%H:%MZ)"
           git push

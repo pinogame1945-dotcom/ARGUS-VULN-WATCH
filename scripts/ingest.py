@@ -226,46 +226,180 @@ def fmt_jst(iso):
         return str(iso)[:16]
 
 
+CSS = """
+body{background:#10151d;color:#e8e4da;font-family:sans-serif;margin:0;
+padding:20px;line-height:1.6}
+main{max-width:860px;margin:0 auto}
+h1{font-family:serif;letter-spacing:.06em;font-size:26px;margin:0 0 4px}
+h2{font-size:17px;border-bottom:1px solid #2a3342;padding-bottom:4px;
+margin:28px 0 10px}
+.meta{color:#9aa3ad;font-size:13px}
+.card{display:block;border:1px solid #2a3342;border-radius:10px;
+padding:12px 14px;margin:10px 0;color:inherit;text-decoration:none;
+background:#151c26}
+.card:hover{border-color:#4a5a70}
+.cve{font-weight:bold;font-size:16px}
+.badge{background:#8f1d22;color:#fff;border-radius:4px;padding:1px 6px;
+font-size:12px;margin-left:8px;vertical-align:2px}
+.prod{color:#cfd6df;margin:2px 0}
+.sub{color:#9aa3ad;font-size:13px}
+.crit{color:#ff7b72;font-weight:bold}.high{color:#ffa657;font-weight:bold}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border-bottom:1px solid #2a3342;padding:6px 8px;text-align:left;
+vertical-align:top;overflow-wrap:anywhere}
+th{color:#9aa3ad;font-weight:normal;width:34%}
+a{color:#7db3e8}
+footer{color:#9aa3ad;font-size:12px;margin-top:32px}
+.desc{white-space:pre-wrap}
+"""
+
+LICENCE = ("CVE data: Copyright &copy; The MITRE Corporation. CVE is a "
+           "registered trademark of The MITRE Corporation. Used under the "
+           "CVE Program Terms of Use, which grant a perpetual, worldwide, "
+           "non-exclusive, no-charge, royalty-free, irrevocable copyright "
+           "licence to reproduce, prepare derivative works of, publicly "
+           "display, publicly perform, sublicense, and distribute CVE, "
+           "provided MITRE's copyright designation and this licence are "
+           "reproduced in any copy.")
+
+
+def cvss_label(it):
+    cvss = it.get("cvss") or {}
+    if cvss.get("score") is None:
+        return "CVSS -"
+    cls = ("crit" if cvss["score"] >= 9 else
+           "high" if cvss["score"] >= 7 else "")
+    return (f"<span class='{cls}'>CVSS {cvss['score']} "
+            f"{html.escape(str(cvss.get('severity') or ''))}</span>")
+
+
 def render_index(ledger):
-    rows = []
+    cards = []
     for it in ledger["items"]:
-        cvss = it.get("cvss") or {}
-        score = cvss.get("score")
-        sev = html.escape(str(cvss.get("severity") or ""))
-        kev = '<span class="kev">KEV</span>' if it.get("kev") else ""
+        kev = "<span class='badge'>KEV</span>" if it.get("kev") else ""
         products = html.escape(", ".join(it.get("products", [])[:3]) or "-")
         cwe = html.escape(", ".join(it.get("cwe_ids", [])) or "-")
-        rows.append(
-            "<tr>"
-            f"<td class='cve'>{html.escape(it['cve_id'])}{kev}</td>"
-            f"<td>{html.escape(it['vendor'])}</td>"
-            f"<td>{products}</td><td>{cwe}</td>"
-            f"<td class='num'>{score if score is not None else '-'} {sev}</td>"
-            f"<td class='num'>{fmt_jst(it.get('date_published'))}</td>"
-            f"<td class='num'>{fmt_jst(it.get('first_seen_at'))}</td>"
-            "</tr>")
-    updated = html.escape(str(ledger.get("updated_at") or "-"))
+        cards.append(
+            f"<a class='card' href='cve/{it['cve_id']}.html'>"
+            f"<span class='cve'>{html.escape(it['cve_id'])}</span>{kev}"
+            f"<div class='prod'>{html.escape(it.get('vendor') or '-')} / "
+            f"{products}</div>"
+            f"<div class='sub'>{cvss_label(it)} ・ {cwe} ・ "
+            f"CVE公開 {fmt_jst(it.get('date_published'))} ・ "
+            f"ARGUS検知 {fmt_jst(it.get('first_seen_at'))} (JST)</div></a>")
     return f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ARGUS VULN WATCH — 脆弱性速報台帳（試作）</title>
-<style>
-body{{background:#10151d;color:#e8e4da;font-family:sans-serif;margin:0;padding:24px}}
-h1{{font-family:serif;letter-spacing:.08em}} .meta{{color:#9aa3ad;font-size:14px}}
-table{{border-collapse:collapse;width:100%;margin-top:16px;font-size:14px;table-layout:fixed}}
-td{{overflow-wrap:anywhere}} footer{{color:#9aa3ad;font-size:12px;margin-top:24px}}
-th,td{{border-bottom:1px solid #2a3342;padding:8px;text-align:left;vertical-align:top}}
-.cve{{font-family:monospace;white-space:nowrap}} .num{{white-space:nowrap}}
-.kev{{background:#8c2b2b;color:#fff;border-radius:3px;padding:1px 5px;margin-left:6px;font-size:11px}}
-.wrap{{overflow-x:auto}}
-</style></head><body>
+<style>{CSS}</style></head><body><main>
 <h1>ARGUS VULN WATCH</h1>
-<p class="meta">主要ベンダー厳選・脆弱性速報台帳（最小構成の試作）／掲載 {ledger['count']} 件／台帳更新 {updated} (UTC)／時刻はJST表示／出典 CVEProject/cvelistV5</p>
-<div class="wrap"><table><thead><tr><th>CVE</th><th>ベンダー</th><th>製品</th><th>CWE</th><th>CVSS</th><th>CVE公開</th><th>ARGUS検知</th></tr></thead>
-<tbody>{''.join(rows)}</tbody></table></div>
-<footer>CVE data: Copyright &copy; The MITRE Corporation. CVE is a registered trademark of The MITRE Corporation. Used under the CVE Program Terms of Use, which grant a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright licence to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute CVE, provided MITRE's copyright designation and this licence are reproduced in any copy.</footer>
-</body></html>
+<p class="meta">主要ベンダー厳選・脆弱性速報台帳（試作）／掲載 {ledger['count']} 件／台帳更新 {html.escape(str(ledger.get('updated_at')))} (UTC)／出典 CVEProject/cvelistV5</p>
+{''.join(cards)}
+<footer>{LICENCE}</footer>
+</main></body></html>
 """
+
+
+def esc(v):
+    return html.escape(str(v)) if v not in (None, "") else "-"
+
+
+def version_label(v):
+    parts = []
+    if v.get("version"):
+        parts.append(str(v["version"]))
+    if v.get("lessThan"):
+        parts.append(f"&lt; {v['lessThan']}")
+    if v.get("lessThanOrEqual"):
+        parts.append(f"&le; {v['lessThanOrEqual']}")
+    label = " ".join(parts) or "-"
+    if v.get("status"):
+        label += f"（{v['status']}）"
+    return label
+
+
+def render_detail(it):
+    kev = "<span class='badge'>KEV</span>" if it.get("kev") else ""
+    rows = [
+        ("ベンダー", esc(it.get("vendor"))),
+        ("製品", esc(", ".join(it.get("products", [])))),
+        ("CVSS", cvss_label(it) + (
+            f"<br><span class='sub'>{esc((it.get('cvss') or {}).get('vector'))}</span>"
+            if it.get("cvss") else "")),
+        ("CWE", esc(", ".join(it.get("cwe_ids", [])))),
+        ("採番CNA", esc(it.get("assigner"))),
+        ("CVE公開", f"{fmt_jst(it.get('date_published'))} JST"
+         f"（{esc(it.get('date_published'))}）"),
+        ("CVE更新", f"{fmt_jst(it.get('date_updated'))} JST"),
+        ("ARGUS検知", f"{fmt_jst(it.get('first_seen_at'))} JST"),
+    ]
+    if it.get("kev"):
+        rows.append(("KEV追加日", esc(it["kev"].get("date_added"))))
+    if it.get("ssvc"):
+        opts = it["ssvc"].get("options") or {}
+        rows.append(("SSVC（CISA判定）", esc(
+            " / ".join(f"{k}: {v}" for k, v in opts.items()))))
+    table = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in rows)
+
+    desc = ""
+    for d in it.get("descriptions", []):
+        desc += (f"<p class='desc'>{esc(d.get('value'))}</p>"
+                 f"<p class='sub'>（{esc(d.get('lang'))}・CVEレコード原文）</p>")
+
+    affected_rows = []
+    for a in it.get("affected", []):
+        vers = "<br>".join(version_label(v)
+                            for v in a.get("versions", []) or []) or "-"
+        affected_rows.append(
+            f"<tr><td>{esc(a.get('vendor'))}</td>"
+            f"<td>{esc(a.get('product'))}</td><td>{vers}</td></tr>")
+    affected = ("<table><tr><th>ベンダー</th><th>製品</th>"
+                "<th>バージョン</th></tr>"
+                + "".join(affected_rows) + "</table>") if affected_rows else "<p>-</p>"
+
+    def text_block(title, entries):
+        if not entries:
+            return ""
+        body = "".join(f"<p class='desc'>{esc(e.get('value'))}</p>"
+                       for e in entries)
+        return f"<h2>{title}</h2>{body}"
+
+    refs = "".join(
+        f"<li><a href='{html.escape(r['url'], quote=True)}'>"
+        f"{esc(r.get('name') or r['url'])}</a>"
+        + (f" <span class='sub'>[{esc(', '.join(r.get('tags', [])))}]</span>"
+           if r.get("tags") else "") + "</li>"
+        for r in it.get("references", []))
+
+    return f"""<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(it['cve_id'])} — ARGUS VULN WATCH</title>
+<style>{CSS}</style></head><body><main>
+<p class="sub"><a href="../index.html">← 一覧へ戻る</a></p>
+<h1>{esc(it['cve_id'])}{kev}</h1>
+<table>{table}</table>
+<h2>説明</h2>{desc or '<p>-</p>'}
+<h2>影響範囲</h2>{affected}
+{text_block('対策', it.get('solutions', []))}
+{text_block('回避策', it.get('workarounds', []))}
+<h2>参考リンク</h2><ul>{refs or '<li>-</li>'}</ul>
+<p class="sub">原典: <a href="{html.escape(it.get('source_url') or '', quote=True)}">cvelistV5 レコード</a></p>
+<footer>{LICENCE}</footer>
+</main></body></html>
+"""
+
+
+def write_outputs(ledger):
+    with open(LEDGER_PATH, "w", encoding="utf-8") as f:
+        json.dump(ledger, f, ensure_ascii=False, indent=1)
+        f.write(chr(10))
+    with open(INDEX_PATH, "w", encoding="utf-8") as f:
+        f.write(render_index(ledger))
+    os.makedirs("cve", exist_ok=True)
+    for it in ledger["items"]:
+        with open(f"cve/{it['cve_id']}.html", "w", encoding="utf-8") as f:
+            f.write(render_detail(it))
 
 
 def main():
@@ -309,11 +443,7 @@ def main():
             reverse=True)
         ledger["count"] = len(ledger["items"])
         ledger["updated_at"] = seen_at
-        with open(LEDGER_PATH, "w", encoding="utf-8") as f:
-            json.dump(ledger, f, ensure_ascii=False, indent=1)
-            f.write("\n")
-        with open(INDEX_PATH, "w", encoding="utf-8") as f:
-            f.write(render_index(ledger))
+        write_outputs(ledger)
         print(f"backfilled {done}/{len(urls)} items")
         return 0
 
@@ -376,11 +506,7 @@ def main():
     else:
         print(f"checkpoint held: {failures} fetch failures", file=sys.stderr)
     os.makedirs(os.path.dirname(LEDGER_PATH), exist_ok=True)
-    with open(LEDGER_PATH, "w", encoding="utf-8") as f:
-        json.dump(ledger, f, ensure_ascii=False, indent=1)
-        f.write("\n")
-    with open(INDEX_PATH, "w", encoding="utf-8") as f:
-        f.write(render_index(ledger))
+    write_outputs(ledger)
     print(f"ledger updated: {ledger['count']} items")
     return 0
 
