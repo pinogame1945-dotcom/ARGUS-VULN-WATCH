@@ -1,8 +1,8 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T21:32:05Z",
- "checkpoint_fetch_time": "2026-12-22T21:23:37.198Z",
- "count": 1415,
+ "updated_at": "2026-12-22T21:46:51Z",
+ "checkpoint_fetch_time": "2026-12-22T21:41:35.392Z",
+ "count": 1418,
  "items": [
   {
    "cve_id": "CVE-2026-145449",
@@ -139,7 +139,7 @@
    "assigner": "apple",
    "date_reserved": "2026-12-04T21:20:14.124Z",
    "date_published": "2026-12-21T20:46:03.450Z",
-   "date_updated": "2026-12-22T18:43:11.841Z",
+   "date_updated": "2026-12-22T21:36:43.341Z",
    "title": null,
    "descriptions": [
     {
@@ -205,8 +205,8 @@
       "other": {
        "type": "ssvc",
        "content": {
+        "timestamp": "2026-12-22T18:42:04.894766Z",
         "id": "CVE-2026-145459",
-        "role": "CISA Coordinator",
         "options": [
          {
           "Exploitation": "active"
@@ -218,8 +218,20 @@
           "Technical Impact": "total"
          }
         ],
-        "version": "2.0.3",
-        "timestamp": "2026-12-22T18:42:04.894766Z"
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     }
+    },
+    {
+     "provider": "CISA-ADP",
+     "metric": {
+      "other": {
+       "type": "kev",
+       "content": {
+        "dateAdded": "2026-12-22",
+        "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145459"
        }
       }
      }
@@ -232,7 +244,10 @@
    "timeline": [],
    "exploits_present": false,
    "credit_types": [],
-   "kev": null,
+   "kev": {
+    "date_added": "2026-12-22",
+    "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145459"
+   },
    "ssvc": {
     "timestamp": "2026-12-22T18:42:04.894766Z",
     "options": {
@@ -257,7 +272,7 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145459.json",
    "first_seen_at": "2026-12-22T13:49:10Z",
-   "last_seen_at": "2026-12-22T19:02:14Z"
+   "last_seen_at": "2026-12-22T21:46:51Z"
   },
   {
    "cve_id": "CVE-2026-145443",
@@ -9633,6 +9648,444 @@
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/112xxx/CVE-2026-112578.json",
    "first_seen_at": "2026-12-22T21:32:05Z",
    "last_seen_at": "2026-12-22T21:32:05Z"
+  },
+  {
+   "cve_id": "CVE-2026-112445",
+   "state": "PUBLISHED",
+   "vendor_id": "apple",
+   "vendor": "Apple",
+   "products": [
+    "macOS"
+   ],
+   "assigner": "apple",
+   "date_reserved": "2026-10-19T17:05:21.834Z",
+   "date_published": "2026-12-14T21:21:20.633Z",
+   "date_updated": "2026-12-22T21:24:52.481Z",
+   "title": null,
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "A permissions issue was addressed with additional restrictions. This issue is fixed in macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "Apple",
+     "product": "macOS",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThan": "15.8.4",
+       "versionType": "custom"
+      },
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThan": "26.7.4",
+       "versionType": "custom"
+      },
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThan": "27.2",
+       "versionType": "custom"
+      }
+     ]
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "An app may be able to gain root privileges"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [],
+   "cvss": {
+    "score": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "CISA-ADP",
+     "metric": {
+      "other": {
+       "type": "ssvc",
+       "content": {
+        "id": "CVE-2026-112445",
+        "role": "CISA Coordinator",
+        "options": [
+         {
+          "Exploitation": "none"
+         },
+         {
+          "Automatable": "no"
+         },
+         {
+          "Technical Impact": "total"
+         }
+        ],
+        "version": "2.0.3",
+        "timestamp": "2026-12-16T04:55:39.288038Z"
+       }
+      }
+     }
+    },
+    {
+     "provider": "CISA-ADP",
+     "metric": {
+      "cvssV3_1": {
+       "scope": "UNCHANGED",
+       "version": "3.1",
+       "baseScore": 7.8,
+       "attackVector": "LOCAL",
+       "baseSeverity": "HIGH",
+       "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+       "integrityImpact": "HIGH",
+       "userInteraction": "NONE",
+       "attackComplexity": "LOW",
+       "availabilityImpact": "HIGH",
+       "privilegesRequired": "LOW",
+       "confidentialityImpact": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [],
+   "exploits_present": false,
+   "credit_types": [],
+   "kev": null,
+   "ssvc": {
+    "timestamp": "2026-12-16T04:55:39.288038Z",
+    "options": {
+     "Exploitation": "none",
+     "Automatable": "no",
+     "Technical Impact": "total"
+    }
+   },
+   "references": [
+    {
+     "url": "https://support.apple.com/en-us/149521",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://support.apple.com/en-us/150144",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://support.apple.com/en-us/150145",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/112xxx/CVE-2026-112445.json",
+   "first_seen_at": "2026-12-22T21:46:51Z",
+   "last_seen_at": "2026-12-22T21:46:51Z"
+  },
+  {
+   "cve_id": "CVE-2026-112439",
+   "state": "PUBLISHED",
+   "vendor_id": "apple",
+   "vendor": "Apple",
+   "products": [
+    "macOS"
+   ],
+   "assigner": "apple",
+   "date_reserved": "2026-10-19T17:05:21.834Z",
+   "date_published": "2026-12-14T21:21:20.327Z",
+   "date_updated": "2026-12-22T21:24:52.650Z",
+   "title": null,
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "This issue was addressed with improved checks. This issue is fixed in macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "Apple",
+     "product": "macOS",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThan": "15.8.4",
+       "versionType": "custom"
+      },
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThan": "26.7.4",
+       "versionType": "custom"
+      },
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThan": "27.2",
+       "versionType": "custom"
+      }
+     ]
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "An app may be able to gain root privileges"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [],
+   "cvss": {
+    "score": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "CISA-ADP",
+     "metric": {
+      "other": {
+       "type": "ssvc",
+       "content": {
+        "id": "CVE-2026-112439",
+        "role": "CISA Coordinator",
+        "options": [
+         {
+          "Exploitation": "none"
+         },
+         {
+          "Automatable": "no"
+         },
+         {
+          "Technical Impact": "total"
+         }
+        ],
+        "version": "2.0.3",
+        "timestamp": "2026-12-16T04:55:27.899797Z"
+       }
+      }
+     }
+    },
+    {
+     "provider": "CISA-ADP",
+     "metric": {
+      "cvssV3_1": {
+       "scope": "UNCHANGED",
+       "version": "3.1",
+       "baseScore": 7.8,
+       "attackVector": "LOCAL",
+       "baseSeverity": "HIGH",
+       "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+       "integrityImpact": "HIGH",
+       "userInteraction": "NONE",
+       "attackComplexity": "LOW",
+       "availabilityImpact": "HIGH",
+       "privilegesRequired": "LOW",
+       "confidentialityImpact": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [],
+   "exploits_present": false,
+   "credit_types": [],
+   "kev": null,
+   "ssvc": {
+    "timestamp": "2026-12-16T04:55:27.899797Z",
+    "options": {
+     "Exploitation": "none",
+     "Automatable": "no",
+     "Technical Impact": "total"
+    }
+   },
+   "references": [
+    {
+     "url": "https://support.apple.com/en-us/149521",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://support.apple.com/en-us/150144",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://support.apple.com/en-us/150145",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/112xxx/CVE-2026-112439.json",
+   "first_seen_at": "2026-12-22T21:46:51Z",
+   "last_seen_at": "2026-12-22T21:46:51Z"
+  },
+  {
+   "cve_id": "CVE-2026-112431",
+   "state": "PUBLISHED",
+   "vendor_id": "apple",
+   "vendor": "Apple",
+   "products": [
+    "macOS"
+   ],
+   "assigner": "apple",
+   "date_reserved": "2026-10-19T17:05:21.833Z",
+   "date_published": "2026-12-14T21:21:20.001Z",
+   "date_updated": "2026-12-22T21:24:52.841Z",
+   "title": null,
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "An authorization issue was addressed with improved state management. This issue is fixed in macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "Apple",
+     "product": "macOS",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThan": "15.8.4",
+       "versionType": "custom"
+      },
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThan": "26.7.4",
+       "versionType": "custom"
+      },
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThan": "27.2",
+       "versionType": "custom"
+      }
+     ]
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "An app may be able to gain root privileges"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [],
+   "cvss": {
+    "score": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "CISA-ADP",
+     "metric": {
+      "other": {
+       "type": "ssvc",
+       "content": {
+        "id": "CVE-2026-112431",
+        "role": "CISA Coordinator",
+        "options": [
+         {
+          "Exploitation": "none"
+         },
+         {
+          "Automatable": "no"
+         },
+         {
+          "Technical Impact": "total"
+         }
+        ],
+        "version": "2.0.3",
+        "timestamp": "2026-12-16T04:55:44.233980Z"
+       }
+      }
+     }
+    },
+    {
+     "provider": "CISA-ADP",
+     "metric": {
+      "cvssV3_1": {
+       "scope": "UNCHANGED",
+       "version": "3.1",
+       "baseScore": 7.8,
+       "attackVector": "LOCAL",
+       "baseSeverity": "HIGH",
+       "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+       "integrityImpact": "HIGH",
+       "userInteraction": "NONE",
+       "attackComplexity": "LOW",
+       "availabilityImpact": "HIGH",
+       "privilegesRequired": "LOW",
+       "confidentialityImpact": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [],
+   "exploits_present": false,
+   "credit_types": [],
+   "kev": null,
+   "ssvc": {
+    "timestamp": "2026-12-16T04:55:44.233980Z",
+    "options": {
+     "Exploitation": "none",
+     "Automatable": "no",
+     "Technical Impact": "total"
+    }
+   },
+   "references": [
+    {
+     "url": "https://support.apple.com/en-us/149521",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://support.apple.com/en-us/150144",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://support.apple.com/en-us/150145",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/112xxx/CVE-2026-112431.json",
+   "first_seen_at": "2026-12-22T21:46:51Z",
+   "last_seen_at": "2026-12-22T21:46:51Z"
   },
   {
    "cve_id": "CVE-2026-139933",
