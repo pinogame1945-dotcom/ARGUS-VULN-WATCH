@@ -1,8 +1,8 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T14:31:31Z",
- "checkpoint_fetch_time": "2026-12-22T14:28:59.909Z",
- "count": 34,
+ "updated_at": "2026-12-22T14:46:58Z",
+ "checkpoint_fetch_time": "2026-12-22T14:40:09.428Z",
+ "count": 35,
  "items": [
   {
    "cve_id": "CVE-2026-145449",
@@ -1244,6 +1244,184 @@
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132413.json",
    "first_seen_at": "2026-12-22T14:17:43Z",
    "last_seen_at": "2026-12-22T14:17:43Z"
+  },
+  {
+   "cve_id": "CVE-2026-132411",
+   "state": "PUBLISHED",
+   "vendor_id": "apple",
+   "vendor": "Apple",
+   "products": [
+    "Safari",
+    "iOS and iPadOS",
+    "macOS",
+    "visionOS"
+   ],
+   "assigner": "apple",
+   "date_reserved": "2026-11-18T17:22:45.848Z",
+   "date_published": "2026-12-14T21:21:48.272Z",
+   "date_updated": "2026-12-22T14:30:16.906Z",
+   "title": null,
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "A type confusion issue was addressed with improved state handling. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to unexpected behavior."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "Apple",
+     "product": "Safari",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThan": "27.3",
+       "versionType": "custom"
+      }
+     ]
+    },
+    {
+     "vendor": "Apple",
+     "product": "iOS and iPadOS",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThan": "27.3",
+       "versionType": "custom"
+      }
+     ]
+    },
+    {
+     "vendor": "Apple",
+     "product": "macOS",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThan": "27.3",
+       "versionType": "custom"
+      }
+     ]
+    },
+    {
+     "vendor": "Apple",
+     "product": "visionOS",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThan": "27.3",
+       "versionType": "custom"
+      }
+     ]
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "Processing maliciously crafted web content may lead to unexpected behavior"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [],
+   "cvss": {
+    "score": 6.3,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:L",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "CISA-ADP",
+     "metric": {
+      "cvssV3_1": {
+       "scope": "UNCHANGED",
+       "version": "3.1",
+       "baseScore": 6.3,
+       "attackVector": "NETWORK",
+       "baseSeverity": "MEDIUM",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:L",
+       "integrityImpact": "LOW",
+       "userInteraction": "REQUIRED",
+       "attackComplexity": "LOW",
+       "availabilityImpact": "LOW",
+       "privilegesRequired": "NONE",
+       "confidentialityImpact": "LOW"
+      }
+     }
+    },
+    {
+     "provider": "CISA-ADP",
+     "metric": {
+      "other": {
+       "type": "ssvc",
+       "content": {
+        "timestamp": "2026-12-22T14:30:01.060339Z",
+        "id": "CVE-2026-132411",
+        "options": [
+         {
+          "Exploitation": "none"
+         },
+         {
+          "Automatable": "no"
+         },
+         {
+          "Technical Impact": "partial"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [],
+   "exploits_present": false,
+   "credit_types": [],
+   "kev": null,
+   "ssvc": {
+    "timestamp": "2026-12-22T14:30:01.060339Z",
+    "options": {
+     "Exploitation": "none",
+     "Automatable": "no",
+     "Technical Impact": "partial"
+    }
+   },
+   "references": [
+    {
+     "url": "https://support.apple.com/en-us/150141",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://support.apple.com/en-us/150143",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://support.apple.com/en-us/150148",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://support.apple.com/en-us/150149",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132411.json",
+   "first_seen_at": "2026-12-22T14:46:58Z",
+   "last_seen_at": "2026-12-22T14:46:58Z"
   },
   {
    "cve_id": "CVE-2026-132387",
