@@ -40,7 +40,7 @@ jobs:
           EOF
       - name: Commit ledger if changed
         run: |
-          if [ -z "$(git status --porcelain)" ]; then
+          if [ -z "$(git status --porcelain -- data/ledger.json index.html cve)" ]; then
             echo "no change"
             exit 0
           fi

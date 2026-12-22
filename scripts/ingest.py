@@ -273,6 +273,132 @@ def cvss_label(it):
             f"{html.escape(str(cvss.get('severity') or ''))}</span>")
 
 
+CWE_JA = {
+    "CWE-22": "パストラバーサル", "CWE-26": "パストラバーサル",
+    "CWE-41": "パスの不適切な制限", "CWE-125": "境界外読み取り",
+    "CWE-190": "整数オーバーフロー", "CWE-290": "認証回避",
+    "CWE-346": "オリジン検証エラー", "CWE-502": "信頼できないデータのデシリアライゼーション",
+    "CWE-798": "ハードコードされた認証情報", "CWE-918": "SSRF（サーバーサイドリクエストフォージェリ）",
+    "CWE-1390": "弱い認証",
+}
+CWE_JA.update({
+    "CWE-20": "入力検証の不備", "CWE-78": "OSコマンドインジェクション",
+    "CWE-79": "クロスサイトスクリプティング（XSS）", "CWE-89": "SQLインジェクション",
+    "CWE-94": "コードインジェクション", "CWE-119": "メモリバッファ操作の不備",
+    "CWE-120": "バッファオーバーフロー", "CWE-121": "スタックベースのバッファオーバーフロー",
+    "CWE-122": "ヒープベースのバッファオーバーフロー", "CWE-191": "整数アンダーフロー",
+    "CWE-200": "情報漏えい", "CWE-269": "不適切な権限管理",
+    "CWE-284": "不適切なアクセス制御", "CWE-287": "不適切な認証",
+    "CWE-306": "認証の欠落", "CWE-311": "機密データの暗号化欠落",
+    "CWE-319": "平文による機密情報の送信", "CWE-352": "クロスサイトリクエストフォージェリ（CSRF）",
+    "CWE-362": "競合状態", "CWE-400": "リソース枯渇",
+    "CWE-415": "二重解放", "CWE-416": "解放済みメモリの使用（Use After Free）",
+    "CWE-434": "危険なファイルアップロード", "CWE-476": "NULLポインタ参照",
+    "CWE-522": "認証情報の不十分な保護", "CWE-611": "XML外部実体参照（XXE）",
+    "CWE-617": "到達可能なアサーション", "CWE-732": "不適切な権限設定",
+    "CWE-787": "境界外書き込み", "CWE-843": "型の混同",
+    "CWE-862": "認可の欠落", "CWE-863": "不正確な認可",
+    "CWE-918": "SSRF（サーバーサイドリクエストフォージェリ）",
+})
+
+
+# Fallback phrase dictionary for records without CWE (Apple/Ivanti etc.).
+# Order matters: specific impact phrases first.
+PHRASES = [
+    (r"arbitrary code execution|remote code execution", "任意コード実行につながるおそれ"),
+    (r"privilege escalation|elevat\w+ privilege", "権限昇格につながるおそれ"),
+    (r"authentication bypass|bypass\w* authentication", "認証回避につながるおそれ"),
+    (r"out-of-bounds (read|write)", "境界外アクセス"),
+    (r"information disclosure|disclos\w+ (sensitive )?information", "情報漏えいにつながるおそれ"),
+    (r"denial of service|unexpected app termination|crash", "サービス停止・異常終了につながるおそれ"),
+    (r"sql injection", "SQLインジェクション"),
+    (r"cross-site scripting|\bxss\b", "クロスサイトスクリプティング（XSS）"),
+    (r"buffer overflow", "バッファオーバーフロー"),
+    (r"improper (input )?validation", "入力検証の不備"),
+    (r"hard-?coded (credential|password)", "ハードコードされた認証情報"),
+    (r"certificate validation", "証明書検証の不備"),
+    (r"authorization bypass", "認可回避"),
+    (r"external xml entity|\bxxe\b", "XML外部実体参照（XXE）"),
+    (r"memory corruption", "メモリ破壊"),
+    (r"incorrect file permissions", "ファイル権限の設定不備"),
+    (r"escalate (their|his|her) privileges|execute arbitrary code", "権限昇格・任意コード実行につながるおそれ"),
+]
+AV = {"N": "ネットワーク経由", "A": "隣接ネットワーク経由", "L": "ローカルアクセス", "P": "物理アクセス"}
+AC = {"L": "攻撃条件は容易", "H": "攻撃条件は複雑"}
+PR = {"N": "認証不要", "L": "低権限の認証が必要", "H": "高権限の認証が必要"}
+UI = {"N": "利用者操作不要", "R": "利用者操作が必要"}
+IMP = {"H": "高い", "L": "低い", "N": "なし"}
+SEV = {"CRITICAL": "緊急", "HIGH": "高", "MEDIUM": "中", "LOW": "低", "NONE": "なし"}
+
+def cvss_sentence(cvss):
+    if not cvss or not cvss.get("vector"):
+        return "CVSS評価は未付与"
+    parts = dict(p.split(":", 1) for p in cvss["vector"].split("/")[1:] if ":" in p)
+    bits = [AV.get(parts.get("AV"), ""), AC.get(parts.get("AC"), ""),
+            PR.get(parts.get("PR"), ""), UI.get(parts.get("UI"), "")]
+    bits = [b for b in bits if b]
+    impacts = []
+    for key, label in (("C", "機密性"), ("I", "完全性"), ("A", "可用性")):
+        if parts.get(key) in ("H", "L"):
+            impacts.append(f"{label}への影響は{IMP[parts[key]]}")
+    s = "・".join(bits)
+    if impacts:
+        s += "で、" + "、".join(impacts)
+    return f"{s}。CVSS {cvss['score']}（{SEV.get(cvss.get('severity'), cvss.get('severity') or '')}）"
+
+def version_phrase(item):
+    ranges = []
+    for a in item.get("affected") or []:
+        for v in a.get("versions") or []:
+            if v.get("status") != "affected":
+                continue
+            lo, lt, lte = v.get("version"), v.get("lessThan"), v.get("lessThanOrEqual")
+            if lt and lo not in (None, "0", "unspecified", "-") and lo != lt:
+                ranges.append(f"{lo}〜{lt}未満")
+            elif lt:
+                ranges.append(f"{lt}未満")
+            elif lte and lo:
+                ranges.append(f"{lo}〜{lte}")
+            elif lo not in (None, "unspecified", "-"):
+                ranges.append(str(lo))
+    ranges = list(dict.fromkeys(ranges))
+    if not ranges:
+        return ""
+    shown = "、".join(ranges[:3]) + ("など" if len(ranges) > 3 else "")
+    return f"影響バージョンは{shown}"
+
+def type_phrase(item):
+    cwes = item.get("cwe_ids") or []
+    named = [f"{CWE_JA[c]}（{c}）" if c in CWE_JA else c for c in cwes]
+    if named:
+        return "、".join(named) + "の脆弱性", "cwe"
+    text = " ".join(d.get("value", "") for d in item.get("descriptions") or []).lower()
+    for pat, ja in PHRASES:
+        if re.search(pat, text):
+            return ja, "phrase"
+    return "詳細は原文参照", "none"
+
+def template_summary_ja(item):
+    products = item.get("products") or [item.get("vendor", "")]
+    prod = "、".join(products[:3]) + ("など" if len(products) > 3 else "")
+    typ, src = type_phrase(item)
+    sentences = [f"{item.get('vendor','')} {prod}における{typ}。"]
+    vp = version_phrase(item)
+    if vp:
+        sentences.append(vp + "。")
+    sentences.append(cvss_sentence(item.get("cvss")) + "。")
+    ssvc = (item.get("ssvc") or {}).get("options") or {}
+    if item.get("kev"):
+        sentences.append("CISA KEV掲載済み（悪用確認済み）。")
+    elif ssvc.get("Exploitation") == "active":
+        sentences.append("CISA判定では悪用中。")
+    elif ssvc.get("Exploitation") == "poc":
+        sentences.append("CISA判定ではPoC公開段階。")
+    if ssvc.get("Automatable") == "yes":
+        sentences.append("自動化可能な攻撃と判定されている。")
+    return "".join(sentences)
+
+
 def render_index(ledger):
     cards = []
     for it in ledger["items"]:
@@ -351,7 +477,9 @@ def render_detail(it):
     if it.get("summary_ja"):
         summary_block = f"<p class='desc'>{esc(it['summary_ja'])}</p>"
     else:
-        summary_block = "<p class='sub'>日本語要約は巡回で追加予定だよぉ。</p>"
+        summary_block = (f"<p class='desc'>{esc(template_summary_ja(it))}</p>"
+                         "<p class='sub'>構造化情報からの機械生成概要だよぉ。"
+                         "警戒分は巡回で日本語要約に置き換わるねぇ。</p>")
     desc = ""
     for d in it.get("descriptions", []):
         desc += (f"<p class='desc'>{esc(d.get('value'))}</p>"
