@@ -1,0 +1,659 @@
+{
+ "version": 1,
+ "updated_at": "2026-12-22T13:49:10Z",
+ "checkpoint_fetch_time": "2026-12-22T13:38:59.751Z",
+ "count": 24,
+ "items": [
+  {
+   "cve_id": "CVE-2026-145449",
+   "state": "PUBLISHED",
+   "vendor_id": "apple",
+   "vendor": "Apple",
+   "products": [
+    "macOS"
+   ],
+   "assigner": "apple",
+   "date_published": "2026-12-21T21:46:21.240Z",
+   "date_updated": "2026-12-21T21:46:21.240Z",
+   "cvss": null,
+   "kev": null,
+   "references": [
+    "https://support.apple.com/en-us/150145"
+   ],
+   "first_seen_at": "2026-12-22T13:49:10Z",
+   "last_seen_at": "2026-12-22T13:49:10Z"
+  },
+  {
+   "cve_id": "CVE-2026-145459",
+   "state": "PUBLISHED",
+   "vendor_id": "apple",
+   "vendor": "Apple",
+   "products": [
+    "iOS and iPadOS"
+   ],
+   "assigner": "apple",
+   "date_published": "2026-12-21T20:46:03.450Z",
+   "date_updated": "2026-12-22T04:56:38.620Z",
+   "cvss": {
+    "score": 7,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "version": "3.1"
+   },
+   "kev": null,
+   "references": [
+    "https://support.apple.com/en-us/150281"
+   ],
+   "first_seen_at": "2026-12-22T13:49:10Z",
+   "last_seen_at": "2026-12-22T13:49:10Z"
+  },
+  {
+   "cve_id": "CVE-2026-145443",
+   "state": "PUBLISHED",
+   "vendor_id": "apple",
+   "vendor": "Apple",
+   "products": [
+    "HomeView Software",
+    "Safari",
+    "iOS and iPadOS",
+    "macOS",
+    "visionOS"
+   ],
+   "assigner": "apple",
+   "date_published": "2026-12-21T20:46:03.316Z",
+   "date_updated": "2026-12-21T21:05:09.254Z",
+   "cvss": {
+    "score": 6.5,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N",
+    "version": "3.1"
+   },
+   "kev": null,
+   "references": [
+    "https://support.apple.com/en-us/150281",
+    "https://support.apple.com/en-us/150285",
+    "https://support.apple.com/en-us/150292",
+    "https://support.apple.com/en-us/150293",
+    "https://support.apple.com/en-us/150294"
+   ],
+   "first_seen_at": "2026-12-22T13:49:10Z",
+   "last_seen_at": "2026-12-22T13:49:10Z"
+  },
+  {
+   "cve_id": "CVE-2026-114015",
+   "state": "PUBLISHED",
+   "vendor_id": "apple",
+   "vendor": "Apple",
+   "products": [
+    "HomePod",
+    "HomeView Software",
+    "Safari",
+    "iOS and iPadOS",
+    "iPadOS",
+    "macOS",
+    "tvOS",
+    "visionOS"
+   ],
+   "assigner": "apple",
+   "date_published": "2026-12-21T20:46:03.173Z",
+   "date_updated": "2026-12-22T10:06:37.119Z",
+   "cvss": {
+    "score": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "version": "3.1"
+   },
+   "kev": null,
+   "references": [
+    "https://support.apple.com/en-us/150281",
+    "https://support.apple.com/en-us/150282",
+    "https://support.apple.com/en-us/150283",
+    "https://support.apple.com/en-us/150284",
+    "https://support.apple.com/en-us/150285"
+   ],
+   "first_seen_at": "2026-12-22T13:49:10Z",
+   "last_seen_at": "2026-12-22T13:49:10Z"
+  },
+  {
+   "cve_id": "CVE-2026-105519",
+   "state": "PUBLISHED",
+   "vendor_id": "microsoft",
+   "vendor": "Microsoft",
+   "products": [
+    "Microsoft Visual Studio 2017 version 15.9",
+    "Microsoft Visual Studio 2019 version 16.11",
+    "Microsoft Visual Studio 2022 version 17.14",
+    "Microsoft Visual Studio 2026 version 18.11",
+    "Microsoft Visual Studio 2026 version 18.13",
+    "Windows 10 Version 1607",
+    "Windows 10 Version 1809",
+    "Windows 10 Version 21H2"
+   ],
+   "assigner": "microsoft",
+   "date_published": "2026-12-10T19:17:29.320Z",
+   "date_updated": "2026-12-21T20:33:12.562Z",
+   "cvss": {
+    "score": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+    "version": "3.1"
+   },
+   "kev": {
+    "date_added": "2026-12-10",
+    "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-105519"
+   },
+   "references": [
+    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
+   ],
+   "first_seen_at": "2026-12-22T13:49:10Z",
+   "last_seen_at": "2026-12-22T13:49:10Z"
+  },
+  {
+   "cve_id": "CVE-2026-142383",
+   "state": "PUBLISHED",
+   "vendor_id": "fortinet",
+   "vendor": "Fortinet",
+   "products": [
+    "FortiWeb"
+   ],
+   "assigner": "fortinet",
+   "date_published": "2026-12-09T21:58:39.772Z",
+   "date_updated": "2026-12-21T16:57:30.395Z",
+   "cvss": {
+    "score": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H/RL:O/RC:C",
+    "version": "3.1"
+   },
+   "kev": {
+    "date_added": "2026-12-16",
+    "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142383"
+   },
+   "references": [
+    "https://fortiguard.fortinet.com/psirt/#7607"
+   ],
+   "first_seen_at": "2026-12-22T13:49:10Z",
+   "last_seen_at": "2026-12-22T13:49:10Z"
+  },
+  {
+   "cve_id": "CVE-2026-145705",
+   "state": "PUBLISHED",
+   "vendor_id": "microsoft",
+   "vendor": "Microsoft",
+   "products": [
+    "Windows 10 Version 1809",
+    "Windows 10 Version 21H2",
+    "Windows 10 Version 22H2",
+    "Windows 11 Version 24H2",
+    "Windows 11 Version 25H2",
+    "Windows 11 version 26H1",
+    "Windows 11 Version 26H2",
+    "Windows Server 2019"
+   ],
+   "assigner": "microsoft",
+   "date_published": "2026-12-08T17:52:34.031Z",
+   "date_updated": "2026-12-21T20:33:27.141Z",
+   "cvss": {
+    "score": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C",
+    "version": "3.1"
+   },
+   "kev": {
+    "date_added": "2026-12-16",
+    "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145705"
+   },
+   "references": [
+    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705"
+   ],
+   "first_seen_at": "2026-12-22T13:49:10Z",
+   "last_seen_at": "2026-12-22T13:49:10Z"
+  },
+  {
+   "cve_id": "CVE-2026-76466",
+   "state": "PUBLISHED",
+   "vendor_id": "cisco",
+   "vendor": "Cisco",
+   "products": [
+    "Cisco TelePresence Video Communication Server (VCS) Expressway"
+   ],
+   "assigner": "cisco",
+   "date_published": "2026-10-21T16:14:19.225Z",
+   "date_updated": "2026-12-21T20:30:50.471Z",
+   "cvss": {
+    "score": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "version": "3.1"
+   },
+   "kev": {
+    "date_added": "2026-11-20",
+    "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-76466"
+   },
+   "references": [
+    "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vcs-static-cred-hr7EWZ8t"
+   ],
+   "first_seen_at": "2026-12-22T13:49:10Z",
+   "last_seen_at": "2026-12-22T13:49:10Z"
+  },
+  {
+   "cve_id": "CVE-2026-104935",
+   "state": "PUBLISHED",
+   "vendor_id": "ivanti",
+   "vendor": "Ivanti",
+   "products": [
+    "Connect Secure"
+   ],
+   "assigner": "ivanti",
+   "date_published": "2026-10-13T15:31:07.757Z",
+   "date_updated": "2026-12-21T20:32:59.626Z",
+   "cvss": {
+    "score": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:L",
+    "version": "3.1"
+   },
+   "kev": {
+    "date_added": "2026-10-13",
+    "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-104935"
+   },
+   "references": [
+    "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Connect-Secure-CVE-2026-104935"
+   ],
+   "first_seen_at": "2026-12-22T13:49:10Z",
+   "last_seen_at": "2026-12-22T13:49:10Z"
+  },
+  {
+   "cve_id": "CVE-2026-86934",
+   "state": "PUBLISHED",
+   "vendor_id": "apple",
+   "vendor": "Apple",
+   "products": [
+    "FileMaker Server"
+   ],
+   "assigner": "apple",
+   "date_published": "2026-09-23T17:20:20.178Z",
+   "date_updated": "2026-12-21T16:57:43.231Z",
+   "cvss": {
+    "score": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "version": "3.1"
+   },
+   "kev": {
+    "date_added": "2026-12-16",
+    "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-86934"
+   },
+   "references": [
+    "https://support.claris.com/s/answerview?anum=000049217&language=en_US"
+   ],
+   "first_seen_at": "2026-12-22T13:49:10Z",
+   "last_seen_at": "2026-12-22T13:49:10Z"
+  },
+  {
+   "cve_id": "CVE-2026-55040",
+   "state": "PUBLISHED",
+   "vendor_id": "microsoft",
+   "vendor": "Microsoft",
+   "products": [
+    "Microsoft SharePoint Enterprise Server 2016",
+    "Microsoft SharePoint Server 2019",
+    "Microsoft SharePoint Server Subscription Edition"
+   ],
+   "assigner": "microsoft",
+   "date_published": "2026-07-14T17:09:00.641Z",
+   "date_updated": "2026-12-21T20:30:24.617Z",
+   "cvss": {
+    "score": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:U/RL:O/RC:C",
+    "version": "3.1"
+   },
+   "kev": {
+    "date_added": "2026-08-18",
+    "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-55040"
+   },
+   "references": [
+    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-55040"
+   ],
+   "first_seen_at": "2026-12-22T13:49:10Z",
+   "last_seen_at": "2026-12-22T13:49:10Z"
+  },
+  {
+   "cve_id": "CVE-2026-50522",
+   "state": "PUBLISHED",
+   "vendor_id": "microsoft",
+   "vendor": "Microsoft",
+   "products": [
+    "Microsoft SharePoint Enterprise Server 2016",
+    "Microsoft SharePoint Server 2019",
+    "Microsoft SharePoint Server Subscription Edition"
+   ],
+   "assigner": "microsoft",
+   "date_published": "2026-07-14T17:05:27.656Z",
+   "date_updated": "2026-12-21T20:30:11.666Z",
+   "cvss": {
+    "score": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+    "version": "3.1"
+   },
+   "kev": {
+    "date_added": "2026-07-22",
+    "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-50522"
+   },
+   "references": [
+    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50522"
+   ],
+   "first_seen_at": "2026-12-22T13:49:10Z",
+   "last_seen_at": "2026-12-22T13:49:10Z"
+  },
+  {
+   "cve_id": "CVE-2025-20364",
+   "state": "PUBLISHED",
+   "vendor_id": "cisco",
+   "vendor": "Cisco",
+   "products": [
+    "Cisco Aironet Access Point Software (IOS XE Controller)"
+   ],
+   "assigner": "cisco",
+   "date_published": "2025-09-24T16:40:16.242Z",
+   "date_updated": "2026-12-21T23:04:37.743Z",
+   "cvss": {
+    "score": 4.3,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+    "version": "3.1"
+   },
+   "kev": null,
+   "references": [
+    "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-action-frame-inj-QqCNcz8H"
+   ],
+   "first_seen_at": "2026-12-22T13:49:10Z",
+   "last_seen_at": "2026-12-22T13:49:10Z"
+  },
+  {
+   "cve_id": "CVE-2022-20685",
+   "state": "PUBLISHED",
+   "vendor_id": "cisco",
+   "vendor": "Cisco",
+   "products": [
+    "Cisco Cyber Vision",
+    "Cisco Firepower Threat Defense Software",
+    "Cisco UTD SNORT IPS Engine Software"
+   ],
+   "assigner": "cisco",
+   "date_published": "2024-11-15T15:36:31.261Z",
+   "date_updated": "2026-12-21T23:03:59.041Z",
+   "cvss": {
+    "score": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "version": "3.1"
+   },
+   "kev": null,
+   "references": [
+    "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snort-dos-9D3hJLuj",
+    "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sna-xss-NXOxDhRQ"
+   ],
+   "first_seen_at": "2026-12-22T13:49:10Z",
+   "last_seen_at": "2026-12-22T13:49:10Z"
+  },
+  {
+   "cve_id": "CVE-2024-39709",
+   "state": "PUBLISHED",
+   "vendor_id": "ivanti",
+   "vendor": "Ivanti",
+   "products": [
+    "Connect Secure",
+    "Policy Secure"
+   ],
+   "assigner": "hackerone",
+   "date_published": "2024-11-13T01:54:45.448Z",
+   "date_updated": "2026-12-21T23:06:47.990Z",
+   "cvss": {
+    "score": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "version": "3.0"
+   },
+   "kev": null,
+   "references": [
+    "https://forums.ivanti.com/s/article/Security-Advisory-Ivanti-Connect-Secure-ICS-Ivanti-Policy-Secure-IPS-Ivanti-Secure-Access-Client-ISAC-Multiple-CVEs"
+   ],
+   "first_seen_at": "2026-12-22T13:49:10Z",
+   "last_seen_at": "2026-12-22T13:49:10Z"
+  },
+  {
+   "cve_id": "CVE-2024-38656",
+   "state": "PUBLISHED",
+   "vendor_id": "ivanti",
+   "vendor": "Ivanti",
+   "products": [
+    "Connect Secure",
+    "Policy Secure"
+   ],
+   "assigner": "hackerone",
+   "date_published": "2024-11-13T01:54:45.445Z",
+   "date_updated": "2026-12-21T23:06:34.642Z",
+   "cvss": {
+    "score": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.0/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+    "version": "3.0"
+   },
+   "kev": null,
+   "references": [
+    "https://forums.ivanti.com/s/article/Security-Advisory-Ivanti-Connect-Secure-ICS-Ivanti-Policy-Secure-IPS-Ivanti-Secure-Access-Client-ISAC-Multiple-CVEs"
+   ],
+   "first_seen_at": "2026-12-22T13:49:10Z",
+   "last_seen_at": "2026-12-22T13:49:10Z"
+  },
+  {
+   "cve_id": "CVE-2024-32844",
+   "state": "PUBLISHED",
+   "vendor_id": "ivanti",
+   "vendor": "Ivanti",
+   "products": [
+    "EPM"
+   ],
+   "assigner": "hackerone",
+   "date_published": "2024-11-13T01:54:45.443Z",
+   "date_updated": "2026-12-21T23:06:08.932Z",
+   "cvss": {
+    "score": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.0/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+    "version": "3.0"
+   },
+   "kev": null,
+   "references": [
+    "https://forums.ivanti.com/s/article/Security-Advisory-EPM-November-2024-for-EPM-2024-and-EPM-2022"
+   ],
+   "first_seen_at": "2026-12-22T13:49:10Z",
+   "last_seen_at": "2026-12-22T13:49:10Z"
+  },
+  {
+   "cve_id": "CVE-2024-37397",
+   "state": "PUBLISHED",
+   "vendor_id": "ivanti",
+   "vendor": "Ivanti",
+   "products": [
+    "EPM"
+   ],
+   "assigner": "hackerone",
+   "date_published": "2024-09-12T01:09:56.254Z",
+   "date_updated": "2026-12-21T23:06:21.776Z",
+   "cvss": {
+    "score": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
+    "version": "3.0"
+   },
+   "kev": null,
+   "references": [
+    "https://forums.ivanti.com/s/article/Security-Advisory-EPM-September-2024-for-EPM-2024-and-EPM-2022"
+   ],
+   "first_seen_at": "2026-12-22T13:49:10Z",
+   "last_seen_at": "2026-12-22T13:49:10Z"
+  },
+  {
+   "cve_id": "CVE-2024-20332",
+   "state": "PUBLISHED",
+   "vendor_id": "cisco",
+   "vendor": "Cisco",
+   "products": [
+    "Cisco Identity Services Engine Software"
+   ],
+   "assigner": "cisco",
+   "date_published": "2024-04-03T16:22:02.111Z",
+   "date_updated": "2026-12-21T23:04:11.925Z",
+   "cvss": {
+    "score": 5.5,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "kev": null,
+   "references": [
+    "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ise-ssrf-FtSTh5Oz"
+   ],
+   "first_seen_at": "2026-12-22T13:49:10Z",
+   "last_seen_at": "2026-12-22T13:49:10Z"
+  },
+  {
+   "cve_id": "CVE-2024-20345",
+   "state": "PUBLISHED",
+   "vendor_id": "cisco",
+   "vendor": "Cisco",
+   "products": [
+    "Cisco AppDynamics"
+   ],
+   "assigner": "cisco",
+   "date_published": "2024-03-06T16:33:48.826Z",
+   "date_updated": "2026-12-21T23:04:24.847Z",
+   "cvss": {
+    "score": 6.5,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+    "version": "3.1"
+   },
+   "kev": null,
+   "references": [
+    "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-appd-traversal-m7N8mZpF"
+   ],
+   "first_seen_at": "2026-12-22T13:49:10Z",
+   "last_seen_at": "2026-12-22T13:49:10Z"
+  },
+  {
+   "cve_id": "CVE-2023-41726",
+   "state": "PUBLISHED",
+   "vendor_id": "ivanti",
+   "vendor": "Ivanti",
+   "products": [
+    "Avalanche"
+   ],
+   "assigner": "hackerone",
+   "date_published": "2023-11-03T18:13:19.997Z",
+   "date_updated": "2026-12-21T23:05:56.042Z",
+   "cvss": {
+    "score": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "version": "3.0"
+   },
+   "kev": null,
+   "references": [
+    "https://download.wavelink.com/Files/avalanche_v6.4.1.236_release_notes.txt"
+   ],
+   "first_seen_at": "2026-12-22T13:49:10Z",
+   "last_seen_at": "2026-12-22T13:49:10Z"
+  },
+  {
+   "cve_id": "CVE-2023-41725",
+   "state": "PUBLISHED",
+   "vendor_id": "ivanti",
+   "vendor": "Ivanti",
+   "products": [
+    "Avalanche"
+   ],
+   "assigner": "hackerone",
+   "date_published": "2023-11-03T18:13:19.979Z",
+   "date_updated": "2026-12-21T23:05:43.192Z",
+   "cvss": {
+    "score": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "version": "3.0"
+   },
+   "kev": null,
+   "references": [
+    "https://download.wavelink.com/Files/avalanche_v6.4.1.236_release_notes.txt"
+   ],
+   "first_seen_at": "2026-12-22T13:49:10Z",
+   "last_seen_at": "2026-12-22T13:49:10Z"
+  },
+  {
+   "cve_id": "CVE-2022-32793",
+   "state": "PUBLISHED",
+   "vendor_id": "apple",
+   "vendor": "Apple",
+   "products": [
+    "macOS",
+    "tvOS",
+    "watchOS"
+   ],
+   "assigner": "apple",
+   "date_published": "2022-08-24T00:00:00.000Z",
+   "date_updated": "2026-12-21T16:54:15.475Z",
+   "cvss": {
+    "score": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "version": "3.1"
+   },
+   "kev": {
+    "date_added": "2026-12-16",
+    "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-32793"
+   },
+   "references": [
+    "https://support.apple.com/en-us/HT213345",
+    "https://support.apple.com/en-us/HT213340",
+    "https://support.apple.com/en-us/HT213342",
+    "https://support.apple.com/en-us/HT213346",
+    "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/7SETAAXEPGNBMYKTUDFEZHS5LGSQ64QL/"
+   ],
+   "first_seen_at": "2026-12-22T13:49:10Z",
+   "last_seen_at": "2026-12-22T13:49:10Z"
+  },
+  {
+   "cve_id": "CVE-2022-26771",
+   "state": "PUBLISHED",
+   "vendor_id": "apple",
+   "vendor": "Apple",
+   "products": [
+    "watchOS"
+   ],
+   "assigner": "apple",
+   "date_published": "2022-05-26T19:26:34.000Z",
+   "date_updated": "2026-12-21T16:54:28.414Z",
+   "cvss": {
+    "score": 8.4,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "version": "3.1"
+   },
+   "kev": {
+    "date_added": "2026-12-16",
+    "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-26771"
+   },
+   "references": [
+    "https://support.apple.com/en-us/HT213258",
+    "https://support.apple.com/en-us/HT213253",
+    "https://support.apple.com/en-us/HT213254"
+   ],
+   "first_seen_at": "2026-12-22T13:49:10Z",
+   "last_seen_at": "2026-12-22T13:49:10Z"
+  }
+ ]
+}

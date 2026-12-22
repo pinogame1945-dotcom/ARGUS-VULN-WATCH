@@ -1,0 +1,41 @@
+name: vuln-watch
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      lookback_hours:
+        description: "Initial lookback window in hours (only used before the first checkpoint)"
+        required: false
+        default: "24"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vuln-watch
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ingest cvelistV5 changes
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LOOKBACK_HOURS: ${{ inputs.lookback_hours || '24' }}
+        run: python3 scripts/ingest.py
+      - name: Commit ledger if changed
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "no change"
+            exit 0
+          fi
+          git config user.name "argus-vuln-watch[bot]"
+          git config user.email "argus-vuln-watch@users.noreply.github.com"
+          git add data/ledger.json index.html
+          git commit -m "vuln-watch: ledger update $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
