@@ -1,8 +1,8 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T21:02:06Z",
- "checkpoint_fetch_time": "2026-12-22T20:55:52.593Z",
- "count": 1400,
+ "updated_at": "2026-12-22T21:17:02Z",
+ "checkpoint_fetch_time": "2026-12-22T21:11:11.903Z",
+ "count": 1404,
  "items": [
   {
    "cve_id": "CVE-2026-145449",
@@ -2494,6 +2494,422 @@
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145713.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
    "last_seen_at": "2026-12-22T16:02:24Z"
+  },
+  {
+   "cve_id": "CVE-2026-132554",
+   "state": "PUBLISHED",
+   "vendor_id": "apple",
+   "vendor": "Apple",
+   "products": [
+    "macOS"
+   ],
+   "assigner": "apple",
+   "date_reserved": "2026-11-18T17:22:51.676Z",
+   "date_published": "2026-12-14T21:22:00.583Z",
+   "date_updated": "2026-12-22T21:06:21.196Z",
+   "title": null,
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "A logic issue was addressed with improved checks. This issue is fixed in macOS Golden Gate 27.3, macOS Tahoe 26.7.4. An app may be able to elevate privileges."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "Apple",
+     "product": "macOS",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThan": "26.7.4",
+       "versionType": "custom"
+      },
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThan": "27.3",
+       "versionType": "custom"
+      }
+     ]
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "An app may be able to elevate privileges"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [],
+   "cvss": {
+    "score": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "CISA-ADP",
+     "metric": {
+      "cvssV3_1": {
+       "scope": "UNCHANGED",
+       "version": "3.1",
+       "baseScore": 7.8,
+       "attackVector": "LOCAL",
+       "baseSeverity": "HIGH",
+       "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+       "integrityImpact": "HIGH",
+       "userInteraction": "NONE",
+       "attackComplexity": "LOW",
+       "availabilityImpact": "HIGH",
+       "privilegesRequired": "LOW",
+       "confidentialityImpact": "HIGH"
+      }
+     }
+    },
+    {
+     "provider": "CISA-ADP",
+     "metric": {
+      "other": {
+       "type": "ssvc",
+       "content": {
+        "timestamp": "2026-12-16T04:55:24.128943Z",
+        "id": "CVE-2026-132554",
+        "options": [
+         {
+          "Exploitation": "none"
+         },
+         {
+          "Automatable": "no"
+         },
+         {
+          "Technical Impact": "total"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [],
+   "exploits_present": false,
+   "credit_types": [],
+   "kev": null,
+   "ssvc": {
+    "timestamp": "2026-12-16T04:55:24.128943Z",
+    "options": {
+     "Exploitation": "none",
+     "Automatable": "no",
+     "Technical Impact": "total"
+    }
+   },
+   "references": [
+    {
+     "url": "https://support.apple.com/en-us/150143",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://support.apple.com/en-us/150144",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132554.json",
+   "first_seen_at": "2026-12-22T21:17:02Z",
+   "last_seen_at": "2026-12-22T21:17:02Z"
+  },
+  {
+   "cve_id": "CVE-2026-132464",
+   "state": "PUBLISHED",
+   "vendor_id": "apple",
+   "vendor": "Apple",
+   "products": [
+    "macOS"
+   ],
+   "assigner": "apple",
+   "date_reserved": "2026-11-18T17:22:45.854Z",
+   "date_published": "2026-12-14T21:21:53.256Z",
+   "date_updated": "2026-12-22T21:07:04.721Z",
+   "title": null,
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "This issue was addressed with additional entitlement checks. This issue is fixed in macOS Golden Gate 27.3, macOS Tahoe 26.7.4. An app may be able to gain root privileges."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "Apple",
+     "product": "macOS",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThan": "26.7.4",
+       "versionType": "custom"
+      },
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThan": "27.3",
+       "versionType": "custom"
+      }
+     ]
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "An app may be able to gain root privileges"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [],
+   "cvss": {
+    "score": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "CISA-ADP",
+     "metric": {
+      "cvssV3_1": {
+       "scope": "UNCHANGED",
+       "version": "3.1",
+       "baseScore": 7.8,
+       "attackVector": "LOCAL",
+       "baseSeverity": "HIGH",
+       "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+       "integrityImpact": "HIGH",
+       "userInteraction": "NONE",
+       "attackComplexity": "LOW",
+       "availabilityImpact": "HIGH",
+       "privilegesRequired": "LOW",
+       "confidentialityImpact": "HIGH"
+      }
+     }
+    },
+    {
+     "provider": "CISA-ADP",
+     "metric": {
+      "other": {
+       "type": "ssvc",
+       "content": {
+        "timestamp": "2026-12-16T04:55:23.236847Z",
+        "id": "CVE-2026-132464",
+        "options": [
+         {
+          "Exploitation": "none"
+         },
+         {
+          "Automatable": "no"
+         },
+         {
+          "Technical Impact": "total"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [],
+   "exploits_present": false,
+   "credit_types": [],
+   "kev": null,
+   "ssvc": {
+    "timestamp": "2026-12-16T04:55:23.236847Z",
+    "options": {
+     "Exploitation": "none",
+     "Automatable": "no",
+     "Technical Impact": "total"
+    }
+   },
+   "references": [
+    {
+     "url": "https://support.apple.com/en-us/150143",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://support.apple.com/en-us/150144",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132464.json",
+   "first_seen_at": "2026-12-22T21:17:02Z",
+   "last_seen_at": "2026-12-22T21:17:02Z"
+  },
+  {
+   "cve_id": "CVE-2026-132429",
+   "state": "PUBLISHED",
+   "vendor_id": "apple",
+   "vendor": "Apple",
+   "products": [
+    "macOS"
+   ],
+   "assigner": "apple",
+   "date_reserved": "2026-11-18T17:22:45.850Z",
+   "date_published": "2026-12-14T21:21:50.072Z",
+   "date_updated": "2026-12-22T21:08:49.822Z",
+   "title": null,
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "This issue was addressed with improved validation of symlinks. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "Apple",
+     "product": "macOS",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThan": "15.8.4",
+       "versionType": "custom"
+      },
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThan": "26.7.4",
+       "versionType": "custom"
+      },
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThan": "27.3",
+       "versionType": "custom"
+      }
+     ]
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "An app may be able to gain root privileges"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [],
+   "cvss": {
+    "score": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "CISA-ADP",
+     "metric": {
+      "cvssV3_1": {
+       "scope": "UNCHANGED",
+       "version": "3.1",
+       "baseScore": 7.8,
+       "attackVector": "LOCAL",
+       "baseSeverity": "HIGH",
+       "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+       "integrityImpact": "HIGH",
+       "userInteraction": "NONE",
+       "attackComplexity": "LOW",
+       "availabilityImpact": "HIGH",
+       "privilegesRequired": "LOW",
+       "confidentialityImpact": "HIGH"
+      }
+     }
+    },
+    {
+     "provider": "CISA-ADP",
+     "metric": {
+      "other": {
+       "type": "ssvc",
+       "content": {
+        "timestamp": "2026-12-16T04:55:28.842837Z",
+        "id": "CVE-2026-132429",
+        "options": [
+         {
+          "Exploitation": "none"
+         },
+         {
+          "Automatable": "no"
+         },
+         {
+          "Technical Impact": "total"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [],
+   "exploits_present": false,
+   "credit_types": [],
+   "kev": null,
+   "ssvc": {
+    "timestamp": "2026-12-16T04:55:28.842837Z",
+    "options": {
+     "Exploitation": "none",
+     "Automatable": "no",
+     "Technical Impact": "total"
+    }
+   },
+   "references": [
+    {
+     "url": "https://support.apple.com/en-us/150143",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://support.apple.com/en-us/150144",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://support.apple.com/en-us/150145",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132429.json",
+   "first_seen_at": "2026-12-22T21:17:02Z",
+   "last_seen_at": "2026-12-22T21:17:02Z"
   },
   {
    "cve_id": "CVE-2026-132416",
@@ -5523,6 +5939,152 @@
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132361.json",
    "first_seen_at": "2026-12-22T19:46:38Z",
    "last_seen_at": "2026-12-22T19:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-132360",
+   "state": "PUBLISHED",
+   "vendor_id": "apple",
+   "vendor": "Apple",
+   "products": [
+    "macOS"
+   ],
+   "assigner": "apple",
+   "date_reserved": "2026-11-18T17:22:40.294Z",
+   "date_published": "2026-12-14T21:21:44.447Z",
+   "date_updated": "2026-12-22T21:09:29.273Z",
+   "title": null,
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "A parsing issue in the handling of directory paths was addressed with improved path validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "Apple",
+     "product": "macOS",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThan": "15.8.4",
+       "versionType": "custom"
+      },
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThan": "26.7.4",
+       "versionType": "custom"
+      },
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThan": "27.3",
+       "versionType": "custom"
+      }
+     ]
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "An app may be able to gain root privileges"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [],
+   "cvss": {
+    "score": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "CISA-ADP",
+     "metric": {
+      "cvssV3_1": {
+       "scope": "UNCHANGED",
+       "version": "3.1",
+       "baseScore": 7.8,
+       "attackVector": "LOCAL",
+       "baseSeverity": "HIGH",
+       "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+       "integrityImpact": "HIGH",
+       "userInteraction": "NONE",
+       "attackComplexity": "LOW",
+       "availabilityImpact": "HIGH",
+       "privilegesRequired": "LOW",
+       "confidentialityImpact": "HIGH"
+      }
+     }
+    },
+    {
+     "provider": "CISA-ADP",
+     "metric": {
+      "other": {
+       "type": "ssvc",
+       "content": {
+        "timestamp": "2026-12-16T04:55:45.244234Z",
+        "id": "CVE-2026-132360",
+        "options": [
+         {
+          "Exploitation": "none"
+         },
+         {
+          "Automatable": "no"
+         },
+         {
+          "Technical Impact": "total"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [],
+   "exploits_present": false,
+   "credit_types": [],
+   "kev": null,
+   "ssvc": {
+    "timestamp": "2026-12-16T04:55:45.244234Z",
+    "options": {
+     "Exploitation": "none",
+     "Automatable": "no",
+     "Technical Impact": "total"
+    }
+   },
+   "references": [
+    {
+     "url": "https://support.apple.com/en-us/150143",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://support.apple.com/en-us/150144",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://support.apple.com/en-us/150145",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132360.json",
+   "first_seen_at": "2026-12-22T21:17:02Z",
+   "last_seen_at": "2026-12-22T21:17:02Z"
   },
   {
    "cve_id": "CVE-2026-132355",
