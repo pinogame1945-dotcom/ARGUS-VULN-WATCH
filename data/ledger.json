@@ -272,7 +272,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145459.json",
    "first_seen_at": "2026-12-22T13:49:10Z",
-   "last_seen_at": "2026-12-22T21:46:51Z"
+   "last_seen_at": "2026-12-22T21:46:51Z",
+   "summary_ja": "iOSおよびiPadOSで、バックアップ時にSQLiteデータベースを処理するフォルダの制限不備により、細工されたSQLiteデータベースの処理で任意コード実行につながる脆弱性です。iOS 27.3.1およびiPadOS 27.3.1で修正されており、iOS 27.3未満を対象とした高度な標的型攻撃で悪用された可能性が報告されています。KEVに掲載されています。",
+   "summary_source_hash": "ddbdf35abf0db7e4e768793b267180fd222b29e444f123b83fc76437cac1e743",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-145443",
@@ -1171,7 +1174,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125148.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft Purviewにおけるなりすましによる認証バイパスにより、認証されていない攻撃者がネットワーク経由で権限を昇格できる脆弱性です。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "dca7e5254ddbcf924ccc26cacb61306c91ede1e6052a90b99d92b45154446294",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-125457",
@@ -1760,7 +1766,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/122xxx/CVE-2026-122186.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft DataverseにおけるSQLコマンドの特殊要素の無害化不備（SQLインジェクション）により、認証されていない攻撃者がネットワーク経由で権限を昇格できる脆弱性です。CVSSは9.3で、KEV掲載はありません。",
+   "summary_source_hash": "a2ce9096b89d6c6a5fef591a92aa18a592997658e16b22a035518347b81647f7",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-109489",
@@ -8753,7 +8762,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132325.json",
    "first_seen_at": "2026-12-22T19:31:56Z",
-   "last_seen_at": "2026-12-22T19:31:56Z"
+   "last_seen_at": "2026-12-22T19:31:56Z",
+   "summary_ja": "macOSにおける境界外書き込みにより、アプリが予期しないシステム終了を引き起こしたり、カーネルメモリへ書き込んだりできる脆弱性です。macOS Golden Gate 27.3、macOS Sequoia 15.8.4、macOS Tahoe 26.7.4で修正されており、CVSSは9.8、KEV掲載はありません。",
+   "summary_source_hash": "781b818a9c2c2f2b4b67c971be7a757f2c6898f4b4a0c5c7001e8969e639cdcf",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-114017",
@@ -10220,7 +10232,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/139xxx/CVE-2026-139933.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft Teams SDKにおける暗号署名の検証不備により、認証されていない攻撃者がネットワーク経由でなりすましを行える脆弱性です。CVSSは9.1で、KEV掲載はありません。",
+   "summary_source_hash": "6c55d4295d48ea16e83d5e146985786a7bb2930d1cb84c818dc4a3e822a81fe9",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-105519",
@@ -16430,7 +16445,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136558.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft Azure Kubernetes Serviceにおける認可不備により、認証済み攻撃者がネットワーク経由で権限を昇格できる脆弱性です。CVSSは9.9で、KEV掲載はありません。",
+   "summary_source_hash": "b97db39a03289534fcf3cd8a408c5ef73aac68098322166b69e8ec2e6aef1ea7",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-144372",
@@ -19893,7 +19911,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/135xxx/CVE-2026-135332.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft Defenderにおけるヒープベースのバッファオーバーフローにより、認証されていない攻撃者がネットワーク経由でコードを実行できる脆弱性です。Windows Defenderが対象で、CVSSは9.8、KEV掲載はありません。",
+   "summary_source_hash": "29217072b4a3f737939468190f98ee0d9b21ee3b7fe3ebc05c7d8e4e3d9ff559",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-118284",
@@ -22748,7 +22769,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132575.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft Exchange Serverにおける解放後使用（Use After Free）により、認証されていない攻撃者がネットワーク経由でコードを実行できる脆弱性です。Exchange Server Subscription Editionが対象で、CVSSは9.8、KEV掲載はありません。",
+   "summary_source_hash": "ea5b04093c91499b79d0e608d36ef75177c913fcb0a92de88df24329409b364d",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-132573",
@@ -22897,7 +22921,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132573.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft Exchange ServerにおけるWebページ生成時の入力無害化不備（クロスサイトスクリプティング）により、認証されていない攻撃者がネットワーク経由でなりすましを行える脆弱性です。Exchange Server Subscription Editionが対象で、CVSSは9.3、KEV掲載はありません。",
+   "summary_source_hash": "5ecd65da347b5bf1a4a1af3c331b964109f0b955939313f70b8b2cecf0cbd5c6",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-132572",
@@ -24552,7 +24579,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/96xxx/CVE-2026-96240.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft Identity Manager（MIM）における認可不備により、認証済み攻撃者がネットワーク経由で権限を昇格できる脆弱性です。CVSSは9.9で、KEV掲載はありません。",
+   "summary_source_hash": "c25b4eac4126628edbec1991b0dd419992ca26119ba87f13c0f22799ab03fd93",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-121666",
@@ -65016,7 +65046,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/122xxx/CVE-2026-122851.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Windows DNSにおけるヒープベースのバッファオーバーフローにより、認証されていない攻撃者がネットワーク経由で権限を昇格できる脆弱性です。Windows Server 2016／2019／2022／2025などが対象で、CVSSは9.8、KEV掲載はありません。",
+   "summary_source_hash": "e641f31184eb4975ac5c6648a24c6e578229e74281967850397808f87e83d543",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-122849",
@@ -145813,7 +145846,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132566.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Windows Kerberosにおける境界外書き込みにより、認証されていない攻撃者がネットワーク経由でコードを実行できる脆弱性です。Windows 10およびWindows 11の複数バージョンが対象で、CVSSは9.8、KEV掲載はありません。",
+   "summary_source_hash": "a92a4284994aa148550481040c91cf3aa8c1b572d1d7315f27c4614bd42e306c",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-132565",
@@ -150550,7 +150586,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/131xxx/CVE-2026-131664.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft Exchange Onlineにおけるヒープベースのバッファオーバーフローにより、認証されていない攻撃者がネットワーク経由でコードを実行できる脆弱性です。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "c81615398fca36176e0eea0d3383203b6fb4a4c4592e777e5a8eaca5ac0da044",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-131662",
@@ -170490,7 +170529,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/130xxx/CVE-2026-130196.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft Office SharePointにおける信頼できないデータのデシリアライゼーションにより、認証されていない攻撃者がネットワーク経由でコードを実行できる脆弱性です。Microsoft SharePoint Server Subscription Editionが対象で、CVSSは9.8、KEV掲載はありません。",
+   "summary_source_hash": "e6efb2ddd9def5e7464c18fe11fef52c23b5375af42df9958c53e4bd21aae1f5",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-130195",
@@ -183825,7 +183867,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/130xxx/CVE-2026-130098.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft Office Visioにおける解放後使用（Use After Free）により、認証されていない攻撃者がネットワーク経由でコードを実行できる脆弱性です。Microsoft 365 Apps for EnterpriseやOffice LTSC 2021／2024が対象で、CVSSは9.8、KEV掲載はありません。",
+   "summary_source_hash": "36f033c7458c0fa47283a850e13004e0fd1724c7119080f52074afeb565bc907",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-130097",
@@ -184420,7 +184465,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/130xxx/CVE-2026-130095.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft Office Visioにおける解放後使用（Use After Free）により、認証されていない攻撃者がネットワーク経由でコードを実行できる脆弱性です。Microsoft 365 Apps for EnterpriseやOffice LTSC 2021／2024が対象で、CVSSは9.8、KEV掲載はありません。",
+   "summary_source_hash": "36f033c7458c0fa47283a850e13004e0fd1724c7119080f52074afeb565bc907",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-129216",
@@ -237865,7 +237913,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125570.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Windows向けOpenSSHにおけるスタックベースのバッファオーバーフローにより、認証されていない攻撃者がネットワーク経由でコードを実行できる脆弱性です。Windows 10／11およびWindows Server 2019などが対象で、CVSSは9.8、KEV掲載はありません。",
+   "summary_source_hash": "6b679ee73e9b39ce6becd0ad7734e2239af086e03cdfe1317356adc824a9a4f1",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-125567",
@@ -261467,7 +261518,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/118xxx/CVE-2026-118158.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft Exchange Serverにおける解放後使用（Use After Free）により、認証されていない攻撃者がネットワーク経由でコードを実行できる脆弱性です。Exchange Server Subscription Editionが対象で、CVSSは9.8、KEV掲載はありません。",
+   "summary_source_hash": "ea5b04093c91499b79d0e608d36ef75177c913fcb0a92de88df24329409b364d",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-118155",
@@ -261746,7 +261800,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/109xxx/CVE-2026-109470.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Remote Desktop Clientにおける信頼境界違反により、認証されていない攻撃者がネットワーク経由でコードを実行できる脆弱性です。Windows App Client for Windows Desktopが対象で、CVSSは9.6、KEV掲載はありません。",
+   "summary_source_hash": "0ed5b4bdf32e65fc8d7700b08e64a01d0bb2fbe7dc0ae73d198eb29445619190",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-96170",
@@ -272381,7 +272438,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145700.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft Intuneにおけるヒープベースのバッファオーバーフローにより、認証されていない攻撃者がネットワーク経由でコードを実行できる脆弱性です。Microsoft Tunnel VPN Gatewayが対象として挙げられており、CVSSは9.8、KEV掲載はありません。",
+   "summary_source_hash": "cd07bcab374df561af2d9e49096426145a12769cefb5a4716754efda0372baff",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-145694",
@@ -279935,7 +279995,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/45xxx/CVE-2026-45493.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft Identity Manager（MIM）における信頼できないデータのデシリアライゼーションにより、認証済み攻撃者がネットワーク経由でコードを実行できる脆弱性です。CVSSは9.9で、KEV掲載はありません。",
+   "summary_source_hash": "a877023dcaa69c91ce6db2f30b909c482d34aebd928e4958d6358c75793d49e0",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-44816",
@@ -280068,7 +280131,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/44xxx/CVE-2026-44816.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft Identity Manager（MIM）における権限降下時の確認不備により、認証済み攻撃者がネットワーク経由で権限を昇格できる脆弱性です。CVSSは9.9で、KEV掲載はありません。",
+   "summary_source_hash": "b710dfa56ef8cda4a438a5229d7bb0aaace377bbc583755c7c2eaa00b59c7f8b",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-70002",
@@ -327597,7 +327663,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141666.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Windows Imaging Componentにおけるヒープベースのバッファオーバーフローにより、認証されていない攻撃者がネットワーク経由でコードを実行できる脆弱性です。Microsoft Office for Androidが対象として挙げられており、CVSSは9.8、KEV掲載はありません。",
+   "summary_source_hash": "6cadf9c1fc715e88c1221d246b56c94ab553fc8f6535c90f25ad825fbdd264e2",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-141665",
@@ -339338,7 +339407,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136562.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft Office SharePointにおけるヒープベースのバッファオーバーフローにより、認証されていない攻撃者がネットワーク経由でコードを実行できる脆弱性です。Microsoft SharePoint Server Subscription Editionが対象で、CVSSは9.8、KEV掲載はありません。",
+   "summary_source_hash": "80020f28e00bb82924adbc80b1abf2aa03218706fd3e7de673ee87a60d540bd2",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-136561",
@@ -339466,7 +339538,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136561.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft Office SharePointにおけるヒープベースのバッファオーバーフローにより、認証されていない攻撃者がネットワーク経由でコードを実行できる脆弱性です。Microsoft SharePoint Onlineが対象で、CVSSは9.8、KEV掲載はありません。",
+   "summary_source_hash": "80020f28e00bb82924adbc80b1abf2aa03218706fd3e7de673ee87a60d540bd2",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-136557",
@@ -340546,7 +340621,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/135xxx/CVE-2026-135353.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Windows OLEにおける境界外書き込みにより、認証されていない攻撃者がネットワーク経由でコードを実行できる脆弱性です。Windows 10およびWindows 11の複数バージョンが対象で、CVSSは9.8、KEV掲載はありません。",
+   "summary_source_hash": "c77f2eafeef5bef542abe6e411273d4e9b2e53dc5f4fb2b7857ca619d828f57e",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-135352",
@@ -340840,7 +340918,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/135xxx/CVE-2026-135352.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft QUICにおける解放後使用（Use After Free）により、認証されていない攻撃者がネットワーク経由でコードを実行できる脆弱性です。対象にはWindows上の.NETやVisual Studio、Windows 11などが含まれ、CVSSは9.8、KEV掲載はありません。",
+   "summary_source_hash": "50b12c09fad25c6e32f16a9e34b49c7b9c2717b733b8dbd8bda2c0c35ef3cee5",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-135351",
@@ -345762,7 +345843,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125555.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft Office Excelにおける解放後使用（Use After Free）により、認証されていない攻撃者がネットワーク経由でコードを実行できる脆弱性です。Microsoft 365 AppsやOffice LTSC、Office Online Serverなどが対象で、CVSSは8.8、KEV掲載はありません。",
+   "summary_source_hash": "247842132780b46930e7343b0fd5831dc89ff6b537b5a910b02b72a6fb7b92cc",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-125153",
@@ -346422,7 +346506,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/124xxx/CVE-2026-124208.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft Office Excelにおけるヒープベースのバッファオーバーフローにより、認証されていない攻撃者がネットワーク経由でコードを実行できる脆弱性です。Microsoft 365 AppsやOffice LTSC、Office Online Serverなどが対象で、CVSSは8.8、KEV掲載はありません。",
+   "summary_source_hash": "579d9ba261278285ecd9691eeb6452a1805dac2531fd52b7e46bc80ae8ee6a7a",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-122960",
@@ -347302,7 +347389,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/122xxx/CVE-2026-122613.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft Office Excelにおけるヒープベースのバッファオーバーフローにより、認証されていない攻撃者がネットワーク経由でコードを実行できる脆弱性です。Microsoft 365 AppsやOffice LTSC、Office Online Serverなどが対象で、CVSSは8.8、KEV掲載はありません。",
+   "summary_source_hash": "579d9ba261278285ecd9691eeb6452a1805dac2531fd52b7e46bc80ae8ee6a7a",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-122599",
@@ -347522,7 +347612,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/122xxx/CVE-2026-122599.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft Office Excelにおける解放後使用（Use After Free）により、認証されていない攻撃者がネットワーク経由でコードを実行できる脆弱性です。Microsoft 365 AppsやOffice LTSC、Office Online Serverなどが対象で、CVSSは8.8、KEV掲載はありません。",
+   "summary_source_hash": "247842132780b46930e7343b0fd5831dc89ff6b537b5a910b02b72a6fb7b92cc",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-128305",
@@ -348585,7 +348678,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144371.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Windows Hyper-Vにおける解放後使用（Use After Free）により、認証されていない攻撃者がネットワーク経由で権限を昇格できる脆弱性です。Windows 10およびWindows 11の複数バージョンが対象で、CVSSは9.0、KEV掲載はありません。",
+   "summary_source_hash": "51b5c4b8b8dd2b2a0b99a413ac4fe338094c9e801b90ddcb53d015ec2679e008",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-144369",
@@ -351630,7 +351726,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/139xxx/CVE-2026-139925.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Visual Studioにおけるスタックベースのバッファオーバーフローにより、認証されていない攻撃者がネットワーク経由でコードを実行できる脆弱性です。Visual Studio 2017／2019／2022／2026の対象バージョンが挙げられており、CVSSは8.8、KEV掲載はありません。",
+   "summary_source_hash": "ba160d097d2ef9468f9e2e551f05dc00ab3e8aa0d1cc5c847d8b8d5d8cb4493a",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-139924",
@@ -355162,7 +355261,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136576.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Visual Studioにおける絶対パストラバーサルにより、認証されていない攻撃者がネットワーク経由でコードを実行できる脆弱性です。Visual Studio 2022および2026の対象バージョンが挙げられており、CVSSは8.8、KEV掲載はありません。",
+   "summary_source_hash": "c6d796401c5e47ed0a27bc0eac528e5d065b9052a0f2bc3350d41b509468ddb4",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-136575",
@@ -361277,7 +361379,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/135xxx/CVE-2026-135314.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Windows Storage Spaces Controllerにおける信頼できないポインタの逆参照により、認証されていない攻撃者がネットワーク経由でコードを実行できる脆弱性です。Windows 10／11およびWindows Server 2019などが対象で、CVSSは8.8、KEV掲載はありません。",
+   "summary_source_hash": "c1e3843d9a7eb6a2863c259b28f6ffc03c8f111a21bcfb609c69d064f957c19f",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-135313",
@@ -365517,7 +365622,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/134xxx/CVE-2026-134160.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Windows Storage Spaces Controllerにおける解放後使用（Use After Free）により、認証されていない攻撃者がネットワーク経由で権限を昇格できる脆弱性です。Windows 11およびWindows Server 2025などが対象で、CVSSは8.8、KEV掲載はありません。",
+   "summary_source_hash": "dc5546b1a31ec63c9b0bbe16c38bd2eec8dad18eabb770153959925553755fcb",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-134158",
@@ -372581,7 +372689,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/128xxx/CVE-2026-128173.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft Exchange Onlineにおけるヒープベースのバッファオーバーフローにより、認証されていない攻撃者がネットワーク経由でコードを実行できる脆弱性です。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "c81615398fca36176e0eea0d3383203b6fb4a4c4592e777e5a8eaca5ac0da044",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-139913",
@@ -374596,7 +374707,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/118xxx/CVE-2026-118743.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft Copilotにおけるサーバーサイドリクエストフォージェリ（SSRF）により、認証済み攻撃者がネットワーク経由で権限を昇格できる脆弱性です。CVSSは9.6で、KEV掲載はありません。",
+   "summary_source_hash": "cb3268ae11bfd8a46b134630c8260f208bf9ccf2c6e1d5642bc62412e51590be",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-133300",
@@ -374724,7 +374838,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133300.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Azure Center for SAP Solutionsにおける認可不備により、認証されていない攻撃者がネットワーク経由でコードを実行できる脆弱性です。CVSSは10.0で、KEV掲載はありません。",
+   "summary_source_hash": "58ffdcc2dc40417ba900ab3972b21901233ea96d2c5659cf9a5c335440581bca",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2026-126255",
@@ -378422,7 +378539,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2024/38xxx/CVE-2024-38656.json",
    "first_seen_at": "2026-12-22T13:49:10Z",
-   "last_seen_at": "2026-12-22T14:05:53Z"
+   "last_seen_at": "2026-12-22T14:05:53Z",
+   "summary_ja": "Ivanti Connect SecureおよびPolicy Secureにおける引数インジェクションにより、管理者権限を持つリモートの認証済み攻撃者がリモートコード実行を行える脆弱性です。Connect Secure 22.7R2.2および9.1R18.9未満、Policy Secure 22.7R1.2未満が対象で、CVSSは9.1、KEV掲載はありません。",
+   "summary_source_hash": "e0bf2675c6cbe0b67c741553f5fdbf9493ef32526d892b58282b8b141797dc62",
+   "summary_at": "2026-12-22T22:31:11Z"
   },
   {
    "cve_id": "CVE-2024-32844",
