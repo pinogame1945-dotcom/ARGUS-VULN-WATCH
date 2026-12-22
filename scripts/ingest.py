@@ -600,7 +600,16 @@ def main():
 
     batches = http_json(DELTA_LOG, timeout=60)
     checkpoint = ledger.get("checkpoint_fetch_time")
-    if checkpoint:
+    if os.environ.get("FORCE_LOOKBACK_HOURS"):
+        # One-off seeding after vendor-list expansion: re-scan a fixed
+        # window regardless of checkpoint. Merging is idempotent and
+        # summary_ja / first_seen_at are preserved.
+        since = (dt.datetime.now(dt.timezone.utc)
+                 - dt.timedelta(hours=float(
+                     os.environ["FORCE_LOOKBACK_HOURS"]))
+                 ).strftime("%Y-%m-%dT%H:%M:%S")
+        window = [b for b in batches if b.get("fetchTime", "") >= since]
+    elif checkpoint:
         window = [b for b in batches if b.get("fetchTime", "") > checkpoint]
     else:
         since = (dt.datetime.now(dt.timezone.utc)
