@@ -19,3 +19,11 @@ GitHubのCVEProject/cvelistV5を15分ごとに確認し、主要ベンダー（`
 - 出典はCVE Program（CVEProject/cvelistV5）。CVEデータの利用はCVE Program Terms of Useに従う
 
 ベンダー範囲、警戒レベル、詳細ページは今後決める。まずは配管が回ることの確認が目的。
+
+## 台帳に取る項目
+
+表示は厳選するが、台帳には構造化情報をすべて取る。説明文、影響製品とバージョン範囲、CPE、CWE、CVSS全バージョン、対策・回避策、参考リンクとタグ、CISAのSSVC判定とKEV追加日、予約・公開・更新時刻。exploit/PoCそのものは載せず存在の有無のみ、クレジットは種別のみ。
+
+## ライセンス表示
+
+CVE data: Copyright © The MITRE Corporation. CVE is a registered trademark of The MITRE Corporation. Used under the CVE Program Terms of Use, which grant a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright licence to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute CVE, provided MITRE's copyright designation and this licence are reproduced in any copy.
