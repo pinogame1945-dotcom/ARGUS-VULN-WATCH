@@ -1,8 +1,8 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T19:46:38Z",
- "checkpoint_fetch_time": "2026-12-22T19:43:22.997Z",
- "count": 1397,
+ "updated_at": "2026-12-22T20:47:03Z",
+ "checkpoint_fetch_time": "2026-12-22T20:37:56.345Z",
+ "count": 1398,
  "items": [
   {
    "cve_id": "CVE-2026-145449",
@@ -5123,7 +5123,7 @@
    "assigner": "apple",
    "date_reserved": "2026-11-18T17:22:40.294Z",
    "date_published": "2026-12-14T21:21:44.872Z",
-   "date_updated": "2026-12-22T19:29:55.760Z",
+   "date_updated": "2026-12-22T20:34:39.989Z",
    "title": null,
    "descriptions": [
     {
@@ -5158,9 +5158,9 @@
    ],
    "cwe_ids": [],
    "cvss": {
-    "score": 9.8,
-    "severity": "CRITICAL",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "score": 6.5,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
     "version": "3.1"
    },
    "metrics": [
@@ -5170,16 +5170,16 @@
       "cvssV3_1": {
        "scope": "UNCHANGED",
        "version": "3.1",
-       "baseScore": 9.8,
+       "baseScore": 6.5,
        "attackVector": "NETWORK",
-       "baseSeverity": "CRITICAL",
-       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-       "integrityImpact": "HIGH",
-       "userInteraction": "NONE",
+       "baseSeverity": "MEDIUM",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+       "integrityImpact": "NONE",
+       "userInteraction": "REQUIRED",
        "attackComplexity": "LOW",
        "availabilityImpact": "HIGH",
        "privilegesRequired": "NONE",
-       "confidentialityImpact": "HIGH"
+       "confidentialityImpact": "NONE"
       }
      }
     },
@@ -5189,17 +5189,17 @@
       "other": {
        "type": "ssvc",
        "content": {
-        "timestamp": "2026-12-22T19:29:25.451141Z",
+        "timestamp": "2026-12-22T20:34:29.880073Z",
         "id": "CVE-2026-132364",
         "options": [
          {
           "Exploitation": "none"
          },
          {
-          "Automatable": "yes"
+          "Automatable": "no"
          },
          {
-          "Technical Impact": "total"
+          "Technical Impact": "partial"
          }
         ],
         "role": "CISA Coordinator",
@@ -5218,11 +5218,11 @@
    "credit_types": [],
    "kev": null,
    "ssvc": {
-    "timestamp": "2026-12-22T19:29:25.451141Z",
+    "timestamp": "2026-12-22T20:34:29.880073Z",
     "options": {
      "Exploitation": "none",
-     "Automatable": "yes",
-     "Technical Impact": "total"
+     "Automatable": "no",
+     "Technical Impact": "partial"
     }
    },
    "references": [
@@ -5234,7 +5234,7 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132364.json",
    "first_seen_at": "2026-12-22T19:46:38Z",
-   "last_seen_at": "2026-12-22T19:46:38Z"
+   "last_seen_at": "2026-12-22T20:47:03Z"
   },
   {
    "cve_id": "CVE-2026-132362",
@@ -5535,7 +5535,7 @@
    "assigner": "apple",
    "date_reserved": "2026-11-18T17:22:40.294Z",
    "date_published": "2026-12-14T21:21:43.917Z",
-   "date_updated": "2026-12-22T19:27:44.154Z",
+   "date_updated": "2026-12-22T20:35:38.719Z",
    "title": null,
    "descriptions": [
     {
@@ -5582,9 +5582,9 @@
    ],
    "cwe_ids": [],
    "cvss": {
-    "score": 7.1,
-    "severity": "HIGH",
-    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:H",
+    "score": 5.5,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
     "version": "3.1"
    },
    "metrics": [
@@ -5594,16 +5594,16 @@
       "cvssV3_1": {
        "scope": "UNCHANGED",
        "version": "3.1",
-       "baseScore": 7.1,
+       "baseScore": 5.5,
        "attackVector": "LOCAL",
-       "baseSeverity": "HIGH",
-       "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:H",
+       "baseSeverity": "MEDIUM",
+       "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
        "integrityImpact": "NONE",
        "userInteraction": "REQUIRED",
        "attackComplexity": "LOW",
        "availabilityImpact": "HIGH",
        "privilegesRequired": "NONE",
-       "confidentialityImpact": "HIGH"
+       "confidentialityImpact": "NONE"
       }
      }
     },
@@ -5668,7 +5668,7 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132355.json",
    "first_seen_at": "2026-12-22T19:46:38Z",
-   "last_seen_at": "2026-12-22T19:46:38Z"
+   "last_seen_at": "2026-12-22T20:47:03Z"
   },
   {
    "cve_id": "CVE-2026-132350",
@@ -6189,7 +6189,7 @@
    "assigner": "apple",
    "date_reserved": "2026-11-18T17:22:40.293Z",
    "date_published": "2026-12-14T21:21:42.861Z",
-   "date_updated": "2026-12-22T19:20:31.890Z",
+   "date_updated": "2026-12-22T20:36:07.191Z",
    "title": null,
    "descriptions": [
     {
@@ -6230,9 +6230,9 @@
    ],
    "cwe_ids": [],
    "cvss": {
-    "score": 7.1,
-    "severity": "HIGH",
-    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:H",
+    "score": 5.5,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
     "version": "3.1"
    },
    "metrics": [
@@ -6242,16 +6242,16 @@
       "cvssV3_1": {
        "scope": "UNCHANGED",
        "version": "3.1",
-       "baseScore": 7.1,
+       "baseScore": 5.5,
        "attackVector": "LOCAL",
-       "baseSeverity": "HIGH",
-       "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:H",
+       "baseSeverity": "MEDIUM",
+       "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
        "integrityImpact": "NONE",
        "userInteraction": "REQUIRED",
        "attackComplexity": "LOW",
        "availabilityImpact": "HIGH",
        "privilegesRequired": "NONE",
-       "confidentialityImpact": "HIGH"
+       "confidentialityImpact": "NONE"
       }
      }
     },
@@ -6311,7 +6311,7 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132344.json",
    "first_seen_at": "2026-12-22T19:31:56Z",
-   "last_seen_at": "2026-12-22T19:31:56Z"
+   "last_seen_at": "2026-12-22T20:47:03Z"
   },
   {
    "cve_id": "CVE-2026-132342",
@@ -6324,7 +6324,7 @@
    "assigner": "apple",
    "date_reserved": "2026-11-18T17:22:40.293Z",
    "date_published": "2026-12-14T21:21:42.655Z",
-   "date_updated": "2026-12-22T19:22:01.632Z",
+   "date_updated": "2026-12-22T20:36:30.321Z",
    "title": null,
    "descriptions": [
     {
@@ -6371,9 +6371,9 @@
    ],
    "cwe_ids": [],
    "cvss": {
-    "score": 7.1,
+    "score": 8.4,
     "severity": "HIGH",
-    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
     "version": "3.1"
    },
    "metrics": [
@@ -6381,17 +6381,17 @@
      "provider": "CISA-ADP",
      "metric": {
       "cvssV3_1": {
-       "scope": "UNCHANGED",
+       "scope": "CHANGED",
        "version": "3.1",
-       "baseScore": 7.1,
+       "baseScore": 8.4,
        "attackVector": "LOCAL",
        "baseSeverity": "HIGH",
-       "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+       "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
        "integrityImpact": "HIGH",
-       "userInteraction": "REQUIRED",
+       "userInteraction": "NONE",
        "attackComplexity": "LOW",
        "availabilityImpact": "NONE",
-       "privilegesRequired": "NONE",
+       "privilegesRequired": "LOW",
        "confidentialityImpact": "HIGH"
       }
      }
@@ -6457,7 +6457,7 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132342.json",
    "first_seen_at": "2026-12-22T19:31:56Z",
-   "last_seen_at": "2026-12-22T19:31:56Z"
+   "last_seen_at": "2026-12-22T20:47:03Z"
   },
   {
    "cve_id": "CVE-2026-132337",
@@ -6470,7 +6470,7 @@
    "assigner": "apple",
    "date_reserved": "2026-11-18T17:22:40.292Z",
    "date_published": "2026-12-14T21:21:42.252Z",
-   "date_updated": "2026-12-22T19:25:22.643Z",
+   "date_updated": "2026-12-22T20:37:06.231Z",
    "title": null,
    "descriptions": [
     {
@@ -6517,9 +6517,9 @@
    ],
    "cwe_ids": [],
    "cvss": {
-    "score": 9.1,
-    "severity": "CRITICAL",
-    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "score": 8.4,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
     "version": "3.1"
    },
    "metrics": [
@@ -6527,17 +6527,17 @@
      "provider": "CISA-ADP",
      "metric": {
       "cvssV3_1": {
-       "scope": "UNCHANGED",
+       "scope": "CHANGED",
        "version": "3.1",
-       "baseScore": 9.1,
-       "attackVector": "NETWORK",
-       "baseSeverity": "CRITICAL",
-       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+       "baseScore": 8.4,
+       "attackVector": "LOCAL",
+       "baseSeverity": "HIGH",
+       "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
        "integrityImpact": "HIGH",
        "userInteraction": "NONE",
        "attackComplexity": "LOW",
        "availabilityImpact": "NONE",
-       "privilegesRequired": "NONE",
+       "privilegesRequired": "LOW",
        "confidentialityImpact": "HIGH"
       }
      }
@@ -6603,7 +6603,7 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132337.json",
    "first_seen_at": "2026-12-22T19:46:38Z",
-   "last_seen_at": "2026-12-22T19:46:38Z"
+   "last_seen_at": "2026-12-22T20:47:03Z"
   },
   {
    "cve_id": "CVE-2026-132336",
@@ -6762,7 +6762,7 @@
    "assigner": "apple",
    "date_reserved": "2026-11-18T17:22:40.292Z",
    "date_published": "2026-12-14T21:21:42.031Z",
-   "date_updated": "2026-12-22T19:24:17.436Z",
+   "date_updated": "2026-12-22T20:36:45.841Z",
    "title": null,
    "descriptions": [
     {
@@ -6809,9 +6809,9 @@
    ],
    "cwe_ids": [],
    "cvss": {
-    "score": 7.1,
+    "score": 8.4,
     "severity": "HIGH",
-    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
     "version": "3.1"
    },
    "metrics": [
@@ -6819,17 +6819,17 @@
      "provider": "CISA-ADP",
      "metric": {
       "cvssV3_1": {
-       "scope": "UNCHANGED",
+       "scope": "CHANGED",
        "version": "3.1",
-       "baseScore": 7.1,
+       "baseScore": 8.4,
        "attackVector": "LOCAL",
        "baseSeverity": "HIGH",
-       "vectorString": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+       "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
        "integrityImpact": "HIGH",
-       "userInteraction": "REQUIRED",
+       "userInteraction": "NONE",
        "attackComplexity": "LOW",
        "availabilityImpact": "NONE",
-       "privilegesRequired": "NONE",
+       "privilegesRequired": "LOW",
        "confidentialityImpact": "HIGH"
       }
      }
@@ -6895,7 +6895,7 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132335.json",
    "first_seen_at": "2026-12-22T19:31:56Z",
-   "last_seen_at": "2026-12-22T19:31:56Z"
+   "last_seen_at": "2026-12-22T20:47:03Z"
   },
   {
    "cve_id": "CVE-2026-132334",
@@ -372097,6 +372097,278 @@
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133300.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
    "last_seen_at": "2026-12-22T16:02:24Z"
+  },
+  {
+   "cve_id": "CVE-2026-126255",
+   "state": "PUBLISHED",
+   "vendor_id": "fortinet",
+   "vendor": "Fortinet",
+   "products": [
+    "FortiOS",
+    "FortiPAM"
+   ],
+   "assigner": "fortinet",
+   "date_reserved": "2026-11-10T20:09:59.145Z",
+   "date_published": "2026-11-11T21:31:52.405Z",
+   "date_updated": "2026-12-22T20:28:01.458Z",
+   "title": null,
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "A path traversal: '../filedir' vulnerability in Fortinet FortiOS 8.0.0 through 8.0.1, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2.0 through 7.2.13, FortiPAM 1.6 all versions, FortiPAM 1.5 all versions, FortiPAM 1.4 all versions, FortiPAM 1.3 all versions, FortiPAM 1.2 all versions, FortiPAM 1.1 all versions, FortiPAM 1.0 all versions may allow an unauthenticated attacker to bypass authentication via specially crafted credentials."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "Fortinet",
+     "product": "FortiOS",
+     "cpes": [
+      "cpe:2.3:o:fortinet:fortios:8.0.0:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:8.0.1:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.6.0:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.6.1:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.6.2:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.6.3:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.6.4:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.6.5:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.6.6:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.6.7:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.4.0:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.4.1:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.4.2:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.4.3:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.4.4:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.4.5:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.4.6:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.4.7:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.4.8:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.4.9:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.4.10:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.4.11:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.4.12:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.2.0:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.2.1:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.2.2:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.2.3:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.2.4:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.2.5:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.2.6:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.2.7:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.2.8:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.2.9:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.2.10:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.2.11:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.2.12:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortios:7.2.13:*:*:*:*:*:*:*"
+     ],
+     "defaultStatus": "unaffected",
+     "versions": [
+      {
+       "versionType": "semver",
+       "version": "8.0.0",
+       "lessThanOrEqual": "8.0.1",
+       "status": "affected"
+      },
+      {
+       "versionType": "semver",
+       "version": "7.6.0",
+       "lessThanOrEqual": "7.6.7",
+       "status": "affected"
+      },
+      {
+       "versionType": "semver",
+       "version": "7.4.0",
+       "lessThanOrEqual": "7.4.12",
+       "status": "affected"
+      },
+      {
+       "versionType": "semver",
+       "version": "7.2.0",
+       "lessThanOrEqual": "7.2.13",
+       "status": "affected"
+      }
+     ]
+    },
+    {
+     "vendor": "Fortinet",
+     "product": "FortiPAM",
+     "cpes": [
+      "cpe:2.3:o:fortinet:fortipam:1.6.*:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortipam:1.5.*:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortipam:1.4.*:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortipam:1.3.*:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortipam:1.2.*:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortipam:1.1.*:*:*:*:*:*:*:*",
+      "cpe:2.3:o:fortinet:fortipam:1.0.*:*:*:*:*:*:*:*"
+     ],
+     "defaultStatus": "unaffected",
+     "versions": [
+      {
+       "versionType": "semver",
+       "version": "1.6.0",
+       "lessThan": "1.6.*",
+       "status": "affected"
+      },
+      {
+       "versionType": "semver",
+       "version": "1.5.0",
+       "lessThan": "1.5.*",
+       "status": "affected"
+      },
+      {
+       "versionType": "semver",
+       "version": "1.4.0",
+       "lessThan": "1.4.*",
+       "status": "affected"
+      },
+      {
+       "versionType": "semver",
+       "version": "1.3.0",
+       "lessThan": "1.3.*",
+       "status": "affected"
+      },
+      {
+       "versionType": "semver",
+       "version": "1.2.0",
+       "lessThan": "1.2.*",
+       "status": "affected"
+      },
+      {
+       "versionType": "semver",
+       "version": "1.1.0",
+       "lessThan": "1.1.*",
+       "status": "affected"
+      },
+      {
+       "versionType": "semver",
+       "version": "1.0.0",
+       "lessThan": "1.0.*",
+       "status": "affected"
+      }
+     ]
+    }
+   ],
+   "adp_affected": [
+    [
+     {
+      "vendor": "Siemens",
+      "product": "Fortinet FortiOS",
+      "versions": [
+       {
+        "status": "affected",
+        "version": "0",
+        "lessThan": "V7.6.9",
+        "versionType": "custom"
+       }
+      ],
+      "defaultStatus": "unknown"
+     }
+    ]
+   ],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "cweId": "CWE-24",
+       "description": "Denial of service",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-24"
+   ],
+   "cvss": {
+    "score": 7.4,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N/E:P/RL:O/RC:C",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "fortinet",
+     "metric": {
+      "format": "CVSS",
+      "cvssV3_1": {
+       "version": "3.1",
+       "attackComplexity": "HIGH",
+       "attackVector": "NETWORK",
+       "availabilityImpact": "NONE",
+       "baseScore": 7.4,
+       "baseSeverity": "HIGH",
+       "confidentialityImpact": "HIGH",
+       "integrityImpact": "HIGH",
+       "privilegesRequired": "NONE",
+       "scope": "UNCHANGED",
+       "userInteraction": "NONE",
+       "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N/E:P/RL:O/RC:C"
+      }
+     }
+    },
+    {
+     "provider": "CISA-ADP",
+     "metric": {
+      "other": {
+       "type": "ssvc",
+       "content": {
+        "timestamp": "2026-11-16T20:14:01.240173Z",
+        "id": "CVE-2026-126255",
+        "options": [
+         {
+          "Exploitation": "none"
+         },
+         {
+          "Automatable": "no"
+         },
+         {
+          "Technical Impact": "total"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     }
+    }
+   ],
+   "solutions": [
+    {
+     "lang": "en",
+     "value": "Upgrade to FortiOS version 8.0.2 or above\nUpgrade to FortiOS version 7.6.8 or above\nUpgrade to FortiOS version 7.4.13 or above\nUpgrade to FortiOS version 7.2.14 or above\nMigrate to a fixed release"
+    }
+   ],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [],
+   "exploits_present": false,
+   "credit_types": [],
+   "kev": null,
+   "ssvc": {
+    "timestamp": "2026-11-16T20:14:01.240173Z",
+    "options": {
+     "Exploitation": "none",
+     "Automatable": "no",
+     "Technical Impact": "total"
+    }
+   },
+   "references": [
+    {
+     "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-269",
+     "name": "https://fortiguard.fortinet.com/psirt/FG-IR-26-269",
+     "tags": []
+    },
+    {
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-651988.html",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/126xxx/CVE-2026-126255.json",
+   "first_seen_at": "2026-12-22T20:47:03Z",
+   "last_seen_at": "2026-12-22T20:47:03Z"
   },
   {
    "cve_id": "CVE-2026-76466",
