@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T16:02:24Z",
+ "updated_at": "2026-12-22T16:53:31Z",
  "checkpoint_fetch_time": "2026-12-22T15:57:56.372Z",
  "count": 1377,
  "items": [
@@ -5500,7 +5500,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/105xxx/CVE-2026-105519.json",
    "first_seen_at": "2026-12-22T13:49:10Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft Internet Information Services（IIS）のパス等価性解決の不備により、認証されていない攻撃者がネットワーク経由でコードを実行できる。KEV掲載済み。",
+   "summary_source_hash": "bf597b0d4e232f41d4da53e816521deca988ab15a3d9310cc10352f3871e5487",
+   "summary_at": "2026-12-22T16:53:31Z"
   },
   {
    "cve_id": "CVE-2026-142383",
@@ -5696,7 +5699,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142383.json",
    "first_seen_at": "2026-12-22T13:49:10Z",
-   "last_seen_at": "2026-12-22T14:05:53Z"
+   "last_seen_at": "2026-12-22T14:05:53Z",
+   "summary_ja": "FortiWeb 8.0.2〜8.0.5、7.6.5〜7.6.9、7.4.10〜7.4.13、7.2.12のパストラバーサルにより、未認証の遠隔攻撃者が認証を回避し、管理者として任意のリクエストを実行できる。KEV掲載済みで、CISA判定は悪用中。",
+   "summary_source_hash": "56756ec5c2b95fcb436b3ec0cd92ff426c31cd513b247ca392cd2d9555b5ba66",
+   "summary_at": "2026-12-22T16:53:31Z"
   },
   {
    "cve_id": "CVE-2026-122184",
@@ -12194,7 +12200,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142748.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": ".NET Frameworkのコード生成制御の不備（コードインジェクション）により、認証されていない攻撃者がネットワーク経由でコードを実行できる。KEV掲載済み。",
+   "summary_source_hash": "a810caf9230a11e719d64ce4c017092e4575e7b3e14c9fbde7b8bf5c645d2bb5",
+   "summary_at": "2026-12-22T16:53:31Z"
   },
   {
    "cve_id": "CVE-2026-128303",
@@ -270705,7 +270714,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145705.json",
    "first_seen_at": "2026-12-22T13:49:10Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Windows HTTP.sysの境界外読み取りにより、認証されていない攻撃者がネットワーク経由で情報を漏えいできる。KEV掲載済み。",
+   "summary_source_hash": "aa38561f1fe5328f2cce07828c040f719019d549c556b01d1902441b958e5a9e",
+   "summary_at": "2026-12-22T16:53:31Z"
   },
   {
    "cve_id": "CVE-2026-145704",
@@ -368483,7 +368495,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145693.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Microsoft Exchange Serverのクロスサイトスクリプティングにより、認証されていない攻撃者がネットワーク経由でなりすましを行える。KEV掲載済み。",
+   "summary_source_hash": "5ecd65da347b5bf1a4a1af3c331b964109f0b955939313f70b8b2cecf0cbd5c6",
+   "summary_at": "2026-12-22T16:53:31Z"
   },
   {
    "cve_id": "CVE-2026-139934",
@@ -368633,7 +368648,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/139xxx/CVE-2026-139934.json",
    "first_seen_at": "2026-12-22T16:02:24Z",
-   "last_seen_at": "2026-12-22T16:02:24Z"
+   "last_seen_at": "2026-12-22T16:02:24Z",
+   "summary_ja": "Azure API Managementの認可の不備により、認証されていない攻撃者がネットワーク経由で権限を昇格できる。KEV掲載済み。",
+   "summary_source_hash": "bd4ef0c15a4ba5b337f66bfaf315059633043507813a64fd76c906face2c1c36",
+   "summary_at": "2026-12-22T16:53:31Z"
   },
   {
    "cve_id": "CVE-2026-118743",
@@ -369420,7 +369438,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/76xxx/CVE-2026-76466.json",
    "first_seen_at": "2026-12-22T13:49:10Z",
-   "last_seen_at": "2026-12-22T14:05:53Z"
+   "last_seen_at": "2026-12-22T14:05:53Z",
+   "summary_ja": "Cisco Expressway Seriesのデータベースサービス機能の脆弱性により、未認証の遠隔攻撃者がroot権限で任意のOSコマンドを実行できる。永続Cookieの使用と、TLS検証モード時のクライアント証明書検証不足が原因。KEV掲載済み。",
+   "summary_source_hash": "b9c46e0a1f50e81aae52d32e36d4b81743a24363054748645209d02ca72104cb",
+   "summary_at": "2026-12-22T16:53:31Z"
   },
   {
    "cve_id": "CVE-2026-104935",
@@ -369609,7 +369630,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/104xxx/CVE-2026-104935.json",
    "first_seen_at": "2026-12-22T13:49:10Z",
-   "last_seen_at": "2026-12-22T14:05:53Z"
+   "last_seen_at": "2026-12-22T14:05:53Z",
+   "summary_ja": "Ivanti Connect Secure（ICS）25.1.3.0未満のなりすましによる認証回避により、未認証の遠隔攻撃者が任意のコマンドを実行できる。22.7R2.14以前は影響を受けない。KEV掲載済み。",
+   "summary_source_hash": "16c7e11fd96aef0061a4f1cca35869ba8b8d6b64c7cb7096b87f49ce4807b902",
+   "summary_at": "2026-12-22T16:53:31Z"
   },
   {
    "cve_id": "CVE-2026-86934",
@@ -369762,7 +369786,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/86xxx/CVE-2026-86934.json",
    "first_seen_at": "2026-12-22T13:49:10Z",
-   "last_seen_at": "2026-12-22T14:05:53Z"
+   "last_seen_at": "2026-12-22T14:05:53Z",
+   "summary_ja": "FileMaker Server Web Publishing Engineの認可回避により、拡張権限ヘッダーを含むリクエストが無効化されたXMLカスタムWeb公開設定を迂回し、XML Web公開インターフェースへアクセスできた。FileMaker Server 26.0.3で修正済み。KEV掲載済み。",
+   "summary_source_hash": "9f7a7a25799e70e066277132ccac03266be5965d9cdc584384841e7f52fbc55c",
+   "summary_at": "2026-12-22T16:53:31Z"
   },
   {
    "cve_id": "CVE-2026-64918",
@@ -370131,7 +370158,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/55xxx/CVE-2026-55040.json",
    "first_seen_at": "2026-12-22T13:49:10Z",
-   "last_seen_at": "2026-12-22T14:05:53Z"
+   "last_seen_at": "2026-12-22T14:05:53Z",
+   "summary_ja": "Microsoft Office SharePointの弱い認証により、認証されていない攻撃者がネットワーク経由でセキュリティ機能を回避できる。KEV掲載済み。",
+   "summary_source_hash": "f61d9eced1b553f433b16c08c792b6a5df197cce3dc7aca5be665f2094ddfcf3",
+   "summary_at": "2026-12-22T16:53:31Z"
   },
   {
    "cve_id": "CVE-2026-50522",
@@ -370318,7 +370348,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/50xxx/CVE-2026-50522.json",
    "first_seen_at": "2026-12-22T13:49:10Z",
-   "last_seen_at": "2026-12-22T14:05:53Z"
+   "last_seen_at": "2026-12-22T14:05:53Z",
+   "summary_ja": "Microsoft Office SharePointの信頼できないデータのデシリアライゼーションにより、認証されていない攻撃者がネットワーク経由でコードを実行できる。KEV掲載済み。",
+   "summary_source_hash": "e6efb2ddd9def5e7464c18fe11fef52c23b5375af42df9958c53e4bd21aae1f5",
+   "summary_at": "2026-12-22T16:53:31Z"
   },
   {
    "cve_id": "CVE-2025-20364",
@@ -372786,7 +372819,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2022/32xxx/CVE-2022-32793.json",
    "first_seen_at": "2026-12-22T13:49:10Z",
-   "last_seen_at": "2026-12-22T14:05:53Z"
+   "last_seen_at": "2026-12-22T14:05:53Z",
+   "summary_ja": "複数の境界外書き込みの問題が境界チェックの改善で修正された。macOS Monterey 12.5、watchOS 8.7、tvOS 15.6、iOS 15.6、iPadOS 15.6で修正済み。アプリがカーネルメモリを漏えいできる可能性があった。KEV掲載済み。",
+   "summary_source_hash": "d0d1f83469feed6ec26f35ec9207eeea13f0eb653bef099e408670741cf5736b",
+   "summary_at": "2026-12-22T16:53:31Z"
   },
   {
    "cve_id": "CVE-2022-26771",
@@ -372980,7 +373016,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2022/26xxx/CVE-2022-26771.json",
    "first_seen_at": "2026-12-22T13:49:10Z",
-   "last_seen_at": "2026-12-22T14:05:53Z"
+   "last_seen_at": "2026-12-22T14:05:53Z",
+   "summary_ja": "メモリ破壊の問題が状態管理の改善で修正された。watchOS 8.6、tvOS 15.5、iOS 15.5、iPadOS 15.5で修正済み。悪意あるアプリがカーネル権限で任意コードを実行できる可能性があった。KEV掲載済み。",
+   "summary_source_hash": "32f642498b4632cf336f34e4ddedd5da42ef49440de60ce240f34165ca99fe94",
+   "summary_at": "2026-12-22T16:53:31Z"
   }
  ]
 }

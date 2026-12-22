@@ -28,6 +28,16 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           LOOKBACK_HOURS: ${{ inputs.lookback_hours || '24' }}
         run: python3 scripts/ingest.py
+      - name: Regenerate outputs
+        run: |
+          python3 - <<'EOF'
+          import json, sys
+          sys.path.insert(0, "scripts")
+          import ingest
+          with open("data/ledger.json", encoding="utf-8") as f:
+              ledger = json.load(f)
+          ingest.write_outputs(ledger)
+          EOF
       - name: Commit ledger if changed
         run: |
           if [ -z "$(git status --porcelain)" ]; then

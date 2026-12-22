@@ -305,17 +305,24 @@ def esc(v):
 
 
 def version_label(v):
-    parts = []
-    if v.get("version"):
-        parts.append(str(v["version"]))
-    if v.get("lessThan"):
-        parts.append(f"&lt; {v['lessThan']}")
-    if v.get("lessThanOrEqual"):
-        parts.append(f"&le; {v['lessThanOrEqual']}")
-    label = " ".join(parts) or "-"
-    if v.get("status"):
-        label += f"（{v['status']}）"
-    return label
+    ver = str(v.get("version") or "")
+    if ver in ("unspecified", "0", "0.0", ""):
+        ver = ""
+    lt, lte = v.get("lessThan"), v.get("lessThanOrEqual")
+    if ver and lt:
+        label = f"{ver} 〜 {lt}未満"
+    elif ver and lte:
+        label = f"{ver} 〜 {lte}"
+    elif lt:
+        label = f"{lt}未満"
+    elif lte:
+        label = f"{lte}以下"
+    else:
+        label = ver or "-"
+    status = v.get("status")
+    if status and status != "affected":
+        label += f"（{status}）"
+    return html.escape(label)
 
 
 def render_detail(it):
@@ -341,18 +348,29 @@ def render_detail(it):
             " / ".join(f"{k}: {v}" for k, v in opts.items()))))
     table = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in rows)
 
+    if it.get("summary_ja"):
+        summary_block = f"<p class='desc'>{esc(it['summary_ja'])}</p>"
+    else:
+        summary_block = "<p class='sub'>日本語要約は巡回で追加予定だよぉ。</p>"
     desc = ""
     for d in it.get("descriptions", []):
         desc += (f"<p class='desc'>{esc(d.get('value'))}</p>"
                  f"<p class='sub'>（{esc(d.get('lang'))}・CVEレコード原文）</p>")
 
     affected_rows = []
+    seen_rows = set()
     for a in it.get("affected", []):
-        vers = "<br>".join(version_label(v)
-                            for v in a.get("versions", []) or []) or "-"
-        affected_rows.append(
-            f"<tr><td>{esc(a.get('vendor'))}</td>"
-            f"<td>{esc(a.get('product'))}</td><td>{vers}</td></tr>")
+        vers_list = []
+        for v in a.get("versions", []) or []:
+            lab = version_label(v)
+            if lab not in vers_list:
+                vers_list.append(lab)
+        vers = "<br>".join(vers_list) or "-"
+        row = (f"<tr><td>{esc(a.get('vendor'))}</td>"
+               f"<td>{esc(a.get('product'))}</td><td>{vers}</td></tr>")
+        if row not in seen_rows:
+            seen_rows.add(row)
+            affected_rows.append(row)
     affected = ("<table><tr><th>ベンダー</th><th>製品</th>"
                 "<th>バージョン</th></tr>"
                 + "".join(affected_rows) + "</table>") if affected_rows else "<p>-</p>"
@@ -379,7 +397,8 @@ def render_detail(it):
 <p class="sub"><a href="../index.html">← 一覧へ戻る</a></p>
 <h1>{esc(it['cve_id'])}{kev}</h1>
 <table>{table}</table>
-<h2>説明</h2>{desc or '<p>-</p>'}
+<h2>日本語要約</h2>{summary_block}
+<h2>説明（原文）</h2><details><summary>CVEレコード原文を開く</summary>{desc or '<p>-</p>'}</details>
 <h2>影響範囲</h2>{affected}
 {text_block('対策', it.get('solutions', []))}
 {text_block('回避策', it.get('workarounds', []))}
@@ -435,6 +454,10 @@ def main():
                 old = items.get(item["cve_id"])
                 if old:
                     item["first_seen_at"] = old["first_seen_at"]
+                    for k in ("summary_ja", "summary_source_hash",
+                              "summary_at"):
+                        if old.get(k):
+                            item[k] = old[k]
                 items[item["cve_id"]] = item
                 done += 1
         ledger["items"] = sorted(
@@ -485,6 +508,10 @@ def main():
             old = items.get(item["cve_id"])
             if old:
                 item["first_seen_at"] = old["first_seen_at"]
+                for k in ("summary_ja", "summary_source_hash",
+                          "summary_at"):
+                    if old.get(k):
+                        item[k] = old[k]
             items[item["cve_id"]] = item
             matched += 1
     print(f"matched vendor records: {matched}")
