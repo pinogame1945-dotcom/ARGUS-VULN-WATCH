@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T17:32:04Z",
- "checkpoint_fetch_time": "2026-12-22T17:25:04.225Z",
+ "updated_at": "2026-12-22T19:02:14Z",
+ "checkpoint_fetch_time": "2026-12-22T18:57:26.516Z",
  "count": 1386,
  "items": [
   {
@@ -139,7 +139,7 @@
    "assigner": "apple",
    "date_reserved": "2026-12-04T21:20:14.124Z",
    "date_published": "2026-12-21T20:46:03.450Z",
-   "date_updated": "2026-12-22T04:56:38.620Z",
+   "date_updated": "2026-12-22T18:43:11.841Z",
    "title": null,
    "descriptions": [
     {
@@ -205,10 +205,11 @@
       "other": {
        "type": "ssvc",
        "content": {
-        "timestamp": "2026-12-21T00:00:00+00:00",
+        "id": "CVE-2026-145459",
+        "role": "CISA Coordinator",
         "options": [
          {
-          "Exploitation": "none"
+          "Exploitation": "active"
          },
          {
           "Automatable": "no"
@@ -217,9 +218,8 @@
           "Technical Impact": "total"
          }
         ],
-        "role": "CISA Coordinator",
         "version": "2.0.3",
-        "id": "CVE-2026-145459"
+        "timestamp": "2026-12-22T18:42:04.894766Z"
        }
       }
      }
@@ -234,9 +234,9 @@
    "credit_types": [],
    "kev": null,
    "ssvc": {
-    "timestamp": "2026-12-21T00:00:00+00:00",
+    "timestamp": "2026-12-22T18:42:04.894766Z",
     "options": {
-     "Exploitation": "none",
+     "Exploitation": "active",
      "Automatable": "no",
      "Technical Impact": "total"
     }
@@ -246,11 +246,18 @@
      "url": "https://support.apple.com/en-us/150281",
      "name": null,
      "tags": []
+    },
+    {
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145459",
+     "name": null,
+     "tags": [
+      "government-resource"
+     ]
     }
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145459.json",
    "first_seen_at": "2026-12-22T13:49:10Z",
-   "last_seen_at": "2026-12-22T14:05:53Z"
+   "last_seen_at": "2026-12-22T19:02:14Z"
   },
   {
    "cve_id": "CVE-2026-145443",
