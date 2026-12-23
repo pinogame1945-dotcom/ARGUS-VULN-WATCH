@@ -1,9 +1,486 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T06:03:36Z",
- "checkpoint_fetch_time": "2026-12-23T05:56:19.077Z",
- "count": 2455,
+ "updated_at": "2026-12-23T06:58:09Z",
+ "checkpoint_fetch_time": "2026-12-23T06:52:11.363Z",
+ "count": 2459,
  "items": [
+  {
+   "cve_id": "CVE-2026-144413",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "WooCommerce Multiple Email Recipients"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-12-03T19:23:35.363Z",
+   "date_published": "2026-12-23T06:43:15.394Z",
+   "date_updated": "2026-12-23T06:43:15.394Z",
+   "title": "WooCommerce Multiple Email Recipients <= 1.2.16 - Unauthenticated Privilege Escalation to Administrator",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The WooCommerce Multiple Email Recipients plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in all versions up to, and including, 1.2.16 This is due to the `add_multiple_email_recipients()` function falling back to reading the `_wmep_email_2` parameter directly from `$_REQUEST` — without any capability check or ownership verification — when the target user has no stored `_wmep_email_*` user meta, allowing the attacker-controlled address to be appended to the `$to` recipient string passed to `wp_mail()`. The only protective gate is a WooCommerce lost-password nonce printed on the public unauthenticated form, which is not bound to any specific user and can therefore be scraped and replayed in a single request without any victim interaction. This makes it possible for unauthenticated attackers to inject their own email address into the `customer_reset_password` email flow — which has additional recipients enabled by default — receive the password-reset message containing the reset key, user ID, and login for any targeted account including administrators, and use it to reset that account's password and achieve full account takeover. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "Barn2",
+     "product": "WooCommerce Multiple Email Recipients",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "1.2.16",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-269 Improper Privilege Management",
+       "cweId": "CWE-269",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-269"
+   ],
+   "cvss": {
+    "score": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+       "baseScore": 9.1,
+       "baseSeverity": "CRITICAL"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-12-11T14:06:55.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T17:47:25.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/d8f6237d-8542-48c1-9ba7-cdaf68d051f0?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://www.dropbox.com/scl/fi/8hx62xpxlmqukdcrq5l7e/woocommerce-multiple-email-recipients.zip?rlkey=m4h3qd5yopj3ahu13s44g8o2m&dl=0",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144413.json",
+   "first_seen_at": "2026-12-23T06:58:09Z",
+   "last_seen_at": "2026-12-23T06:58:09Z",
+   "epss_checked": "2026-12-23"
+  },
+  {
+   "cve_id": "CVE-2026-157884",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Site Reviews"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-12-22T14:29:19.666Z",
+   "date_published": "2026-12-23T06:43:15.017Z",
+   "date_updated": "2026-12-23T06:43:15.017Z",
+   "title": "Site Reviews <= 8.3.8 - Unauthenticated Stored Cross-Site Scripting via 'Assigned Post' Filter",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Site Reviews plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'site-reviews[title]' parameter in all versions up to, and including, 8.3.8 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The exploit relies on the admin JavaScript reading the server-rendered span's decoded text content and interpolating it into an Underscore _.template() using raw <%= name %> inside a double-quoted HTML attribute, which allows a literal double-quote — produced by the browser's second round of entity decoding — to break out of the attribute and introduce an executable event handler. Successful exploitation additionally requires an action by an administrator — the attacker cannot trigger the vulnerability on their own."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "geminilabs",
+     "product": "Site Reviews",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "8.3.8",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 6.1,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+       "baseScore": 6.1,
+       "baseSeverity": "MEDIUM"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-12-22T14:46:17.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T18:12:00.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/62a83c0b-01fc-4261-882f-48e55a553841?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/site-reviews/tags/8.3.8/assets/scripts/site-reviews-admin.js",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/site-reviews/tags/8.3.8/plugin/Controllers/ListTableColumns/ColumnFilterAssignedPost.php#L33",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/site-reviews/tags/8.3.8/views/partials/listtable/filter.php#L8",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/site-reviews/tags/8.3.8/plugin/Controllers/Api/Version1/RestSubmissionController.php#L28",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/site-reviews/tags/8.3.8/plugin/Database/ReviewManager.php#L132",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://downloads.wordpress.org/plugin/site-reviews.8.3.9.zip",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157884.json",
+   "first_seen_at": "2026-12-23T06:58:09Z",
+   "last_seen_at": "2026-12-23T06:58:09Z",
+   "epss_checked": "2026-12-23"
+  },
+  {
+   "cve_id": "CVE-2026-15504",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Challan Pro"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-07-12T05:22:18.962Z",
+   "date_published": "2026-12-23T06:43:14.623Z",
+   "date_updated": "2026-12-23T06:43:14.623Z",
+   "title": "Challan Pro <= 5.0.1 - Authenticated (Subscriber+) Arbitrary File Upload via Font Upload AJAX Handler",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Challan Pro plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 5.0.1 via the woo_invoice_font_download_ajax function. This is due to insufficient file type validation that only blocks .zip files and lack of capability checks on the AJAX handler. This makes it possible for authenticated attackers, with subscriber-level access and above, to upload files that may be executable, which makes remote code execution possible. The required nonce can be obtained by any authenticated user from the My Account Orders page, and the default .htaccess protection can be bypassed by uploading a malicious .htaccess file first."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "WebAppick",
+     "product": "Challan Pro",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "5.0.1",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-434 Unrestricted Upload of File with Dangerous Type",
+       "cweId": "CWE-434",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-434"
+   ],
+   "cvss": {
+    "score": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+       "baseScore": 8.8,
+       "baseSeverity": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-11-16T19:52:41.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T00:00:00.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/0cd9c6ba-606a-4337-b1e0-5dd95c67b1c5?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://webappick.com/woo-invoice-pro-changelog/",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/15xxx/CVE-2026-15504.json",
+   "first_seen_at": "2026-12-23T06:58:09Z",
+   "last_seen_at": "2026-12-23T06:58:09Z",
+   "epss_checked": "2026-12-23"
+  },
+  {
+   "cve_id": "CVE-2026-84932",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "WPComplete"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-09-02T16:19:59.502Z",
+   "date_published": "2026-12-23T06:43:14.068Z",
+   "date_updated": "2026-12-23T06:43:14.068Z",
+   "title": "WPComplete <= 2.9.5.8 - Authenticated (Contributor+) Stored Cross-Site Scripting via 'course-custom' Course Name Parameter",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The WPComplete plugin for WordPress is vulnerable to Stored Cross-Site Scripting via 'course-custom' Course Name Parameter in all versions up to, and including, 2.9.5.8 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The injected script executes specifically in an administrator's browser session, as the WPComplete Course Statistics widget is rendered exclusively on the WordPress dashboard for users with the administrator capability."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "stellarwp",
+     "product": "WPComplete",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "2.9.5.8",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 6.4,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 6.4,
+       "baseSeverity": "MEDIUM"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-09-02T16:35:06.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T17:47:25.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/081b96a3-1883-4331-a4c2-0427619e51c3?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/wpcomplete/tags/2.9.5.7/admin/partials/wpcomplete-admin-widget.php#L11",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/wpcomplete/tags/2.9.5.7/includes/class-wpcomplete-common.php#L671",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/wpcomplete/tags/2.9.5.7/admin/class-wpcomplete-admin.php#L1000",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/wpcomplete/tags/2.9.5.7/admin/class-wpcomplete-admin.php#L109",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset?reponame=&new=3731714%40wpcomplete%2Ftags%2F2.9.5.8&old=3653101%40wpcomplete%2Ftags%2F2.9.5.7",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/84xxx/CVE-2026-84932.json",
+   "first_seen_at": "2026-12-23T06:58:09Z",
+   "last_seen_at": "2026-12-23T06:58:09Z",
+   "epss_checked": "2026-12-23"
+  },
   {
    "cve_id": "CVE-2026-154041",
    "state": "PUBLISHED",
