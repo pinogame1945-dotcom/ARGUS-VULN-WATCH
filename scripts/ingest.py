@@ -487,6 +487,48 @@ def is_wp_plugin(it):
     return not core
 
 
+
+def epss_label(it):
+    e = it.get("epss") or {}
+    if e.get("score") is None:
+        return ""
+    return f"EPSS {e['score'] * 100:.1f}%"
+
+
+def update_epss(items):
+    """FIRST公式APIからEPSS（悪用確率）を補完する。1日1回だけ問い合わせる。"""
+    today = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+    targets = [it for it in items.values()
+               if it.get("epss_checked") != today]
+    if not targets:
+        return False
+    changed = False
+    for i in range(0, len(targets), 100):
+        chunk = targets[i:i + 100]
+        ids = ",".join(it["cve_id"] for it in chunk)
+        try:
+            req = urllib.request.Request(
+                f"https://api.first.org/data/v1/epss?cve={ids}",
+                headers={"Accept": "application/json",
+                         "User-Agent": "ARGUS-VULN-WATCH"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                data = json.loads(r.read().decode("utf-8"))
+        except Exception as e:
+            print(f"EPSS取得失敗: {e}", file=sys.stderr)
+            return changed
+        got = {d["cve"]: d for d in data.get("data", [])}
+        for it in chunk:
+            it["epss_checked"] = today
+            d = got.get(it["cve_id"])
+            if d:
+                it["epss"] = {"score": float(d["epss"]),
+                              "percentile": float(d["percentile"]),
+                              "date": d["date"]}
+            changed = True
+    print(f"EPSS updated: {len(targets)} items")
+    return changed
+
+
 def tier_of(it):
     """Display tier. Ledger keeps everything; only display is tiered.
     Unscored items sit in 判定待ち and promote automatically when a
@@ -523,11 +565,13 @@ def card_html(it):
         f"data-score=\"{score if score is not None else -1}\" "
         f"data-published=\"{html.escape(it.get('date_published') or '', quote=True)}\" "
         f"data-detected=\"{html.escape(it.get('first_seen_at') or '', quote=True)}\" "
-        f"data-kev=\"{1 if it.get('kev') else 0}\">"
+        f"data-kev=\"{1 if it.get('kev') else 0}\" "
+        f"data-epss=\"{(it.get('epss') or {}).get('score') or 0}\">"
         f"<span class='cve'>{html.escape(it['cve_id'])}</span>{kev}"
         f"<div class='prod'>{html.escape(it.get('vendor') or '-')} / "
         f"{products}</div>"
-        f"<div class='sub'>{cvss_label(it)} ・ {cwe} ・ "
+        f"<div class='sub'>{cvss_label(it)}"
+        f"{' ・ ' + epss_label(it) if epss_label(it) else ''} ・ {cwe} ・ "
         f"CVE公開 {fmt_jst(it.get('date_published'))} ・ "
         f"ARGUS検知 {fmt_jst(it.get('first_seen_at'))} (JST)</div></a>")
 
@@ -543,7 +587,7 @@ function apply(){
   document.querySelectorAll('.tier').forEach(sec=>{
     const cards=[...sec.querySelectorAll('.card')];
     cards.sort((a,b)=>{
-      if(sort.value==='score')return b.dataset.score-a.dataset.score;
+      if(sort.value==='score'||sort.value==='epss')return b.dataset[sort.value]-a.dataset[sort.value];
       return (b.dataset[sort.value]||'').localeCompare(a.dataset[sort.value]||'');
     });
     const box=sec.querySelector('.cards');
@@ -614,7 +658,7 @@ def render_index(ledger):
 <select id="sort">
 <option value="published">CVE公開が新しい順</option>
 <option value="detected">ARGUS検知が新しい順</option>
-<option value="score">CVSSが高い順</option>
+<option value="score">CVSSが高い順</option><option value="epss">EPSSが高い順</option>
 </select>
 <label class="kevonly"><input id="kev" type="checkbox"> KEVのみ</label>
 <span id="hit" class="meta"></span>
@@ -706,6 +750,13 @@ def render_detail(it):
         ("CVE更新", f"{fmt_jst_year(it.get('date_updated'))} JST"),
         ("ARGUS検知", f"{fmt_jst_year(it.get('first_seen_at'))} JST"),
     ]
+    if it.get("epss"):
+        e = it["epss"]
+        rows.insert(3, ("EPSS（悪用確率）",
+                        f"{e['score'] * 100:.1f}%"
+                        f"<br><span class='sub'>全CVE中 上位"
+                        f"{(1 - e['percentile']) * 100:.1f}%"
+                        f"（{esc(e.get('date'))} 時点・FIRST公式）</span>"))
     if it.get("kev"):
         rows.append(("KEV追加日", esc(it["kev"].get("date_added"))))
     if it.get("ssvc"):
@@ -825,7 +876,7 @@ def main():
                 if old:
                     item["first_seen_at"] = old["first_seen_at"]
                     for k in ("summary_ja", "summary_source_hash",
-                              "summary_at"):
+                              "summary_at", "epss", "epss_checked"):
                         if old.get(k):
                             item[k] = old[k]
                 items[item["cve_id"]] = item
@@ -859,6 +910,15 @@ def main():
         window = [b for b in batches if b.get("fetchTime", "") >= since]
     if not window:
         print("no new delta batches")
+        if update_epss(items):
+            ledger["items"] = sorted(
+                items.values(),
+                key=lambda x: (x.get("date_published") or "", x["cve_id"]),
+                reverse=True)
+            ledger["count"] = len(ledger["items"])
+            ledger["updated_at"] = now_iso()
+            write_outputs(ledger)
+            print("EPSSのみ更新")
         return 0
     latest_fetch = max(b["fetchTime"] for b in window)
     urls = {}
@@ -902,13 +962,14 @@ def main():
             if old:
                 item["first_seen_at"] = old["first_seen_at"]
                 for k in ("summary_ja", "summary_source_hash",
-                          "summary_at"):
+                          "summary_at", "epss", "epss_checked"):
                     if old.get(k):
                         item[k] = old[k]
             items[item["cve_id"]] = item
             matched += 1
     print(f"matched vendor records: {matched}")
 
+    update_epss(items)
     ledger["items"] = sorted(
         items.values(),
         key=lambda x: (x.get("date_published") or "", x["cve_id"]),
