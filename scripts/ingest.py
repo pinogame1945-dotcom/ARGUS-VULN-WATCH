@@ -265,14 +265,35 @@ LICENCE = ("CVE data: Copyright &copy; The MITRE Corporation. CVE is a "
            "reproduced in any copy.")
 
 
+SEV_JA = {"CRITICAL": "緊急", "HIGH": "高", "MEDIUM": "中",
+          "LOW": "低", "NONE": "なし"}
+SSVC_JA = {
+    "Exploitation": ("悪用状況", {"none": "悪用なし", "poc": "PoC公開",
+                                  "active": "悪用中"}),
+    "Automatable": ("自動化可能", {"yes": "はい", "no": "いいえ"}),
+    "Technical Impact": ("技術的影響", {"partial": "部分的", "total": "全面的"}),
+    "Mission & Well-being Impact": ("任務・安全への影響", {}),
+    "Safety Impact": ("安全への影響", {}),
+}
+
+
+def ssvc_ja(opts):
+    parts = []
+    for k, v in opts.items():
+        label, values = SSVC_JA.get(k, (k, {}))
+        parts.append(f"{label}：{values.get(str(v).lower(), v)}")
+    return " ／ ".join(parts)
+
+
 def cvss_label(it):
     cvss = it.get("cvss") or {}
     if cvss.get("score") is None:
         return "CVSS -"
     cls = ("crit" if cvss["score"] >= 9 else
            "high" if cvss["score"] >= 7 else "")
+    sev = SEV_JA.get(cvss.get("severity"), cvss.get("severity") or "")
     return (f"<span class='{cls}'>CVSS {cvss['score']} "
-            f"{html.escape(str(cvss.get('severity') or ''))}</span>")
+            f"{html.escape(str(sev))}</span>")
 
 
 CWE_JA = {
@@ -583,6 +604,7 @@ def render_detail(it):
         ("ベンダー", esc(it.get("vendor"))),
         ("製品", esc(", ".join(it.get("products", [])))),
         ("CVSS", cvss_label(it) + (
+            f"<br><span class='sub'>{esc(cvss_sentence(it.get('cvss')))}</span>"
             f"<br><span class='sub'>{esc((it.get('cvss') or {}).get('vector'))}</span>"
             if it.get("cvss") else "")),
         ("CWE", esc(", ".join(it.get("cwe_ids", [])))),
@@ -596,8 +618,7 @@ def render_detail(it):
         rows.append(("KEV追加日", esc(it["kev"].get("date_added"))))
     if it.get("ssvc"):
         opts = it["ssvc"].get("options") or {}
-        rows.append(("SSVC（CISA判定）", esc(
-            " / ".join(f"{k}: {v}" for k, v in opts.items()))))
+        rows.append(("SSVC（CISA判定）", esc(ssvc_ja(opts))))
     table = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in rows)
 
     if it.get("summary_ja"):
