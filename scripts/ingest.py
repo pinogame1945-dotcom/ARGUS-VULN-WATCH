@@ -249,6 +249,7 @@ th,td{border-bottom:1px solid #2a3342;padding:6px 8px;text-align:left;
 vertical-align:top;overflow-wrap:anywhere}
 th{color:#9aa3ad;font-weight:normal;width:34%}
 a{color:#7db3e8}
+details{margin:18px 0}summary{cursor:pointer;font-size:17px;border-bottom:1px solid #2a3342;padding-bottom:4px}
 footer{color:#9aa3ad;font-size:12px;margin-top:32px}
 .desc{white-space:pre-wrap}
 """
@@ -399,28 +400,80 @@ def template_summary_ja(item):
     return "".join(sentences)
 
 
+def is_exploited(it):
+    ssvc = (it.get("ssvc") or {}).get("options") or {}
+    return bool(it.get("kev")) or ssvc.get("Exploitation") == "active"
+
+
+def is_wp_plugin(it):
+    if it.get("vendor") != "WordPress":
+        return False
+    core = any(str(p).strip().lower() == "wordpress"
+               for p in it.get("products", []))
+    return not core
+
+
+def tier_of(it):
+    """Display tier. Ledger keeps everything; only display is tiered.
+    Unscored items sit in 判定待ち and promote automatically when a
+    later record update adds a score."""
+    if is_wp_plugin(it) and not is_exploited(it):
+        return "wp"
+    score = (it.get("cvss") or {}).get("score")
+    if is_exploited(it) or (score is not None and score >= 9.0):
+        return "alert"
+    if score is None:
+        return "pending"
+    if score >= 8.0:
+        return "watch"
+    if score >= 7.0:
+        return "normal"
+    return "ledger"
+
+
+def card_html(it):
+    kev = "<span class='badge'>KEV</span>" if it.get("kev") else ""
+    products = html.escape(", ".join(it.get("products", [])[:3]) or "-")
+    cwe = html.escape(", ".join(it.get("cwe_ids", [])) or "-")
+    return (
+        f"<a class='card' href='cve/{it['cve_id']}.html'>"
+        f"<span class='cve'>{html.escape(it['cve_id'])}</span>{kev}"
+        f"<div class='prod'>{html.escape(it.get('vendor') or '-')} / "
+        f"{products}</div>"
+        f"<div class='sub'>{cvss_label(it)} ・ {cwe} ・ "
+        f"CVE公開 {fmt_jst(it.get('date_published'))} ・ "
+        f"ARGUS検知 {fmt_jst(it.get('first_seen_at'))} (JST)</div></a>")
+
+
 def render_index(ledger):
-    cards = []
+    tiers = {"alert": [], "watch": [], "normal": [],
+             "pending": [], "wp": [], "ledger": []}
     for it in ledger["items"]:
-        kev = "<span class='badge'>KEV</span>" if it.get("kev") else ""
-        products = html.escape(", ".join(it.get("products", [])[:3]) or "-")
-        cwe = html.escape(", ".join(it.get("cwe_ids", [])) or "-")
-        cards.append(
-            f"<a class='card' href='cve/{it['cve_id']}.html'>"
-            f"<span class='cve'>{html.escape(it['cve_id'])}</span>{kev}"
-            f"<div class='prod'>{html.escape(it.get('vendor') or '-')} / "
-            f"{products}</div>"
-            f"<div class='sub'>{cvss_label(it)} ・ {cwe} ・ "
-            f"CVE公開 {fmt_jst(it.get('date_published'))} ・ "
-            f"ARGUS検知 {fmt_jst(it.get('first_seen_at'))} (JST)</div></a>")
+        tiers[tier_of(it)].append(it)
+
+    def section(title, items, open_=False):
+        if not items:
+            return ""
+        cards = "".join(card_html(it) for it in items)
+        if open_:
+            return f"<h2>{title}（{len(items)}件）</h2>{cards}"
+        return (f"<details><summary>{title}（{len(items)}件）</summary>"
+                f"{cards}</details>")
+
+    body = (
+        section("警戒 — CVSS 9.0以上・悪用中", tiers["alert"], open_=True)
+        + section("注目 — CVSS 8.0〜8.9", tiers["watch"])
+        + section("通常 — CVSS 7.0〜7.9", tiers["normal"])
+        + section("判定待ち — CVSS未採点", tiers["pending"])
+        + section("WordPressプラグイン・テーマ", tiers["wp"]))
     return f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ARGUS VULN WATCH — 脆弱性速報台帳（試作）</title>
 <style>{CSS}</style></head><body><main>
 <h1>ARGUS VULN WATCH</h1>
-<p class="meta">主要ベンダー厳選・脆弱性速報台帳（試作）／掲載 {ledger['count']} 件／台帳更新 {html.escape(str(ledger.get('updated_at')))} (UTC)／出典 CVEProject/cvelistV5</p>
-{''.join(cards)}
+<p class="meta">主要ベンダー厳選・脆弱性速報台帳（試作）／台帳 {ledger['count']} 件／表示は警戒・注目・通常の階層制（CVSS 6.9以下 {len(tiers['ledger'])} 件は台帳のみ）／台帳更新 {html.escape(str(ledger.get('updated_at')))} (UTC)／出典 CVEProject/cvelistV5</p>
+{body}
 <footer>{LICENCE}</footer>
 </main></body></html>
 """
