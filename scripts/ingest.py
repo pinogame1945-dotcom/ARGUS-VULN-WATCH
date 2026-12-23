@@ -216,6 +216,16 @@ def fetch_record(url):
             return url, None
 
 
+def fmt_jst_year(iso):
+    if not iso:
+        return "-"
+    try:
+        t = dt.datetime.fromisoformat(str(iso).replace("Z", "+00:00"))
+        return (t + dt.timedelta(hours=9)).strftime("%Y/%m/%d %H:%M")
+    except ValueError:
+        return str(iso)[:16]
+
+
 def fmt_jst(iso):
     if not iso:
         return "-"
@@ -245,14 +255,14 @@ font-size:12px;margin-left:8px;vertical-align:2px}
 .sub{color:#9aa3ad;font-size:13px}
 .crit{color:#ff7b72;font-weight:bold}.high{color:#ffa657;font-weight:bold}
 table{border-collapse:collapse;width:100%;font-size:14px}
-th,td{border-bottom:1px solid #2a3342;padding:6px 8px;text-align:left;
-vertical-align:top;overflow-wrap:anywhere}
-th{color:#9aa3ad;font-weight:normal;width:34%}
+th,td{border-bottom:1px solid #2a3342;padding:9px 8px;text-align:left;
+vertical-align:top;overflow-wrap:anywhere;line-height:1.75}
+th{color:#9aa3ad;font-weight:normal;width:8.5em;white-space:nowrap}
 a{color:#7db3e8}
 details{margin:18px 0}summary{cursor:pointer;font-size:17px;border-bottom:1px solid #2a3342;padding-bottom:4px}
 .controls{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.controls input[type=search]{flex:1 1 220px}.controls input,.controls select{background:#151c26;color:#e8e4da;border:1px solid #2a3342;border-radius:8px;padding:8px 10px;font-size:15px}.kevonly{display:flex;align-items:center;gap:4px;font-size:14px}
 footer{color:#9aa3ad;font-size:12px;margin-top:32px}
-.desc{white-space:pre-wrap}
+.desc{white-space:pre-wrap;line-height:1.9}
 """
 
 LICENCE = ("CVE data: Copyright &copy; The MITRE Corporation. CVE is a "
@@ -282,7 +292,7 @@ def ssvc_ja(opts):
     for k, v in opts.items():
         label, values = SSVC_JA.get(k, (k, {}))
         parts.append(f"{label}：{values.get(str(v).lower(), v)}")
-    return " ／ ".join(parts)
+    return "\n".join(parts)
 
 
 def cvss_label(it):
@@ -604,27 +614,30 @@ def render_detail(it):
         ("ベンダー", esc(it.get("vendor"))),
         ("製品", esc(", ".join(it.get("products", [])))),
         ("CVSS", cvss_label(it) + (
-            f"<br><span class='sub'>{esc(cvss_sentence(it.get('cvss')))}</span>"
+            "<br><span class='sub'>"
+            + esc(cvss_sentence(it.get('cvss'))).replace("。CVSS", "。<br>CVSS")
+            + "</span>"
             f"<br><span class='sub'>{esc((it.get('cvss') or {}).get('vector'))}</span>"
             if it.get("cvss") else "")),
         ("CWE", esc(", ".join(it.get("cwe_ids", [])))),
         ("採番CNA", esc(it.get("assigner"))),
-        ("CVE公開", f"{fmt_jst(it.get('date_published'))} JST"
-         f"（{esc(it.get('date_published'))}）"),
-        ("CVE更新", f"{fmt_jst(it.get('date_updated'))} JST"),
-        ("ARGUS検知", f"{fmt_jst(it.get('first_seen_at'))} JST"),
+        ("CVE公開", f"{fmt_jst_year(it.get('date_published'))} JST"),
+        ("CVE更新", f"{fmt_jst_year(it.get('date_updated'))} JST"),
+        ("ARGUS検知", f"{fmt_jst_year(it.get('first_seen_at'))} JST"),
     ]
     if it.get("kev"):
         rows.append(("KEV追加日", esc(it["kev"].get("date_added"))))
     if it.get("ssvc"):
         opts = it["ssvc"].get("options") or {}
-        rows.append(("SSVC（CISA判定）", esc(ssvc_ja(opts))))
+        rows.append(("SSVC（CISA判定）", esc(ssvc_ja(opts)).replace("\n", "<br>")))
     table = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in rows)
 
     if it.get("summary_ja"):
-        summary_block = f"<p class='desc'>{esc(it['summary_ja'])}</p>"
+        summary_block = (f"<p class='desc'>"
+                         f"{esc(it['summary_ja']).replace('。', '。\\n')}</p>")
     else:
-        summary_block = (f"<p class='desc'>{esc(template_summary_ja(it))}</p>"
+        summary_block = (f"<p class='desc'>"
+                         f"{esc(template_summary_ja(it)).replace('。', '。\\n')}</p>"
                          "<p class='sub'>構造化情報からの機械生成概要だよぉ。"
                          "警戒分は巡回で日本語要約に置き換わるねぇ。</p>")
     desc = ""
