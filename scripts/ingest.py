@@ -482,6 +482,10 @@ function apply(){
       box.appendChild(c);
     });
     sec.style.display=secShown?'':'none';
+    const cnt=sec.querySelector('.count');
+    if(cnt)cnt.textContent=active
+      ?'（'+secShown+' / '+cnt.dataset.total+'件）'
+      :'（'+cnt.dataset.total+'件）';
     if(sec.tagName==='DETAILS'&&active&&secShown)sec.open=true;
   });
   hit.textContent=active?shown+'件が一致':'';
@@ -502,10 +506,14 @@ def render_index(ledger):
             return ""
         cards = "".join(card_html(it) for it in items)
         if open_:
-            return (f"<section class='tier'><h2>{title}（{len(items)}件）</h2>"
+            return (f"<section class='tier'><h2>{title}"
+                    f"<span class='count' data-total='{len(items)}'>"
+                    f"（{len(items)}件）</span></h2>"
                     f"<div class='cards'>{cards}</div></section>")
-        return (f"<details class='tier'><summary>{title}（{len(items)}件）"
-                f"</summary><div class='cards'>{cards}</div></details>")
+        return (f"<details class='tier'><summary>{title}"
+                f"<span class='count' data-total='{len(items)}'>"
+                f"（{len(items)}件）</span></summary>"
+                f"<div class='cards'>{cards}</div></details>")
 
     vendor_names = sorted({it.get("vendor") for it in ledger["items"]
                            if it.get("vendor")})
