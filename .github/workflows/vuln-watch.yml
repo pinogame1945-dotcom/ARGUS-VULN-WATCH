@@ -9,6 +9,10 @@ on:
         description: "Initial lookback window in hours (only used before the first checkpoint)"
         required: false
         default: "24"
+      force_lookback_hours:
+        description: "Re-scan this many hours regardless of checkpoint (seeding)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -27,6 +31,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           LOOKBACK_HOURS: ${{ inputs.lookback_hours || '24' }}
+          FORCE_LOOKBACK_HOURS: ${{ inputs.force_lookback_hours || '' }}
         run: python3 scripts/ingest.py
       - name: Regenerate outputs
         run: |

@@ -249,7 +249,7 @@ padding:12px 14px;margin:10px 0;color:inherit;text-decoration:none;
 background:#151c26}
 .card:hover{border-color:#4a5a70}
 .cve{font-weight:bold;font-size:16px}
-.badge{background:#8f1d22;color:#fff;border-radius:4px;padding:1px 6px;
+.badge.exc{background:#5b4a8a}.badge{background:#8f1d22;color:#fff;border-radius:4px;padding:1px 6px;
 font-size:12px;margin-left:8px;vertical-align:2px}
 .prod{color:#cfd6df;margin:2px 0}
 .sub{color:#9aa3ad;font-size:13px}
@@ -497,6 +497,8 @@ def tier_of(it):
 
 def card_html(it):
     kev = "<span class='badge'>KEV</span>" if it.get("kev") else ""
+    if it.get("exception_lane"):
+        kev += "<span class='badge exc'>例外レーン</span>"
     products = html.escape(", ".join(it.get("products", [])[:3]) or "-")
     cwe = html.escape(", ".join(it.get("cwe_ids", [])) or "-")
     score = (it.get("cvss") or {}).get("score")
@@ -867,9 +869,22 @@ def main():
                 failures += 1
                 continue
             vendor = match_vendor(record, cna_map, alias_map)
+            exception = False
             if not vendor:
-                continue
+                # Exception lane: outside the vendor list, keep only
+                # exploited items (KEV or SSVC Exploitation=active) so
+                # a MOVEit-class incident is not missed.
+                cna = record.get("containers", {}).get("cna", {})
+                affected = cna.get("affected") or []
+                vendor = (affected[0].get("vendor") if affected else None) \
+                    or record.get("cveMetadata", {}).get("assignerShortName") \
+                    or "不明"
+                exception = True
             item = to_item(record, vendor, seen_at)
+            if exception:
+                if not is_exploited(item):
+                    continue
+                item["exception_lane"] = True
             if not item["cve_id"]:
                 continue
             old = items.get(item["cve_id"])
