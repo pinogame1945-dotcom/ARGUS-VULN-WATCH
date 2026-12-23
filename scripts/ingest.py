@@ -241,7 +241,7 @@ body{background:#10151d;color:#e8e4da;font-family:sans-serif;margin:0;
 padding:20px;line-height:1.6}
 main{max-width:860px;margin:0 auto}
 h1{font-family:serif;letter-spacing:.06em;font-size:26px;margin:0 0 4px}
-h2{font-size:17px;border-bottom:1px solid #2a3342;padding-bottom:4px;
+h2{font-size:17px;margin-top:34px;border-bottom:1px solid #2a3342;padding-bottom:4px;
 margin:28px 0 10px}
 .meta{color:#9aa3ad;font-size:13px}
 .card{display:block;border:1px solid #2a3342;border-radius:10px;
@@ -445,7 +445,9 @@ def template_summary_ja(item):
     products = item.get("products") or [item.get("vendor", "")]
     prod = "、".join(products[:3]) + ("など" if len(products) > 3 else "")
     typ, src = type_phrase(item)
-    sentences = [f"{item.get('vendor','')} {prod}における{typ}。"]
+    vendor = item.get("vendor", "")
+    head = prod if prod.startswith(vendor) else f"{vendor} {prod}"
+    sentences = [f"{head}における{typ}。"]
     vp = version_phrase(item)
     if vp:
         sentences.append(vp + "。")
@@ -670,8 +672,8 @@ def cwe_block(it):
     if not blocks:
         return ""
     return ("<h2>弱点の解説</h2>" + "".join(blocks)
-            + "<p class='sub'>上記は弱点一般の説明だよぉ。"
-              "このCVEで実際に生じる影響は、日本語要約とCVSSを見てねぇ。</p>")
+            + "<p class='sub'>上記は弱点一般の説明です。"
+              "このCVEで実際に生じる影響は、日本語要約とCVSSをご確認ください。</p>")
 
 
 def render_detail(it):
@@ -683,7 +685,10 @@ def render_detail(it):
             f"<br><span class='sub'>{cvss_facts(it.get('cvss'))}</span>"
             f"<br><span class='sub'>{esc((it.get('cvss') or {}).get('vector'))}</span>"
             if it.get("cvss") else "")),
-        ("CWE", esc(", ".join(it.get("cwe_ids", [])))),
+        ("CWE", "<br>".join(
+            esc(c + ("｜" + CWE_MASTER[c]["name_ja"]
+                     if c in CWE_MASTER else ""))
+            for c in it.get("cwe_ids", [])) or "-"),
         ("採番CNA", esc(it.get("assigner"))),
         ("CVE公開", f"{fmt_jst_year(it.get('date_published'))} JST"),
         ("CVE更新", f"{fmt_jst_year(it.get('date_updated'))} JST"),
@@ -702,8 +707,8 @@ def render_detail(it):
     else:
         summary_block = (f"<p class='desc'>"
                          f"{esc(template_summary_ja(it)).replace('。', '。\\n')}</p>"
-                         "<p class='sub'>構造化情報からの機械生成概要だよぉ。"
-                         "警戒分は巡回で日本語要約に置き換わるねぇ。</p>")
+                         "<p class='sub'>構造化情報からの機械生成概要です。"
+                         "警戒分は巡回で日本語要約に置き換わります。</p>")
     desc = ""
     for d in it.get("descriptions", []):
         desc += (f"<p class='desc'>{esc(d.get('value'))}</p>"
