@@ -1,9 +1,4841 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T02:46:25Z",
- "checkpoint_fetch_time": "2026-12-23T02:43:06.514Z",
- "count": 2357,
+ "updated_at": "2026-12-23T03:46:38Z",
+ "checkpoint_fetch_time": "2026-12-23T03:31:55.641Z",
+ "count": 2393,
  "items": [
+  {
+   "cve_id": "CVE-2026-97021",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Pods – Custom Content Types and Fields"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-09-23T20:55:54.664Z",
+   "date_published": "2026-12-23T03:26:15.514Z",
+   "date_updated": "2026-12-23T03:26:15.514Z",
+   "title": "Pods <= 3.3.9.2 - Unauthenticated SQL Injection via 'author_id' Parameter via pick_where Magic Tag",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Pods – Custom Content Types and Fields plugin for WordPress is vulnerable to time-based SQL Injection via the 'author_id' parameter in all versions up to, and including, 3.3.9.2 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. This is only exploitable when an administrator has configured a relationship field with a pick_where fragment containing a {@get.author_id} magic tag and that field is rendered on a public Pods form, which causes the required nonce to be emitted to unauthenticated visitors."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "sc0ttkclark",
+     "product": "Pods – Custom Content Types and Fields",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "3.3.9.2",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-89 Improper Neutralization of Special Elements used in an SQL Command",
+       "cweId": "CWE-89",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-89"
+   ],
+   "cvss": {
+    "score": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+       "baseScore": 7.5,
+       "baseSeverity": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-09-23T21:10:59.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T15:06:47.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/f4c06434-1049-476e-aaca-1c80d2c7b94c?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pods/tags/3.3.9.2/classes/PodsData.php#L2658",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pods/tags/3.3.9.2/classes/fields/pick.php#L2769",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pods/tags/3.3.9.2/classes/fields/pick.php#L3261",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pods/tags/3.3.9.2/includes/data.php#L1938",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3875667/",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3875667/pods/trunk/classes/PodsData.php",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/97xxx/CVE-2026-97021.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-151963",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Event Booking Manager for WooCommerce – Sell Tickets, Event Registration, RSVP & Event Calendar"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-12-14T22:03:36.300Z",
+   "date_published": "2026-12-23T03:26:15.167Z",
+   "date_updated": "2026-12-23T03:26:15.167Z",
+   "title": "Event Booking Manager for WooCommerce <= 5.7.18 - Unauthenticated Stored Cross-Site Scripting via 'mep_event_location_cart' Parameter",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Event Booking Manager for WooCommerce – Sell Tickets, Event Registration, RSVP & Event Calendar plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'mep_event_location_cart' parameter in all versions up to, and including, 5.7.18 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload is normalized into a real HTML element by wp_kses_post() on render, which then triggers WordPress core's tagBox.init() via a forged id=\"tagsdiv-post_tag\" attribute, executing attacker-controlled JavaScript."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "magepeopleteam",
+     "product": "Event Booking Manager for WooCommerce – Sell Tickets, Event Registration, RSVP & Event Calendar",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "5.7.18",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 7.2,
+       "baseSeverity": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-12-14T22:19:09.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T15:22:51.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/e9148c24-a004-4a41-8fcc-eaa25c3d3644?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/mage-eventpress/tags/5.7.17/inc/MPWEM_Woocommerce.php#L105",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/mage-eventpress/tags/5.7.17/inc/MPWEM_Woocommerce.php#L140",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/mage-eventpress/tags/5.7.17/inc/MPWEM_Woocommerce.php#L1360",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://wordpress.org/plugins/mage-eventpress/",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3881325/mage-eventpress/trunk/inc/MPWEM_Woocommerce.php",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151963.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-141369",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Dr. Flex"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-12-01T16:35:33.084Z",
+   "date_published": "2026-12-23T03:26:14.821Z",
+   "date_updated": "2026-12-23T03:26:14.821Z",
+   "title": "Dr. Flex <= 2.0.3 - Unauthenticated SQL Injection via REST Route",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Dr. Flex plugin for WordPress is vulnerable to generic SQL Injection via the 'URL path (WP_REST_Request::get_route())' parameter in all versions up to, and including, 2.0.3 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. Because the vulnerable callback is attached to the global rest_pre_serve_request filter rather than scoped to the plugin's own drflex/v1 namespace, crafted payloads in REST routes from any registered namespace trigger the injection."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "sfaerber",
+     "product": "Dr. Flex",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "2.0.3",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-89 Improper Neutralization of Special Elements used in an SQL Command",
+       "cweId": "CWE-89",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-89"
+   ],
+   "cvss": {
+    "score": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+       "baseScore": 7.5,
+       "baseSeverity": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-12-21T14:08:12.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T14:49:55.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/e2d1c3c0-fd3b-4380-bafe-58c44a13d8ee?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/dr-flex/tags/2.0.3/components/drflex_rest_api.php#L179",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/dr-flex/tags/2.0.3/components/drflex_rest_api.php#L70",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/dr-flex/tags/2.0.3/components/drflex_cache.php#L324",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/dr-flex/tags/2.0.3/components/drflex_rest_api.php#L111",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/dr-flex/tags/2.0.3/components/drflex_rest_api.php#L77",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/dr-flex/tags/2.0.3/components/drflex_rest_api.php#L80",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3883050/dr-flex/trunk/components/drflex_cache.php",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141369.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-142514",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Swift Performance Lite"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-12-02T17:27:13.568Z",
+   "date_published": "2026-12-23T03:26:14.475Z",
+   "date_updated": "2026-12-23T03:26:14.475Z",
+   "title": "Swift Performance Lite <= 2.3.7.6 - Unauthenticated Stored Cross-Site Scripting via Comment Content",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Swift Performance Lite plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment (via WordPress core wp-comments-post.php)' parameter in all versions up to, and including, 2.3.7.6 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The exploit succeeds because WordPress's comment kses allow-list permits the &lt;abbr&gt; element with a title attribute and stores a literal backslash verbatim, meaning the payload bypasses WordPress's own save-time sanitization and the injection is created entirely at render time by Swift Performance Lite's own ob_start-registered DOM re-parser."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "swte",
+     "product": "Swift Performance Lite",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "2.3.7.6",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 5.4,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 5.4,
+       "baseSeverity": "MEDIUM"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-12-22T15:25:34.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/e1f2ace7-1fcc-43da-af36-cb33296f67c3?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/swift-performance-lite/trunk/modules/asset-manager/dom-parser.php#L1637",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/swift-performance-lite/trunk/modules/asset-manager/dom-parser.php#L1481",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/swift-performance-lite/trunk/modules/asset-manager/dom-parser.php#L490",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/swift-performance-lite/trunk/modules/asset-manager/asset-manager.php#L333",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/swift-performance-lite/trunk/modules/asset-manager/asset-manager.php#L309",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142514.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-132185",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Forminator Forms – Contact Form, Payment Form & Custom Form Builder"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-11-18T15:04:38.853Z",
+   "date_published": "2026-12-23T03:26:14.138Z",
+   "date_updated": "2026-12-23T03:26:14.138Z",
+   "title": "Forminator Forms <= 1.58.6 - Unauthenticated Stored DOM-Based Cross-Site Scripting via 'textarea-1' Parameter and 'upload-1' WebVTT File",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Forminator Forms – Contact Form, Payment Form & Custom Form Builder plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'textarea-1' parameter in all versions up to, and including, 1.58.6 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires the targeted form to have a rich-text textarea field and a file-upload field configured with Media Library storage enabled and .vtt files permitted, both of which must be set up by an administrator."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "wpmudev",
+     "product": "Forminator Forms – Contact Form, Payment Form & Custom Form Builder",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "1.58.6",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 5.4,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 5.4,
+       "baseSeverity": "MEDIUM"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-11-18T15:28:29.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T15:16:55.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/dbec3913-571a-4e70-af3e-b766cd5005c3?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/forminator/tags/1.58.6/admin/views/custom-form/entries/content-details.php#L307",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/forminator/tags/1.58.6/library/helpers/helper-forms.php#L1295",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/forminator/tags/1.58.6/library/fields/textarea.php#L408",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/forminator/tags/1.58.6/library/fields/upload.php#L362",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/forminator/tags/1.58.6/library/helpers/helper-forms.php#L1280",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/forminator/tags/1.58.6/library/abstracts/abstract-class-front-action.php#L127",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset?reponame=&new=3870049%40forminator%2Ftags%2F1.59.0&old=3806807%40forminator%2Ftags%2F1.58.6",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132185.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-136556",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Gmedia Photo Gallery"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-11-24T21:11:51.882Z",
+   "date_published": "2026-12-23T03:26:13.789Z",
+   "date_updated": "2026-12-23T03:26:13.789Z",
+   "title": "Gmedia Photo Gallery <= 1.25.5 - Unauthenticated Stored Cross-Site Scripting via 'QUERY_STRING' Server Variable",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Gmedia Photo Gallery plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'QUERY_STRING (array-index key, e.g. qz[...])' parameter in all versions up to, and including, 1.25.5 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The poisoned payload is persisted in a wp_options transient for 24 hours via set_transient() and served verbatim to every anonymous visitor of any page containing a [gmedia] shortcode rendered by the PhotoMania module."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "pasyuk",
+     "product": "Gmedia Photo Gallery",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "1.25.5",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 5.4,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 5.4,
+       "baseSeverity": "MEDIUM"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-12-22T15:10:02.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/db98680d-f906-4ce9-81d3-525551b2ebce?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/grand-media/tags/1.25.2/inc/shortcodes.php#L399",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/grand-media/tags/1.25.2/module/photomania/init.php#L18",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/grand-media/tags/1.25.2/module/photomania/init.php#L375",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/grand-media/tags/1.25.2/inc/shortcodes.php#L384",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/grand-media/tags/1.25.2/admin/ajax.php#L2438",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3877667/grand-media/trunk/inc/shortcodes.php",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136556.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-152972",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Element Invader – Template Kits for Elementor"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-12-15T20:21:22.805Z",
+   "date_published": "2026-12-23T03:26:13.436Z",
+   "date_updated": "2026-12-23T03:26:13.436Z",
+   "title": "Element Invader <= 1.2.5 - Authenticated (Subscriber+) Path Traversal to Arbitrary File Read via 'generate_zip' AJAX Action 'post' Parameter",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Element Invader – Template Kits for Elementor plugin for WordPress is vulnerable to Directory Traversal in all versions up to, and including, 1.2.5 via the 'post' parameter parameter. This makes it possible for authenticated attackers, with subscriber-level access and above, to read the contents of arbitrary files on the server, which can contain sensitive information."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "elementinvader",
+     "product": "Element Invader – Template Kits for Elementor",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "1.2.5",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-22 Improper Limitation of a Pathname to a Restricted Directory",
+       "cweId": "CWE-22",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-22"
+   ],
+   "cvss": {
+    "score": 6.5,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+       "baseScore": 6.5,
+       "baseSeverity": "MEDIUM"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-12-15T20:36:16.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T15:09:03.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/d469fb5f-c042-45e4-972f-ea08a481d24c?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/elementinvader/trunk/includes/class-elementinvader.php?rev=3441588#L173",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/elementinvader/trunk/admin/class-elementinvader-admin.php?rev=3441588#L108",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/elementinvader/trunk/application/controllers/Elementinvader.php?rev=3441588#L703",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/elementinvader/trunk/application/controllers/Elementinvader.php#L569",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/elementinvader/trunk/application/controllers/Elementinvader.php#L697",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/elementinvader/trunk/admin/class-elementinvader-admin.php#L108",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/elementinvader/trunk/vendor/Winter_MVC/core/mvc_loader.php#L128",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/elementinvader/trunk/application/controllers/Elementinvader.php#L701",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/elementinvader/trunk/application/controllers/Elementinvader.php#L703",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/elementinvader/trunk/includes/class-elementinvader.php#L172",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://wordpress.org/plugins/elementinvader/",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152972.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-136940",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Newsletters"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-11-25T15:30:35.339Z",
+   "date_published": "2026-12-23T03:26:13.089Z",
+   "date_updated": "2026-12-23T03:26:13.089Z",
+   "title": "Newsletters <= 4.18.3 - Unauthenticated SQL Injection via 'fieldsconditions' Parameter",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Newsletters plugin for WordPress is vulnerable to time-based SQL Injection via the 'fieldsconditions' parameter in all versions up to, and including, 4.18.3 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "contrid",
+     "product": "Newsletters",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "4.18.3",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-89 Improper Neutralization of Special Elements used in an SQL Command",
+       "cweId": "CWE-89",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-89"
+   ],
+   "cvss": {
+    "score": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+       "baseScore": 7.5,
+       "baseSeverity": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-11-25T15:46:08.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T15:21:36.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/d202a13a-946f-4ff0-8b27-c70f4c99ddf8?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/newsletters-lite/tags/4.18.3/helpers/db.php#L930",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/newsletters-lite/tags/4.18.3/models/subscriber.php#L998",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/newsletters-lite/tags/4.18.3/models/subscriber.php#L1139",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/newsletters-lite/tags/4.18.3/models/subscriber.php#L1506",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/newsletters-lite/tags/4.18.3/models/subscriber.php#L721",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/newsletters-lite/tags/4.18.3/wp-mailinglist.php#L1899",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136940.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-149543",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Accept Donations with PayPal & Stripe"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-12-10T13:38:48.770Z",
+   "date_published": "2026-12-23T03:26:12.726Z",
+   "date_updated": "2026-12-23T03:26:12.726Z",
+   "title": "Accept Donations with PayPal & Stripe <= 1.5.8 - Authenticated (Contributor+) Stored Cross-Site Scripting via 'wpedon_button_stripe_width' and 'wpedon_button_donation_text' Shortcode-Driven Post Meta",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Accept Donations with PayPal & Stripe plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wpedon_button_stripe_width / wpedon_button_donation_text' parameter in all versions up to, and including, 1.5.8 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Because wpedon_shortcode() never verifies that the referenced post ID belongs to a donation button post type, a Contributor can store a malicious payload in the unprotected wpedon_button_stripe_width or wpedon_button_donation_text meta keys on their own draft post and embed the [wpedon] shortcode in submitted content, causing the payload to fire when an editor or administrator previews or publishes the post."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "scottpaterson",
+     "product": "Accept Donations with PayPal & Stripe",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "1.5.8",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 6.4,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 6.4,
+       "baseSeverity": "MEDIUM"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-12-10T13:54:43.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T14:51:27.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/d069a649-b5e5-4ba7-be69-1ce317d5a372?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/easy-paypal-donation/tags/1.5.8/includes/public_shortcode.php#L557",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/easy-paypal-donation/tags/1.5.8/includes/public_shortcode.php#L447",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/easy-paypal-donation/tags/1.5.8/core/Base/Stripe.php#L412",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/easy-paypal-donation/tags/1.5.8/includes/public_shortcode.php#L94",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/easy-paypal-donation/tags/1.5.8/includes/public_shortcode.php#L24",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149543.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-132782",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "EazyDocs – AI Powered Knowledge Base, Wiki, Documentation & FAQ Builder"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-11-18T23:31:16.741Z",
+   "date_published": "2026-12-23T03:26:12.364Z",
+   "date_updated": "2026-12-23T03:26:12.364Z",
+   "title": "EazyDocs <= 2.15.1 - Authenticated (Contributor+) Stored Cross-Site Scripting via 'ezd_doc_layout' Parameter",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The EazyDocs – AI Powered Knowledge Base, Wiki, Documentation & FAQ Builder plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'ezd_doc_layout' parameter in all versions up to, and including, 2.15.1 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires the attacker to have edit rights on an onepage-docs post, which on default installations is restricted to administrators but becomes accessible to Contributors or Authors when the plugin's docs-write-access setting grants those roles edit access, or when an administrator assigns post ownership to a lower-privileged user."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "spiderdevs",
+     "product": "EazyDocs – AI Powered Knowledge Base, Wiki, Documentation & FAQ Builder",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "2.15.1",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 6.4,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 6.4,
+       "baseSeverity": "MEDIUM"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-11-23T14:21:15.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T14:51:03.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/c5542020-891d-4bf0-9f7a-eb608f647433?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/eazydocs/tags/2.15.1/includes/Admin/Admin.php#L475",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/eazydocs/tags/2.15.1/includes/functions.php#L1605",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/eazydocs/tags/2.15.1/includes/functions.php#L1599",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://wordpress.org/plugins/eazydocs/#developers",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3876530/eazydocs/trunk/includes/Admin/Admin.php",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132782.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-130324",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Asset CleanUp: Page Speed Booster"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-11-16T22:29:18.205Z",
+   "date_published": "2026-12-23T03:26:12.030Z",
+   "date_updated": "2026-12-23T03:26:12.030Z",
+   "title": "Asset CleanUp: Page Speed Booster <= 1.4.1.0 - Unauthenticated Stored Cross-Site Scripting via Comment Content",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Asset CleanUp: Page Speed Booster plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment (comment body sent to wp-comments-post.php)' parameter in all versions up to, and including, 1.4.1.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload only becomes persistent after an administrator triggers the Alternative Assets scan via the wpassetcleanup_alternative_assets_fetch AJAX action, at which point the attacker-controlled conditional comment value is written to the wpassetcleanup_global_data option and rendered on every subsequent Overview and CSS/JS Manager page view, persisting even after the original comment is deleted. Successful exploitation additionally requires an action by an administrator — the attacker cannot trigger the vulnerability on their own."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "gabelivan",
+     "product": "Asset CleanUp: Page Speed Booster",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "1.4.1.0",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 6.1,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+       "baseScore": 6.1,
+       "baseSeverity": "MEDIUM"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-11-16T22:46:41.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T15:23:30.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/c1f02a1c-e4f2-4403-82be-5595f8d9d715?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/wp-asset-clean-up/tags/1.4.0.7/classes/Misc.php#L29",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/wp-asset-clean-up/tags/1.4.0.7/classes/Admin/Overview.php#L1794",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/wp-asset-clean-up/tags/1.4.0.7/classes/Admin/Overview.php#L1833",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/wp-asset-clean-up/tags/1.4.0.7/templates/_common/asset-manager/asset-row-handle.php#L57",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/wp-asset-clean-up/tags/1.4.0.7/classes/Update.php#L1603",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/wp-asset-clean-up/tags/1.4.0.7/classes/Admin/Overview.php#L1854",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/wp-asset-clean-up/tags/1.4.0.7/classes/Admin/AlternativeAssetsAdmin.php#L735",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/130xxx/CVE-2026-130324.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-131839",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "WP EasyCart: Shopping Cart and eCommerce Store"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-11-17T23:19:06.531Z",
+   "date_published": "2026-12-23T03:26:11.691Z",
+   "date_updated": "2026-12-23T03:26:11.691Z",
+   "title": "WP EasyCart: Shopping Cart and eCommerce Store <= 6.0.9 - Unauthenticated Stored Cross-Site Scripting via Newsletter 'ec_newsletter_name' Parameter",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The WP EasyCart: Shopping Cart and eCommerce Store plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'ec_newsletter_name' parameter in all versions up to, and including, 6.0.9 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload is stored via a single unauthenticated POST to any front-end URL and fires when an administrator clicks the subscriber's email or Edit row action in the Subscribers admin table, requiring no further interaction from the attacker."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "levelfourstorefront",
+     "product": "WP EasyCart: Shopping Cart and eCommerce Store",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "6.0.9",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 7.2,
+       "baseSeverity": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-11-17T23:34:39.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T15:17:47.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/b510c5bf-e8af-4d55-b43d-21a275b31825?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/wp-easycart/tags/6.0.7/wpeasycart.php#L2134",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/wp-easycart/tags/6.0.7/admin/inc/wp_easycart_admin_subscriber_table.php#L106",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/wp-easycart/tags/6.0.7/admin/js/settings-lists-v2.js#L301",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/wp-easycart/tags/6.0.7/admin/js/settings-lists-v2.js#L5",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset?old_path=/wp-easycart/tags/6.0.9&new_path=/wp-easycart/tags/6.0.10",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/131xxx/CVE-2026-131839.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-118069",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Schema & Structured Data for WP & AMP"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-10-27T15:51:05.032Z",
+   "date_published": "2026-12-23T03:26:11.352Z",
+   "date_updated": "2026-12-23T03:26:11.352Z",
+   "title": "Schema & Structured Data for WP & AMP <= 1.71.1 - Unauthenticated Stored Cross-Site Scripting via 'saswp_review_text' Parameter",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Schema & Structured Data for WP & AMP plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'saswp_review_text' parameter in all versions up to, and including, 1.71.1 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful execution requires an administrator to approve the pending submitted review and the site to be configured with a Reviews Collection using a 'Before/After Content' display rule — both the plugin's intended operating configuration for user-submitted reviews."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "magazine3",
+     "product": "Schema & Structured Data for WP & AMP",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "1.71.1",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 7.2,
+       "baseSeverity": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-11-19T12:26:09.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T15:22:02.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/aa873134-11e4-4f8a-8e41-f8a44c47d505?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/schema-and-structured-data-for-wp/tags/1.68/modules/reviews/class-saswp-reviews-service.php#L1117",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/schema-and-structured-data-for-wp/tags/1.68/admin_section/common-function.php#L5163",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/schema-and-structured-data-for-wp/tags/1.68/modules/reviews/class-saswp-reviews-service.php#L126",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/schema-and-structured-data-for-wp/tags/1.68/modules/reviews/class-saswp-reviews-form.php#L83",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/schema-and-structured-data-for-wp/tags/1.68/modules/reviews/class-saswp-reviews-collection.php#L45",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/schema-and-structured-data-for-wp/tags/1.68/modules/tinymce/register-shortcodes.php#L224",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/schema-and-structured-data-for-wp/tags/1.68/modules/tinymce/register-shortcodes.php#L81",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://github.com/ahmedkaludi/schema-and-structured-data-for-wp",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3779765/schema-and-structured-data-for-wp/trunk/modules/reviews/class-saswp-reviews-service.php",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/118xxx/CVE-2026-118069.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-136948",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Texty – SMS Notification for WordPress, WooCommerce, Dokan and more"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-11-25T15:55:50.464Z",
+   "date_published": "2026-12-23T03:26:10.981Z",
+   "date_updated": "2026-12-23T03:26:10.981Z",
+   "title": "Texty <= 2.2.0 - Unauthenticated Stored Cross-Site Scripting via 'billing_address.first_name' Parameter",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Texty – SMS Notification for WordPress, WooCommerce, Dokan and more plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'billing_address.first_name' parameter in all versions up to, and including, 2.2.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This requires that an administrator has pre-enabled the Texty 'Customer – When Order Status is Processing' notification (disabled by default), and that a site administrator or shop manager subsequently opens the affected order's edit screen to trigger execution."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "wedevs",
+     "product": "Texty – SMS Notification for WordPress, WooCommerce, Dokan and more",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "2.2.0",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 7.2,
+       "baseSeverity": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-11-27T03:07:15.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T15:10:34.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/a21fd3fb-f856-4a7b-babb-54ad34354e7d?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/texty/tags/2.2.0/includes/Notifications/WC/Base.php#L132",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/texty/tags/2.2.0/includes/Notifications/Notification.php#L279",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/texty/tags/2.2.0/includes/Notifications/WC/Base.php#L339",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/texty/tags/2.2.0/includes/Notifications/WC/ProcessingCustomer.php#L17",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3834264/texty/trunk/includes/Notifications/WC/Base.php",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136948.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-135658",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "No External Links"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-11-23T22:17:47.652Z",
+   "date_published": "2026-12-23T03:26:10.642Z",
+   "date_updated": "2026-12-23T03:26:10.642Z",
+   "title": "No External Links <= 5.3.1 - Unauthenticated Stored Cross-Site Scripting via Comment Content",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The No External Links plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 5.3.1 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This requires the plugin's mask_comments option to be enabled, which is the default configuration when PHP output_buffering is off; additionally, exploitation of the unauthenticated vector requires a prior benign comment from the attacker's identity to pass the initial moderation gate, after which subsequent comments from that identity are published without moderation under WordPress's default comment_previously_approved setting."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "mihdan",
+     "product": "No External Links",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "5.3.1",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 5.4,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 5.4,
+       "baseSeverity": "MEDIUM"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-11-23T22:33:26.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T15:08:42.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/a061652a-bbd1-4b88-aca0-7e134f04071d?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/mihdan-no-external-links/tags/5.3.0/includes/Main.php#L296",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/mihdan-no-external-links/tags/5.3.0/includes/Main.php#L580",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/mihdan-no-external-links/tags/5.3.0/public/Frontend.php#L221",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/mihdan-no-external-links/tags/5.3.0/public/Frontend.php#L394",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://github.com/mihdan/mihdan-no-external-links/commit/13dfa1650439260172e36ef501273053d0ba5277",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3876573/mihdan-no-external-links/trunk/public/Frontend.php",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/135xxx/CVE-2026-135658.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-104997",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "WP EasyCart: Shopping Cart and eCommerce Store"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-10-02T19:57:36.707Z",
+   "date_published": "2026-12-23T03:26:10.299Z",
+   "date_updated": "2026-12-23T03:26:10.299Z",
+   "title": "Shopping Cart & eCommerce Store <= 6.0.1 - Unauthenticated Authentication Bypass to Account Takeover via User Sync Password Reset via EasyCart Registration Email Collision",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Shopping Cart & eCommerce Store (WP EasyCart) plugin for WordPress is vulnerable to authentication bypass leading to account takeover in versions up to, and including, 6.0.1 This is due to two logic flaws in the User Sync workflow enabled by the vendor-documented wp_easycart_sync_wordpress_users filter: (1) process_register() checks only whether the submitted email collides with an existing ec_user row and never with the wp_users table, so an unauthenticated visitor may open an EasyCart session bound to an existing Administrator's email address, and the ensuing WP_Error from wp_insert_user() is discarded, and (2) process_update_password() calls wp_set_password() on any WordPress account matched by the session email — with no ownership pairing, no role check, and BEFORE it inspects the return value of ec_db::update_password(), which had rejected the wrong EasyCart current password. This makes it possible for unauthenticated attackers to reset the password of an arbitrary WordPress user, including an Administrator, on sites that have enabled the documented User Sync callback, granting complete account takeover."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "levelfourstorefront",
+     "product": "WP EasyCart: Shopping Cart and eCommerce Store",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "6.0.1",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-287 Improper Authentication",
+       "cweId": "CWE-287",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-287"
+   ],
+   "cvss": {
+    "score": 5.3,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+       "baseScore": 5.3,
+       "baseSeverity": "MEDIUM"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-10-02T20:12:30.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T15:08:19.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/9ddda3b8-fd9c-40c6-a5cb-b2d05a1dde84?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/wp-easycart/tags/6.0.1/inc/classes/account/ec_accountpage.php#L1856",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/wp-easycart/tags/6.0.1/inc/classes/account/ec_accountpage.php#L1496",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/wp-easycart/tags/6.0.1/inc/classes/account/ec_accountpage.php#L1587",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/wp-easycart/tags/6.0.1/inc/classes/account/ec_accountpage.php#L1848",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/wp-easycart/tags/6.0.1/inc/classes/core/ec_db.php#L3798",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset?old_path=/wp-easycart/tags/6.0.1&new_path=/wp-easycart/tags/6.0.2",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/104xxx/CVE-2026-104997.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-135674",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Debug Log Manager – Conveniently Monitor and Inspect Errors"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-11-23T23:00:55.095Z",
+   "date_published": "2026-12-23T03:26:09.935Z",
+   "date_updated": "2026-12-23T03:26:09.935Z",
+   "title": "Debug Log Manager <= 2.5.3 - Unauthenticated Stored Cross-Site Scripting via log_js_errors 'message' Parameter via ThickBox Title Reflection",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Debug Log Manager – Conveniently Monitor and Inspect Errors plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'message' parameter in all versions up to, and including, 2.5.3 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This requires the plugin's Error Logging feature to be enabled, which causes the necessary nonce to be publicly exposed on every front-end page and allows unauthenticated attackers to submit log entries to the AJAX endpoint without authentication. Successful exploitation additionally requires an action by an administrator — the attacker cannot trigger the vulnerability on their own."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "qriouslad",
+     "product": "Debug Log Manager – Conveniently Monitor and Inspect Errors",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "2.5.3",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 4.7,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:L/A:N",
+       "baseScore": 4.7,
+       "baseSeverity": "MEDIUM"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-12-22T14:32:10.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/979d8036-4611-4971-b029-330d960219ee?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/debug-log-manager/tags/2.5.3/classes/class-debug-log.php#L1918",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/debug-log-manager/tags/2.5.3/classes/class-debug-log.php#L2284",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/debug-log-manager/tags/2.5.3/classes/class-debug-log.php#L2144",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/debug-log-manager/tags/2.5.3/classes/class-debug-log.php#L2062",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/debug-log-manager/tags/2.5.3/bootstrap.php#L567",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/debug-log-manager/tags/2.5.3/bootstrap.php#L134",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset?reponame=&new=3871634%40debug-log-manager%2Ftags%2F2.6.0&old=3754121%40debug-log-manager%2Ftags%2F2.5.3",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/135xxx/CVE-2026-135674.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-142459",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Dokan: AI Powered WooCommerce Multivendor Marketplace Solution – Build Your Own Amazon, eBay, Etsy"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-12-02T16:23:17.217Z",
+   "date_published": "2026-12-23T03:26:09.593Z",
+   "date_updated": "2026-12-23T03:26:09.593Z",
+   "title": "Dokan: AI Powered WooCommerce Multivendor Marketplace Solution <= 5.3.8 - Unauthenticated Stored Cross-Site Scripting via Order Note",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Dokan: AI Powered WooCommerce Multivendor Marketplace Solution – Build Your Own Amazon, eBay, Etsy plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'note' parameter in all versions up to, and including, 5.3.8 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. A vendor account required to authenticate the REST request is freely obtainable, as activating Dokan enables WooCommerce's My Account registration and Dokan's default appearance settings allow any visitor to self-register with the seller (Subscriber-level) role. Successful exploitation additionally requires an action by an administrator — the attacker cannot trigger the vulnerability on their own. Exploitation by unauthenticated attackers requires that dokan's default appearance setting show_register_as_vendor remains at its default 'on' (Dokan's own activation already enables WooCommerce My-account registration). On a default installation, where that is not configured, the vulnerability requires attackers with custom-level access and above."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "dokaninc",
+     "product": "Dokan: AI Powered WooCommerce Multivendor Marketplace Solution – Build Your Own Amazon, eBay, Etsy",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "5.3.8",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 6.1,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+       "baseScore": 6.1,
+       "baseSeverity": "MEDIUM"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-12-02T16:41:37.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T14:48:34.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/90bfb115-bb69-47e7-a2a9-7259ea2e8cb8?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/dokan-lite/tags/5.3.8/includes/REST/OrderController.php#L137",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/dokan-lite/tags/5.3.8/includes/REST/OrderController.php#L663",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/dokan-lite/tags/5.3.8/includes/Assets.php#L458",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/dokan-lite/tags/5.3.8/includes/Assets.php#L1031",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/dokan-lite/tags/5.3.8/includes/Install/Installer.php#L258",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/dokan-lite/tags/5.3.8/includes/Registration.php#L108",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142459.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-151991",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "eCommerce Product Catalog"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-12-14T22:13:02.221Z",
+   "date_published": "2026-12-23T03:26:09.247Z",
+   "date_updated": "2026-12-23T03:26:09.247Z",
+   "title": "eCommerce Product Catalog <= 3.7.0 - Unauthenticated SQL Injection via 'query_vars' Parameter",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The eCommerce Product Catalog plugin for WordPress is vulnerable to generic SQL Injection via the 'query_vars' parameter in all versions up to, and including, 3.7.0 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. The nonce checks present in the handler do not function as an authorization boundary because both required nonces are localized into the ic_ajax JavaScript object and printed to every unauthenticated visitor of a public catalog page via wp_localize_script."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "implecode",
+     "product": "eCommerce Product Catalog",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "3.7.0",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-89 Improper Neutralization of Special Elements used in an SQL Command",
+       "cweId": "CWE-89",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-89"
+   ],
+   "cvss": {
+    "score": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+       "baseScore": 7.5,
+       "baseSeverity": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-12-14T22:28:54.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T15:25:21.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/840c4948-fc06-4885-8a58-510bcfb338f1?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/ecommerce-product-catalog/trunk/includes/class-ic-catalog-ajax.php#L157",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/ecommerce-product-catalog/trunk/includes/class-ic-catalog-ajax.php#L103",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/ecommerce-product-catalog/trunk/includes/class-ic-catalog-ajax.php#L43",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/ecommerce-product-catalog/trunk/includes/class-ic-catalog-ajax.php#L431",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3872687/ecommerce-product-catalog/trunk",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3872687/ecommerce-product-catalog/trunk/includes/class-ic-catalog-ajax.php",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151991.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-96569",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Pods – Custom Content Types and Fields"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-09-23T13:24:40.174Z",
+   "date_published": "2026-12-23T03:26:08.888Z",
+   "date_updated": "2026-12-23T03:26:08.888Z",
+   "title": "Pods <= 3.3.9.2 - Unauthenticated Stored Cross-Site Scripting via Comment Meta via Pods 'Code' Field",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Pods – Custom Content Types and Fields plugin for WordPress is vulnerable to Stored Cross-Site Scripting via Comment Meta via Pods 'Code' Field in all versions up to, and including, 3.3.9.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. A comment must be approved before the injected payload is rendered on the front-end, but because WordPress comment moderation reviews only comment_content and not the separate Pods meta field, a moderator approving the comment does not see or neutralize the payload."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "sc0ttkclark",
+     "product": "Pods – Custom Content Types and Fields",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "3.3.9.2",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 7.2,
+       "baseSeverity": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-09-23T13:43:38.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T15:10:33.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/84060b27-c020-4582-9c3b-dfd669d89e8b?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pods/tags/3.3.9.2/classes/PodsField.php#L963",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pods/tags/3.3.9.2/classes/fields/code.php#L121",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pods/tags/3.3.9.2/classes/fields/code.php#L73",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pods/tags/3.3.9.2/classes/PodsMeta.php#L2938",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pods/tags/3.3.9.2/classes/PodsMeta.php#L2585",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3875667/",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3875667/pods/trunk/classes/PodsField.php",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/96xxx/CVE-2026-96569.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-136602",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "GEO Plugin by Squirrly SEO"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-11-24T22:05:42.672Z",
+   "date_published": "2026-12-23T03:26:08.535Z",
+   "date_updated": "2026-12-23T03:26:08.535Z",
+   "title": "GEO Plugin by Squirrly SEO <= 14.2.17 - Unauthenticated Stored Cross-Site Scripting via Comment 'title' Attribute",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The GEO Plugin by Squirrly SEO plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 14.2.17 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires both the sq_auto_links and sq_external_blank plugin options to be enabled, and the comment must either pass moderator approval or be submitted by an author with a previously approved comment."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "cifi",
+     "product": "GEO Plugin by Squirrly SEO",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "14.2.17",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 7.2,
+       "baseSeverity": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-11-24T22:23:05.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T15:10:41.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/6630b959-4c1f-43e6-8545-7b6f43aff467?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/squirrly-seo/tags/14.2.12/models/Frontend.php#L1186",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/squirrly-seo/tags/14.2.12/models/Frontend.php#L158",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/squirrly-seo/tags/14.2.12/models/Frontend.php#L54",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3823666/squirrly-seo/trunk/models/Frontend.php",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3838467/squirrly-seo/trunk/models/Frontend.php",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136602.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-100183",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Pods – Custom Content Types and Fields"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-09-25T13:39:32.112Z",
+   "date_published": "2026-12-23T03:26:08.178Z",
+   "date_updated": "2026-12-23T03:26:08.178Z",
+   "title": "Pods <= 3.3.9.2 - Authenticated (Subscriber+) Stored Cross-Site Scripting via 'pods_field_website' Parameter",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Pods – Custom Content Types and Fields plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'pods_field_website' parameter in all versions up to, and including, 3.3.9.2 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "sc0ttkclark",
+     "product": "Pods – Custom Content Types and Fields",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "3.3.9.2",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 6.4,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 6.4,
+       "baseSeverity": "MEDIUM"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-09-25T13:54:38.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T15:06:35.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/6377cae9-2b52-46e2-8cc8-faf3289403d2?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pods/tags/3.3.9.2/classes/fields/website.php#L133",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pods/tags/3.3.9.2/classes/fields/website.php#L287",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pods/tags/3.3.9.2/classes/PodsAPI.php#L11775",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pods/tags/3.3.9.2/classes/PodsAdmin.php#L4161",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pods/tags/3.3.9.2/classes/PodsAdmin.php#L62",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3875667/",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3875667/pods/trunk/classes/fields/website.php",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/100xxx/CVE-2026-100183.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-152848",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Opti-Behavior – Heatmaps, Funnels & Shop Analytics for WooCommerce"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-12-15T18:36:41.625Z",
+   "date_published": "2026-12-23T03:26:07.842Z",
+   "date_updated": "2026-12-23T03:26:07.842Z",
+   "title": "Opti-Behavior <= 1.11.3.1 - Unauthenticated Stored Cross-Site Scripting via 'CF-IPCountry' Header",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Opti-Behavior – Heatmaps, Funnels & Shop Analytics for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'HTTP_CF_IPCOUNTRY' parameter in all versions up to, and including, 1.11.3.1 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful exploitation requires that the site is not fronted by Cloudflare (which would overwrite the header at the edge) and that the attacker's synthetic visitor accumulates enough total session time to appear in the widget's top 10, both of which are achievable with a small number of crafted heartbeat requests."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "optiuser",
+     "product": "Opti-Behavior – Heatmaps, Funnels & Shop Analytics for WooCommerce",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "1.11.3.1",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 5.4,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 5.4,
+       "baseSeverity": "MEDIUM"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-12-15T18:51:50.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T15:10:29.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/63477de9-dc94-4c7a-99d7-360cf4288e24?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/opti-behavior/tags/1.11.3.1/assets/js/dashboard.js#L5870",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/opti-behavior/tags/1.11.3.1/admin/class-opti-behavior-heatmap-ajax-handler.php#L2349",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/opti-behavior/tags/1.11.3.1/admin/class-opti-behavior-heatmap-ajax-handler.php#L1234",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/opti-behavior/tags/1.11.3.1/includes/trait-opti-behavior-ajax-handlers.php#L909",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/opti-behavior/tags/1.11.3.1/admin/class-opti-behavior-heatmap-ajax-handler.php#L3528",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3877466/opti-behavior/trunk/assets/js/dashboard.js",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152848.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-128103",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Newsletters"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-11-12T22:21:41.624Z",
+   "date_published": "2026-12-23T03:26:07.479Z",
+   "date_updated": "2026-12-23T03:26:07.479Z",
+   "title": "Newsletters <= 4.18.3 - Unauthenticated Stored Cross-Site Scripting via Subscriber Field",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Newsletters plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'firstname' parameter in all versions up to, and including, 4.18.3 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload stored in the firstname subscriber field is injected into the newsletter buffer after wp_kses_post filtering occurs, and htmlspecialchars_decode() subsequently undoes any residual entity encoding, ensuring the unescaped script reaches the final echo when any visitor — including an administrator — opens the online newsletter view link."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "contrid",
+     "product": "Newsletters",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "4.18.3",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 7.2,
+       "baseSeverity": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-11-12T22:37:28.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T15:09:02.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/55952ab4-36d8-477f-b9a7-173c6d9e8643?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/newsletters-lite/tags/4.18.3/wp-mailinglist.php#L2528",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/newsletters-lite/tags/4.18.3/wp-mailinglist-plugin.php#L9799",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/newsletters-lite/tags/4.18.3/wp-mailinglist-plugin.php#L10146",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/newsletters-lite/tags/4.18.3/wp-mailinglist.php#L1899",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/newsletters-lite/tags/4.18.3/models/subscriber.php#L894",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/128xxx/CVE-2026-128103.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-133328",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "WP QuickLaTeX"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-11-19T17:15:20.433Z",
+   "date_published": "2026-12-23T03:26:07.078Z",
+   "date_updated": "2026-12-23T03:26:07.078Z",
+   "title": "WP QuickLaTeX <= 3.8.10 - Unauthenticated Stored Cross-Site Scripting via Comment Field",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The WP QuickLaTeX plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 3.8.10 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. An unauthenticated attacker need only have one comment approved to enable auto-approval of subsequent malicious comments site-wide."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "advanpix",
+     "product": "WP QuickLaTeX",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "3.8.10",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 7.2,
+       "baseSeverity": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-12-22T15:25:19.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/30dad2fc-40b9-4c8e-bafa-25177ba11944?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/wp-quicklatex/tags/3.8.9/wp-quicklatex.php#L1668",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/wp-quicklatex/tags/3.8.9/wp-quicklatex.php#L1808",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/wp-quicklatex/tags/3.8.9/wp-quicklatex.php#L1831",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/wp-quicklatex/tags/3.8.9/wp-quicklatex.php#L287",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3873368/wp-quicklatex/trunk/wp-quicklatex.php",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133328.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-129324",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "OceanWP"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-11-14T02:16:59.315Z",
+   "date_published": "2026-12-23T03:26:06.690Z",
+   "date_updated": "2026-12-23T03:26:06.690Z",
+   "title": "OceanWP <= 4.2.9 - Unauthenticated Stored DOM-Based Cross-Site Scripting via 'data-mfp-src' Attribute / 'mfp-inline' Class on Post-Content Image Links",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The OceanWP theme for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'post_content (a.mfp-inline / a[data-mfp-src])' parameter in all versions up to, and including, 4.2.9 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The injected script executes only when a visitor clicks the crafted image link to trigger the lightbox; when the clicking user is an authenticated Administrator, the demonstrated exploit chain achieves full Administrator account takeover. Exploitation by unauthenticated attackers requires that wP User Frontend (or an equivalent frontend-submission plugin) installed and configured with Post Permission = Guest Post on a form embedded in a public page. On a default installation, where that is not configured, the vulnerability requires attackers with contributor-level access and above."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "oceanwp",
+     "product": "OceanWP",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "4.2.9",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 7.2,
+       "baseSeverity": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-11-14T02:34:40.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T15:08:59.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/2ca2b341-4d49-4de6-af1b-f8a8634ed714?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://themes.trac.wordpress.org/browser/oceanwp/4.2.8/assets/src/js/theme/ow-lightbox.js#L24",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://themes.trac.wordpress.org/browser/oceanwp/4.2.8/assets/src/js/theme/ow-lightbox.js#L88",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://themes.trac.wordpress.org/browser/oceanwp/4.2.8/assets/js/vendors/magnific-popup.min.js#L4",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://themes.trac.wordpress.org/browser/oceanwp/4.2.8/functions.php#L662",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://themes.trac.wordpress.org/browser/oceanwp/4.3.0/assets/src/js/theme/ow-lightbox.js#L54",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/129xxx/CVE-2026-129324.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-144262",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Embed Privacy"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-12-03T15:16:44.608Z",
+   "date_published": "2026-12-23T03:26:06.332Z",
+   "date_updated": "2026-12-23T03:26:06.332Z",
+   "title": "Embed Privacy <= 1.14.0 - Authenticated (Subscriber+) Stored DOM-Based Cross-Site Scripting via wpForo Forum Post Body",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Embed Privacy plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'thread[body]' parameter in all versions up to, and including, 1.14.0 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This requires the wpForo board page to be built with Elementor, as the vulnerable code path runs through the Elementor YouTube overlay integration."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "epiphyt",
+     "product": "Embed Privacy",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "1.14.0",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 6.4,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 6.4,
+       "baseSeverity": "MEDIUM"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-12-22T15:25:01.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/2ca15d4f-fc79-48bf-85a4-931f72ad71b1?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/embed-privacy/tags/1.14.0/assets/js/elementor-video.js#L49",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/embed-privacy/tags/1.14.0/assets/js/elementor-video.js#L122",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/embed-privacy/tags/1.14.0/inc/integration/class-elementor.php#L83",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/embed-privacy/tags/1.14.0/inc/embed/class-template.php#L297",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/embed-privacy/tags/1.14.0/assets/js/embed-privacy.js#L310",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/embed-privacy/tags/1.14.0/inc/integration/class-wpforo-embeds.php#L56",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3868026/embed-privacy/trunk/assets/js/elementor-video.js",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144262.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-149704",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Easy PayPal Events & Tickets"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-12-10T15:50:54.893Z",
+   "date_published": "2026-12-23T03:26:05.944Z",
+   "date_updated": "2026-12-23T03:26:05.944Z",
+   "title": "Easy PayPal Events & Tickets <= 1.4.3 - Cross-Site Request Forgery to Arbitrary Post Deletion via 'order' Parameter",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Easy PayPal Events & Tickets plugin for WordPress is vulnerable to Cross-Site Request Forgery in all versions up to, and including, 1.4.3. This is due to missing or incorrect nonce validation on the wpeevent_plugin_orders function. This makes it possible for unauthenticated attackers to permanently force-delete any post, page, or order by supplying an arbitrary post ID via a forged request via a forged request granted they can trick a site administrator into performing an action such as clicking on a link."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "scottpaterson",
+     "product": "Easy PayPal Events & Tickets",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "1.4.3",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-352 Cross-Site Request Forgery",
+       "cweId": "CWE-352",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-352"
+   ],
+   "cvss": {
+    "score": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H",
+       "baseScore": 8.1,
+       "baseSeverity": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-12-10T16:06:04.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T14:52:10.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/2afc7b35-5b34-4896-9f85-474234ab5b4f?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/easy-paypal-events-tickets/tags/1.4.3/includes/private_orders.php#L625",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/easy-paypal-events-tickets/tags/1.4.3/includes/private_orders.php#L610",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/easy-paypal-events-tickets/tags/1.4.3/includes/private_orders.php#L253",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset?reponame=&old=3876053%40easy-paypal-events-tickets&new=3876053%40easy-paypal-events-tickets",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149704.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-151748",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Events Manager – Calendar, Bookings, Tickets, Appointments and more!"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-12-14T17:59:16.635Z",
+   "date_published": "2026-12-23T03:26:05.600Z",
+   "date_updated": "2026-12-23T03:26:05.600Z",
+   "title": "Events Manager <= 7.10.1 - Unauthenticated Stored Cross-Site Scripting via Location Name",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Events Manager – Calendar, Bookings, Tickets, Appointments and more! plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'location_name' parameter in all versions up to, and including, 7.10.1 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This requires the \"Allow anonymous event submissions\" plugin option to be enabled, which permits unauthenticated visitors to create locations via the public [event_form] shortcode."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "netweblogic",
+     "product": "Events Manager – Calendar, Bookings, Tickets, Appointments and more!",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "7.10.1",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 5.4,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 5.4,
+       "baseSeverity": "MEDIUM"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-12-14T18:20:20.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T15:25:58.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/24fa66d1-3cc7-4f31-9349-72d228a5bfaa?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/events-manager/tags/7.8/templates/placeholders/locationmap.php#L29",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/events-manager/tags/7.8/includes/js/events-manager.js#L2700",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/events-manager/tags/7.8/includes/js/events-manager.js#L2489",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/events-manager/tags/7.8/classes/em-location.php#L302",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/events-manager/tags/7.8/classes/em-location.php#L407",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3876443/events-manager",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3876443/events-manager/trunk/includes/js/events-manager.js",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151748.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-147790",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Essential Addons for Elementor – Popular Elementor Templates & Widgets"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-12-08T22:14:31.835Z",
+   "date_published": "2026-12-23T03:26:05.248Z",
+   "date_updated": "2026-12-23T03:26:05.248Z",
+   "title": "Essential Addons for Elementor <= 6.8.12 - Unauthenticated Stored Cross-Site Scripting via 'cart_item_data[i][name]' Parameter",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Essential Addons for Elementor – Popular Elementor Templates & Widgets plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'cart_item_data[i][name]' parameter in all versions up to, and including, 6.8.12 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The nonce required to reach the vulnerable handler is freely obtainable by unauthenticated users via the plugin's own wp_ajax_nopriv_eael_get_token endpoint, and the payload is persisted as an order item meta_key upon guest checkout, with downstream wp_kses_post() output insufficient to neutralize it due to an allowed-tag/allowed-attribute bypass using the WordPress core post.js script gadget."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "wpdevteam",
+     "product": "Essential Addons for Elementor – Popular Elementor Templates & Widgets",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "6.8.12",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 7.2,
+       "baseSeverity": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-12-08T22:29:46.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T15:22:00.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/21970e8f-508a-4b71-80f9-c77c3194e6a3?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/essential-addons-for-elementor-lite/tags/6.8.11/includes/Traits/Ajax_Handler.php#L1167",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/essential-addons-for-elementor-lite/tags/6.8.11/includes/Traits/Ajax_Handler.php#L1162",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/essential-addons-for-elementor-lite/tags/6.8.11/includes/Traits/Ajax_Handler.php#L44",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/essential-addons-for-elementor-lite/tags/6.8.11/includes/Traits/Ajax_Handler.php#L1922",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/essential-addons-for-elementor-lite/tags/6.8.12/includes/Traits/Ajax_Handler.php#L1167",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/essential-addons-for-elementor-lite/tags/6.8.12/includes/Traits/Ajax_Handler.php#L1189",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/essential-addons-for-elementor-lite/tags/6.8.12/includes/Traits/Ajax_Handler.php#L1162",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/essential-addons-for-elementor-lite/tags/6.8.12/includes/Traits/Ajax_Handler.php#L1921",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/essential-addons-for-elementor-lite/tags/6.8.12/includes/Traits/Ajax_Handler.php#L44",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3875116/essential-addons-for-elementor-lite/trunk/includes/Traits/Ajax_Handler.php",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147790.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-141427",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Gift Wrapper for WooCommerce"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-12-01T18:59:54.144Z",
+   "date_published": "2026-12-23T03:26:04.884Z",
+   "date_updated": "2026-12-23T03:26:04.884Z",
+   "title": "Gift Wrapper for WooCommerce <= 6.32 - Unauthenticated Stored Cross-Site Scripting via 'note' Parameter",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Gift Wrapper for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'note' parameter in all versions up to, and including, 6.32 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "webfactory",
+     "product": "Gift Wrapper for WooCommerce",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "6.32",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 7.2,
+       "baseSeverity": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-12-02T11:06:23.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T15:17:37.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/1e69662a-45c4-4eb2-9edc-3424d8997ae6?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/woocommerce-gift-wrapper/tags/6.32/includes/class-gift-wrapper-wrapping.php#L304",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/woocommerce-gift-wrapper/tags/6.32/includes/class-gift-wrapper-wrapping.php#L864",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/woocommerce-gift-wrapper/tags/6.32/includes/class-gift-wrapper-wrapping.php#L44",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/woocommerce-gift-wrapper/tags/6.32/templates/wcgwp/v6/peri-cart/modal.php#L134",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/woocommerce-gift-wrapper/tags/6.33",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141427.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-137142",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Forminator Forms – Contact Form, Payment Form & Custom Form Builder"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-11-25T19:53:43.155Z",
+   "date_published": "2026-12-23T03:26:04.501Z",
+   "date_updated": "2026-12-23T03:26:04.501Z",
+   "title": "Forminator Forms <= 1.58.6 - Unauthenticated Stored Cross-Site Scripting via 'text-1[question_description]' Parameter",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Forminator Forms – Contact Form, Payment Form & Custom Form Builder plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'text-1[question_description]' parameter in all versions up to, and including, 1.58.6 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful exploitation requires the administrator to open the affected submission on the Submissions detail screen and click the stored ThickBox anchor link, at which point WordPress ThickBox decodes the entity-encoded title attribute and injects it into the page via innerHTML, executing the payload in the administrator origin. Successful exploitation additionally requires an action by an administrator — the attacker cannot trigger the vulnerability on their own."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "wpmudev",
+     "product": "Forminator Forms – Contact Form, Payment Form & Custom Form Builder",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "1.58.6",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 6.1,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+       "baseScore": 6.1,
+       "baseSeverity": "MEDIUM"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-11-25T20:10:04.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T15:22:30.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/17dbfa12-a044-45f5-8dc2-b3d72802f16f?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/forminator/tags/1.58.6/admin/views/custom-form/entries/content-details.php#L244",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/forminator/tags/1.58.6/library/helpers/helper-forms.php#L1472",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/forminator/tags/1.58.6/library/model/class-form-entry-model.php#L1832",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/forminator/tags/1.58.6/library/class-core.php#L837",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/forminator/tags/1.58.6/library/abstracts/abstract-class-front-action.php#L127",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/forminator/tags/1.58.6/library/helpers/helper-fields.php#L135",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/forminator/tags/1.58.6/library/abstracts/abstract-class-front-action.php#L1010",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset?reponame=&new=3870049%40forminator%2Ftags%2F1.59.0&old=3806807%40forminator%2Ftags%2F1.58.6",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137142.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-141366",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Dokan: AI Powered WooCommerce Multivendor Marketplace Solution – Build Your Own Amazon, eBay, Etsy"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-12-01T16:33:54.109Z",
+   "date_published": "2026-12-23T03:26:04.149Z",
+   "date_updated": "2026-12-23T03:26:04.149Z",
+   "title": "Dokan: AI Powered WooCommerce Multivendor Marketplace Solution <= 5.3.8 - Unauthenticated Stored Cross-Site Scripting via 'customer_note' Parameter",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Dokan: AI Powered WooCommerce Multivendor Marketplace Solution – Build Your Own Amazon, eBay, Etsy plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'customer_note' parameter in all versions up to, and including, 5.3.8 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload is delivered via a guest checkout through the WooCommerce Store API (POST /wp-json/wc/store/v1/checkout) with no authentication required, and execution is triggered by any mouse movement over the full-viewport anchor injected into the order-details view."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "dokaninc",
+     "product": "Dokan: AI Powered WooCommerce Multivendor Marketplace Solution – Build Your Own Amazon, eBay, Etsy",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "5.3.8",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 7.2,
+       "baseSeverity": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-12-01T16:51:03.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T14:49:10.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/14c2d231-0c44-489c-9468-a98b197a95df?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/dokan-lite/tags/5.3.8/templates/orders/details.php#L285",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/dokan-lite/tags/5.3.8/assets/vendors/tooltips/tooltips.js#L254",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/dokan-lite/tags/5.3.8/includes/Dashboard/Templates/Orders.php#L82",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141366.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-149925",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "GeoDirectory – WP Business Directory Plugin and Classified Listings Directory"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-12-10T21:50:48.441Z",
+   "date_published": "2026-12-23T03:26:03.787Z",
+   "date_updated": "2026-12-23T03:26:03.787Z",
+   "title": "GeoDirectory <= 2.8.211 - Unauthenticated Stored DOM-Based Cross-Site Scripting via 'data-bs-indicators-class' Attribute",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The GeoDirectory – WP Business Directory Plugin and Classified Listings Directory plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'post_content' parameter in all versions up to, and including, 2.8.211 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The malicious payload is only triggered when the carousel indicators branch executes, which requires the listing to contain at least two .col children with a data-with-items value of 1; this condition is easily satisfied by an attacker crafting the listing description, and the payload fires automatically for any user — including an administrator reviewing the default-pending listing — who views the affected listing page."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "paoltaia",
+     "product": "GeoDirectory – WP Business Directory Plugin and Classified Listings Directory",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "2.8.211",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 7.2,
+       "baseSeverity": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-12-10T22:06:37.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T15:06:36.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/1377deb0-f7a1-43e2-b190-27afa64b9b06?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/geodirectory/tags/2.8.210/assets/aui/js/geodirectory.js#L2170",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/geodirectory/tags/2.8.210/includes/custom-fields/output-functions.php#L1920",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/geodirectory/tags/2.8.210/includes/class-geodir-post-data.php#L1847",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/geodirectory/tags/2.8.210/assets/aui/js/geodirectory.js#L2181",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/geodirectory/tags/2.8.210/includes/class-geodir-ajax.php#L832",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/geodirectory/tags/2.8.210/includes/class-geodir-post-data.php#L830",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/geodirectory/tags/2.8.210/assets/aui/js/geodirectory.js#L2182",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/geodirectory/tags/2.8.210/includes/class-geodir-post-data.php#L824",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/geodirectory/tags/2.8.210/includes/class-geodir-ajax.php#L830",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/geodirectory/tags/2.8.211/assets/aui/js/geodirectory.js#L2182",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/geodirectory/tags/2.8.211/assets/aui/js/geodirectory.js#L2170",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/geodirectory/tags/2.8.211/includes/class-geodir-ajax.php#L833",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/geodirectory/tags/2.8.211/includes/class-geodir-post-data.php#L1847",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/geodirectory/tags/2.8.211/includes/custom-fields/output-functions.php#L1957",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/geodirectory/tags/2.8.211/includes/formatting-functions.php#L753",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/geodirectory/tags/2.8.211/includes/class-geodir-post-data.php#L830",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://github.com/AyeCode/geodirectory/archive/refs/heads/master.zip",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3873521/geodirectory/trunk/includes/class-geodir-post-data.php",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149925.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-115511",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Pods – Custom Content Types and Fields"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-10-22T16:42:42.229Z",
+   "date_published": "2026-12-23T03:26:03.436Z",
+   "date_updated": "2026-12-23T03:26:03.436Z",
+   "title": "Pods <= 3.3.9.2 - Unauthenticated SQL Injection via '_pods_id' Parameter",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Pods – Custom Content Types and Fields plugin for WordPress is vulnerable to generic SQL Injection via the '_pods_id[sql]' parameter in all versions up to, and including, 3.3.9.2 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. This is possible because the AJAX dispatcher treats process_form as having custom_nonce=true with no priv entry, causing both the login/nonce gate and the capability gate to be bypassed entirely before attacker-supplied SQL reaches execution, with the handler's own nonce checks running only after the query has already completed."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "sc0ttkclark",
+     "product": "Pods – Custom Content Types and Fields",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "3.3.9.2",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-89 Improper Neutralization of Special Elements used in an SQL Command",
+       "cweId": "CWE-89",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-89"
+   ],
+   "cvss": {
+    "score": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+       "baseScore": 7.5,
+       "baseSeverity": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-10-22T16:58:14.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T15:17:52.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/0763a6bf-d770-40d3-b6cc-0d8033ddbe91?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pods/tags/3.3.9.2/classes/PodsData.php#L2658",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pods/tags/3.3.9.2/classes/PodsData.php#L993",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pods/tags/3.3.9.2/classes/PodsData.php#L719",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pods/tags/3.3.9.2/src/Pods/Pod_Manager.php#L94",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pods/tags/3.3.9.2/includes/classes.php#L81",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pods/tags/3.3.9.2/classes/PodsAPI.php#L11796",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pods/tags/3.3.9.2/classes/PodsAdmin.php#L4291",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pods/tags/3.3.9.2/classes/PodsAdmin.php#L62",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3875667/",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3875667/pods/trunk/classes/PodsData.php",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/115xxx/CVE-2026-115511.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
+  {
+   "cve_id": "CVE-2026-151676",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Events Manager – Calendar, Bookings, Tickets, Appointments and more!"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-12-14T15:22:53.633Z",
+   "date_published": "2026-12-23T03:26:02.910Z",
+   "date_updated": "2026-12-23T03:26:02.910Z",
+   "title": "Events Manager <= 7.10.1 - Unauthenticated Stored Cross-Site Scripting via Event Description",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Events Manager – Calendar, Bookings, Tickets, Appointments and more! plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'content' parameter in all versions up to, and including, 7.10.1 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This requires the dbem_events_anonymous_submissions option to be enabled with a Guest Default User configured with the edit_events capability, allowing unauthenticated visitors to submit events that are stored as pending and later viewed by administrators or other site users."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "netweblogic",
+     "product": "Events Manager – Calendar, Bookings, Tickets, Appointments and more!",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "7.10.1",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 7.2,
+       "baseSeverity": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-12-14T15:40:06.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T15:22:38.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/01836eb0-3aff-493f-b7ef-a6dcdfe14b3e?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/events-manager/tags/7.8/includes/js/events-manager.js#L3605",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/events-manager/tags/7.8/includes/js/events-manager.js#L3611",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/events-manager/tags/7.8/classes/em-event.php#L983",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3876443/events-manager",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3876443/events-manager/trunk/includes/js/events-manager.js",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151676.json",
+   "first_seen_at": "2026-12-23T03:46:38Z",
+   "last_seen_at": "2026-12-23T03:46:38Z"
+  },
   {
    "cve_id": "CVE-2026-120682",
    "state": "PUBLISHED",
