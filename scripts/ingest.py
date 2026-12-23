@@ -536,6 +536,11 @@ def tier_of(it):
     if is_wp_plugin(it) and not is_exploited(it):
         return "wp"
     score = (it.get("cvss") or {}).get("score")
+    if it.get("vendor_id") == "linux" and not is_exploited(it):
+        # Kernel CVE volume is bulk/unscored: dedicated lane, and only
+        # CVSS >= 7.0 is listed; the rest stays ledger-only and promotes
+        # automatically when a score or exploitation flag arrives.
+        return "kernel" if (score is not None and score >= 7.0) else "ledger"
     if is_exploited(it) or (score is not None and score >= 9.0):
         return "alert"
     if score is None:
@@ -616,7 +621,7 @@ apply();
 
 def render_index(ledger):
     tiers = {"alert": [], "watch": [], "normal": [],
-             "pending": [], "wp": [], "ledger": []}
+             "pending": [], "wp": [], "kernel": [], "ledger": []}
     for it in ledger["items"]:
         tiers[tier_of(it)].append(it)
 
@@ -644,14 +649,15 @@ def render_index(ledger):
         + section("注目 — CVSS 8.0〜8.9", tiers["watch"])
         + section("通常 — CVSS 7.0〜7.9", tiers["normal"])
         + section("判定待ち — CVSS未採点", tiers["pending"])
-        + section("WordPressプラグイン・テーマ", tiers["wp"]))
+        + section("WordPressプラグイン・テーマ", tiers["wp"])
+        + section("Linuxカーネル — CVSS 7.0以上", tiers["kernel"]))
     return f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>脆弱性情報 — ARGUS</title>
 <link rel="stylesheet" href="style.css"></head><body><main>{NAV}
 <h1>脆弱性速報台帳</h1>
-<p class="meta">主要ベンダー厳選・脆弱性速報台帳／台帳 {ledger['count']} 件／表示は警戒・注目・通常の階層制（CVSS 6.9以下 {len(tiers['ledger'])} 件は台帳のみ）／台帳更新 {html.escape(str(ledger.get('updated_at')))} (UTC)／出典 CVEProject/cvelistV5</p>
+<p class="meta">主要ベンダー厳選・脆弱性速報台帳／台帳 {ledger['count']} 件／表示は警戒・注目・通常の階層制（台帳のみ {len(tiers['ledger'])} 件。LinuxカーネルはCVSS 7.0以上のみ表示）／台帳更新 {html.escape(str(ledger.get('updated_at')))} (UTC)／出典 CVEProject/cvelistV5</p>
 <div class="controls">
 <input id="q" type="search" placeholder="CVE番号・ベンダー・製品・CWEで検索">
 <select id="vendor"><option value="">全ベンダー</option>{vendor_options}</select>
@@ -832,16 +838,23 @@ def render_detail(it):
 
 def write_outputs(ledger):
     with open(LEDGER_PATH, "w", encoding="utf-8") as f:
-        json.dump(ledger, f, ensure_ascii=False, indent=1)
+        json.dump(ledger, f, ensure_ascii=False, separators=(",", ":"))
         f.write(chr(10))
     with open(os.path.join(ROOT, "style.css"), "w", encoding="utf-8") as f:
         f.write(CSS)
     with open(INDEX_PATH, "w", encoding="utf-8") as f:
         f.write(render_index(ledger))
     os.makedirs("cve", exist_ok=True)
+    listed = set()
     for it in ledger["items"]:
+        if tier_of(it) == "ledger":
+            continue
+        listed.add(f"{it['cve_id']}.html")
         with open(f"cve/{it['cve_id']}.html", "w", encoding="utf-8") as f:
             f.write(render_detail(it))
+    for name in os.listdir("cve"):
+        if name.endswith(".html") and name not in listed:
+            os.remove(os.path.join("cve", name))
 
 
 def main():
