@@ -1,9 +1,593 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T07:31:17Z",
- "checkpoint_fetch_time": "2026-12-23T07:26:28.140Z",
- "count": 6741,
+ "updated_at": "2026-12-23T07:47:05Z",
+ "checkpoint_fetch_time": "2026-12-23T07:44:53.553Z",
+ "count": 6745,
  "items": [
+  {
+   "cve_id": "CVE-2026-158518",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Testimonial Slider"
+   ],
+   "assigner": "Patchstack",
+   "date_reserved": "2026-12-23T05:40:01.890Z",
+   "date_published": "2026-12-23T07:40:34.504Z",
+   "date_updated": "2026-12-23T07:40:34.504Z",
+   "title": "WordPress Testimonial Slider plugin < 3.0.6 - Content Injection vulnerability",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Mamunur Rashid Testimonial Slider testimonial-slider-and-showcase allows Code Injection.This issue affects Testimonial Slider: from n/a before 3.0.6.",
+     "supportingMedia": [
+      {
+       "type": "text/html",
+       "base64": false,
+       "value": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Mamunur Rashid Testimonial Slider testimonial-slider-and-showcase allows Code Injection.<p>This issue affects Testimonial Slider: from n/a before 3.0.6.</p>"
+      }
+     ]
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "Mamunur Rashid",
+     "product": "Testimonial Slider",
+     "packageName": "testimonial-slider-and-showcase",
+     "collectionURL": "https://wordpress.org/plugins",
+     "defaultStatus": "unaffected",
+     "versions": [
+      {
+       "version": "0",
+       "versionType": "custom",
+       "status": "affected",
+       "lessThan": "3.0.6",
+       "changes": [
+        {
+         "at": "3.0.6",
+         "status": "unaffected"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "cweId": "CWE-80",
+       "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS)",
+       "lang": "en",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-80"
+   ],
+   "cvss": {
+    "score": 5.3,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Patchstack",
+     "metric": {
+      "format": "CVSS",
+      "scenarios": [
+       {
+        "lang": "en",
+        "value": "GENERAL"
+       }
+      ],
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+       "baseScore": 5.3,
+       "baseSeverity": "MEDIUM",
+       "attackVector": "NETWORK",
+       "attackComplexity": "LOW",
+       "privilegesRequired": "NONE",
+       "userInteraction": "NONE",
+       "scope": "UNCHANGED",
+       "confidentialityImpact": "LOW",
+       "integrityImpact": "NONE",
+       "availabilityImpact": "NONE"
+      }
+     }
+    }
+   ],
+   "solutions": [
+    {
+     "lang": "en",
+     "value": "Update the WordPress Testimonial Slider plugin to the latest available version (at least 3.0.6).",
+     "supportingMedia": [
+      {
+       "type": "text/html",
+       "base64": false,
+       "value": "Update the WordPress Testimonial Slider plugin to the latest available version (at least 3.0.6)."
+      }
+     ]
+    }
+   ],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [
+    {
+     "capecId": "CAPEC-242",
+     "descriptions": [
+      {
+       "lang": "en",
+       "value": "Code Injection"
+      }
+     ]
+    }
+   ],
+   "timeline": [],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://patchstack.com/database/wordpress/plugin/testimonial-slider-and-showcase/vulnerability/wordpress-testimonial-slider-plugin-3-0-6-content-injection-vulnerability-2?_s_id=cve",
+     "name": null,
+     "tags": [
+      "vdb-entry"
+     ]
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158518.json",
+   "first_seen_at": "2026-12-23T07:47:05Z",
+   "last_seen_at": "2026-12-23T07:47:05Z",
+   "epss_checked": "2026-12-23"
+  },
+  {
+   "cve_id": "CVE-2026-158517",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Team"
+   ],
+   "assigner": "Patchstack",
+   "date_reserved": "2026-12-23T05:40:01.890Z",
+   "date_published": "2026-12-23T07:40:34.368Z",
+   "date_updated": "2026-12-23T07:40:34.368Z",
+   "title": "WordPress Team plugin < 6.0.8 - Cross Site Scripting (XSS) vulnerability",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Mamunur Rashid Team tlp-team allows Stored XSS.This issue affects Team: from n/a before 6.0.8.",
+     "supportingMedia": [
+      {
+       "type": "text/html",
+       "base64": false,
+       "value": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Mamunur Rashid Team tlp-team allows Stored XSS.<p>This issue affects Team: from n/a before 6.0.8.</p>"
+      }
+     ]
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "Mamunur Rashid",
+     "product": "Team",
+     "packageName": "tlp-team",
+     "collectionURL": "https://wordpress.org/plugins",
+     "defaultStatus": "unaffected",
+     "versions": [
+      {
+       "version": "0",
+       "versionType": "custom",
+       "status": "affected",
+       "lessThan": "6.0.8",
+       "changes": [
+        {
+         "at": "6.0.8",
+         "status": "unaffected"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "cweId": "CWE-79",
+       "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+       "lang": "en",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 6.5,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Patchstack",
+     "metric": {
+      "format": "CVSS",
+      "scenarios": [
+       {
+        "lang": "en",
+        "value": "GENERAL"
+       }
+      ],
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L",
+       "baseScore": 6.5,
+       "baseSeverity": "MEDIUM",
+       "attackVector": "NETWORK",
+       "attackComplexity": "LOW",
+       "privilegesRequired": "LOW",
+       "userInteraction": "REQUIRED",
+       "scope": "CHANGED",
+       "confidentialityImpact": "LOW",
+       "integrityImpact": "LOW",
+       "availabilityImpact": "LOW"
+      }
+     }
+    }
+   ],
+   "solutions": [
+    {
+     "lang": "en",
+     "value": "Update the WordPress Team plugin to the latest available version (at least 6.0.8).",
+     "supportingMedia": [
+      {
+       "type": "text/html",
+       "base64": false,
+       "value": "Update the WordPress Team plugin to the latest available version (at least 6.0.8)."
+      }
+     ]
+    }
+   ],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [
+    {
+     "capecId": "CAPEC-592",
+     "descriptions": [
+      {
+       "lang": "en",
+       "value": "Stored XSS"
+      }
+     ]
+    }
+   ],
+   "timeline": [],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://patchstack.com/database/wordpress/plugin/tlp-team/vulnerability/wordpress-team-plugin-6-0-8-cross-site-scripting-xss-vulnerability-3?_s_id=cve",
+     "name": null,
+     "tags": [
+      "vdb-entry"
+     ]
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158517.json",
+   "first_seen_at": "2026-12-23T07:47:05Z",
+   "last_seen_at": "2026-12-23T07:47:05Z",
+   "epss_checked": "2026-12-23"
+  },
+  {
+   "cve_id": "CVE-2026-158516",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Team"
+   ],
+   "assigner": "Patchstack",
+   "date_reserved": "2026-12-23T05:40:01.890Z",
+   "date_published": "2026-12-23T07:40:02.817Z",
+   "date_updated": "2026-12-23T07:40:02.817Z",
+   "title": "WordPress Team plugin < 6.0.8 - Cross Site Scripting (XSS) vulnerability",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Mamunur Rashid Team tlp-team allows Stored XSS.This issue affects Team: from n/a before 6.0.8.",
+     "supportingMedia": [
+      {
+       "type": "text/html",
+       "base64": false,
+       "value": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Mamunur Rashid Team tlp-team allows Stored XSS.<p>This issue affects Team: from n/a before 6.0.8.</p>"
+      }
+     ]
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "Mamunur Rashid",
+     "product": "Team",
+     "packageName": "tlp-team",
+     "collectionURL": "https://wordpress.org/plugins",
+     "defaultStatus": "unaffected",
+     "versions": [
+      {
+       "version": "0",
+       "versionType": "custom",
+       "status": "affected",
+       "lessThan": "6.0.8",
+       "changes": [
+        {
+         "at": "6.0.8",
+         "status": "unaffected"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "cweId": "CWE-79",
+       "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+       "lang": "en",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 6.5,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Patchstack",
+     "metric": {
+      "format": "CVSS",
+      "scenarios": [
+       {
+        "lang": "en",
+        "value": "GENERAL"
+       }
+      ],
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L",
+       "baseScore": 6.5,
+       "baseSeverity": "MEDIUM",
+       "attackVector": "NETWORK",
+       "attackComplexity": "LOW",
+       "privilegesRequired": "LOW",
+       "userInteraction": "REQUIRED",
+       "scope": "CHANGED",
+       "confidentialityImpact": "LOW",
+       "integrityImpact": "LOW",
+       "availabilityImpact": "LOW"
+      }
+     }
+    }
+   ],
+   "solutions": [
+    {
+     "lang": "en",
+     "value": "Update the WordPress Team plugin to the latest available version (at least 6.0.8).",
+     "supportingMedia": [
+      {
+       "type": "text/html",
+       "base64": false,
+       "value": "Update the WordPress Team plugin to the latest available version (at least 6.0.8)."
+      }
+     ]
+    }
+   ],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [
+    {
+     "capecId": "CAPEC-592",
+     "descriptions": [
+      {
+       "lang": "en",
+       "value": "Stored XSS"
+      }
+     ]
+    }
+   ],
+   "timeline": [],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://patchstack.com/database/wordpress/plugin/tlp-team/vulnerability/wordpress-team-plugin-6-0-8-cross-site-scripting-xss-vulnerability-2?_s_id=cve",
+     "name": null,
+     "tags": [
+      "vdb-entry"
+     ]
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158516.json",
+   "first_seen_at": "2026-12-23T07:47:05Z",
+   "last_seen_at": "2026-12-23T07:47:05Z",
+   "epss_checked": "2026-12-23"
+  },
+  {
+   "cve_id": "CVE-2026-158515",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Team"
+   ],
+   "assigner": "Patchstack",
+   "date_reserved": "2026-12-23T05:40:01.890Z",
+   "date_published": "2026-12-23T07:39:59.555Z",
+   "date_updated": "2026-12-23T07:39:59.555Z",
+   "title": "WordPress Team plugin < 6.0.8 - Cross Site Scripting (XSS) vulnerability",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Mamunur Rashid Team tlp-team allows Stored XSS.This issue affects Team: from n/a before 6.0.8.",
+     "supportingMedia": [
+      {
+       "type": "text/html",
+       "base64": false,
+       "value": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Mamunur Rashid Team tlp-team allows Stored XSS.<p>This issue affects Team: from n/a before 6.0.8.</p>"
+      }
+     ]
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "Mamunur Rashid",
+     "product": "Team",
+     "packageName": "tlp-team",
+     "collectionURL": "https://wordpress.org/plugins",
+     "defaultStatus": "unaffected",
+     "versions": [
+      {
+       "version": "0",
+       "versionType": "custom",
+       "status": "affected",
+       "lessThan": "6.0.8",
+       "changes": [
+        {
+         "at": "6.0.8",
+         "status": "unaffected"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "cweId": "CWE-79",
+       "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+       "lang": "en",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 6.5,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Patchstack",
+     "metric": {
+      "format": "CVSS",
+      "scenarios": [
+       {
+        "lang": "en",
+        "value": "GENERAL"
+       }
+      ],
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L",
+       "baseScore": 6.5,
+       "baseSeverity": "MEDIUM",
+       "attackVector": "NETWORK",
+       "attackComplexity": "LOW",
+       "privilegesRequired": "LOW",
+       "userInteraction": "REQUIRED",
+       "scope": "CHANGED",
+       "confidentialityImpact": "LOW",
+       "integrityImpact": "LOW",
+       "availabilityImpact": "LOW"
+      }
+     }
+    }
+   ],
+   "solutions": [
+    {
+     "lang": "en",
+     "value": "Update the WordPress Team plugin to the latest available version (at least 6.0.8).",
+     "supportingMedia": [
+      {
+       "type": "text/html",
+       "base64": false,
+       "value": "Update the WordPress Team plugin to the latest available version (at least 6.0.8)."
+      }
+     ]
+    }
+   ],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [
+    {
+     "capecId": "CAPEC-592",
+     "descriptions": [
+      {
+       "lang": "en",
+       "value": "Stored XSS"
+      }
+     ]
+    }
+   ],
+   "timeline": [],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://patchstack.com/database/wordpress/plugin/tlp-team/vulnerability/wordpress-team-plugin-6-0-8-cross-site-scripting-xss-vulnerability?_s_id=cve",
+     "name": null,
+     "tags": [
+      "vdb-entry"
+     ]
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158515.json",
+   "first_seen_at": "2026-12-23T07:47:05Z",
+   "last_seen_at": "2026-12-23T07:47:05Z",
+   "epss_checked": "2026-12-23"
+  },
   {
    "cve_id": "CVE-2026-158513",
    "state": "PUBLISHED",
