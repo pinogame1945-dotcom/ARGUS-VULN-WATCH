@@ -876,9 +876,10 @@ def main():
                 # a MOVEit-class incident is not missed.
                 cna = record.get("containers", {}).get("cna", {})
                 affected = cna.get("affected") or []
-                vendor = (affected[0].get("vendor") if affected else None) \
+                name = (affected[0].get("vendor") if affected else None) \
                     or record.get("cveMetadata", {}).get("assignerShortName") \
                     or "不明"
+                vendor = {"id": "exception", "name": name}
                 exception = True
             item = to_item(record, vendor, seen_at)
             if exception:
