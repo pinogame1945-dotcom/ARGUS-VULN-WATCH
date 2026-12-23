@@ -649,7 +649,7 @@ def render_index(ledger):
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>脆弱性情報 — ARGUS</title>
-<style>{CSS}</style></head><body><main>{NAV}
+<link rel="stylesheet" href="style.css"></head><body><main>{NAV}
 <h1>脆弱性速報台帳</h1>
 <p class="meta">主要ベンダー厳選・脆弱性速報台帳／台帳 {ledger['count']} 件／表示は警戒・注目・通常の階層制（CVSS 6.9以下 {len(tiers['ledger'])} 件は台帳のみ）／台帳更新 {html.escape(str(ledger.get('updated_at')))} (UTC)／出典 CVEProject/cvelistV5</p>
 <div class="controls">
@@ -813,7 +813,7 @@ def render_detail(it):
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(it['cve_id'])} — ARGUS 脆弱性情報</title>
-<style>{CSS}</style></head><body><main>{NAV}
+<link rel="stylesheet" href="../style.css"></head><body><main>{NAV}
 <p class="sub"><a href="../index.html">← 一覧へ戻る</a></p>
 <h1>{esc(it['cve_id'])}{kev}</h1>
 <table>{table}</table>
@@ -834,6 +834,8 @@ def write_outputs(ledger):
     with open(LEDGER_PATH, "w", encoding="utf-8") as f:
         json.dump(ledger, f, ensure_ascii=False, indent=1)
         f.write(chr(10))
+    with open(os.path.join(ROOT, "style.css"), "w", encoding="utf-8") as f:
+        f.write(CSS)
     with open(INDEX_PATH, "w", encoding="utf-8") as f:
         f.write(render_index(ledger))
     os.makedirs("cve", exist_ok=True)
