@@ -15,6 +15,7 @@ import concurrent.futures
 import datetime as dt
 import html
 import json
+import re
 import os
 import re
 import sys
@@ -612,10 +613,10 @@ def render_detail(it):
     kev = "<span class='badge'>KEV</span>" if it.get("kev") else ""
     rows = [
         ("ベンダー", esc(it.get("vendor"))),
-        ("製品", esc(", ".join(it.get("products", [])))),
+        ("製品", "<br>".join(esc(p) for p in it.get("products", [])) or "-"),
         ("CVSS", cvss_label(it) + (
             "<br><span class='sub'>"
-            + esc(cvss_sentence(it.get('cvss'))).replace("。CVSS", "。<br>CVSS")
+            + esc(re.sub(r"。CVSS.*$", "。", cvss_sentence(it.get('cvss'))))
             + "</span>"
             f"<br><span class='sub'>{esc((it.get('cvss') or {}).get('vector'))}</span>"
             if it.get("cvss") else "")),
