@@ -263,7 +263,17 @@ details{margin:18px 0}summary{cursor:pointer;font-size:17px;border-bottom:1px so
 .controls{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.controls input[type=search]{flex:1 1 220px}.controls input,.controls select{background:#151c26;color:#e8e4da;border:1px solid #2a3342;border-radius:8px;padding:8px 10px;font-size:15px}.kevonly{display:flex;align-items:center;gap:4px;font-size:14px}
 footer{color:#9aa3ad;font-size:12px;margin-top:32px}
 .desc{white-space:pre-wrap;line-height:1.9}
+.argusnav{display:flex;gap:18px;flex-wrap:wrap;border-bottom:2px solid #2a3342;padding:0 0 10px;margin:0 0 18px;font-size:15px}
+.argusnav a{color:#cfd6df;text-decoration:none}
+.argusnav a.logo{font-family:serif;font-weight:bold;letter-spacing:.08em;color:#e8e4da}
+.argusnav a.on{color:#fff;border-bottom:2px solid #8f1d22;padding-bottom:8px}
 """
+
+NAV = ("<nav class='argusnav'><a class='logo' href='https://argus-jp.com/'>ARGUS</a>"
+       "<a href='https://argus-jp.com/index.html'>ランサムウェア動向</a>"
+       "<a class='on' href='https://argus-jp.com/vuln/'>脆弱性情報</a>"
+       "<a href='https://argus-jp.com/news.html'>セキュリティニュース</a>"
+       "<a href='https://argus-jp.com/feature.html'>特集</a></nav>")
 
 LICENCE = ("CVE data: Copyright &copy; The MITRE Corporation. CVE is a "
            "registered trademark of The MITRE Corporation. Used under the "
@@ -594,10 +604,10 @@ def render_index(ledger):
     return f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ARGUS VULN WATCH — 脆弱性速報台帳（試作）</title>
-<style>{CSS}</style></head><body><main>
-<h1>ARGUS VULN WATCH</h1>
-<p class="meta">主要ベンダー厳選・脆弱性速報台帳（試作）／台帳 {ledger['count']} 件／表示は警戒・注目・通常の階層制（CVSS 6.9以下 {len(tiers['ledger'])} 件は台帳のみ）／台帳更新 {html.escape(str(ledger.get('updated_at')))} (UTC)／出典 CVEProject/cvelistV5</p>
+<title>脆弱性情報 — ARGUS</title>
+<style>{CSS}</style></head><body><main>{NAV}{NAV}
+<h1>脆弱性速報台帳</h1>
+<p class="meta">主要ベンダー厳選・脆弱性速報台帳／台帳 {ledger['count']} 件／表示は警戒・注目・通常の階層制（CVSS 6.9以下 {len(tiers['ledger'])} 件は台帳のみ）／台帳更新 {html.escape(str(ledger.get('updated_at')))} (UTC)／出典 CVEProject/cvelistV5</p>
 <div class="controls">
 <input id="q" type="search" placeholder="CVE番号・ベンダー・製品・CWEで検索">
 <select id="vendor"><option value="">全ベンダー</option>{vendor_options}</select>
@@ -751,7 +761,7 @@ def render_detail(it):
     return f"""<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{esc(it['cve_id'])} — ARGUS VULN WATCH</title>
+<title>{esc(it['cve_id'])} — ARGUS 脆弱性情報</title>
 <style>{CSS}</style></head><body><main>
 <p class="sub"><a href="../index.html">← 一覧へ戻る</a></p>
 <h1>{esc(it['cve_id'])}{kev}</h1>
