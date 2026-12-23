@@ -1,9 +1,728 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T05:00:32Z",
- "checkpoint_fetch_time": "2026-12-23T04:55:40.703Z",
- "count": 2444,
+ "updated_at": "2026-12-23T05:46:54Z",
+ "checkpoint_fetch_time": "2026-12-23T05:44:33.740Z",
+ "count": 2450,
  "items": [
+  {
+   "cve_id": "CVE-2026-155469",
+   "state": "PUBLISHED",
+   "vendor_id": "jpcert",
+   "vendor": "JPCERT/CC",
+   "products": [
+    "GROWI"
+   ],
+   "assigner": "jpcert",
+   "date_reserved": "2026-12-18T07:12:16.584Z",
+   "date_published": "2026-12-23T05:39:42.032Z",
+   "date_updated": "2026-12-23T05:39:42.032Z",
+   "title": null,
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "GROWI provided by GROWI, Inc. contains a vulnerability in its functionality for anonymizing information recorded in OpenTelemetry traces, where sensitive information is exposed to an unauthorized actor. As a result, sensitive user information may be disclosed from OpenTelemetry trace data."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "GROWI, Inc.",
+     "product": "GROWI",
+     "defaultStatus": "unaffected",
+     "versions": [
+      {
+       "version": "v7.2.9",
+       "status": "affected",
+       "versionType": "semver",
+       "lessThanOrEqual": "v8.0.12"
+      }
+     ]
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "description": "Exposure of sensitive information to an unauthorized actor",
+       "lang": "en-US",
+       "cweId": "CWE-200",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-200"
+   ],
+   "cvss": {
+    "score": 6.9,
+    "severity": "MEDIUM",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+    "version": "4.0"
+   },
+   "metrics": [
+    {
+     "provider": "jpcert",
+     "metric": {
+      "format": "CVSS",
+      "scenarios": [
+       {
+        "lang": "en-US",
+        "value": "GENERAL"
+       }
+      ],
+      "cvssV3_0": {
+       "version": "3.0",
+       "baseSeverity": "MEDIUM",
+       "baseScore": 5.3,
+       "vectorString": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+      }
+     }
+    },
+    {
+     "provider": "jpcert",
+     "metric": {
+      "format": "CVSS",
+      "scenarios": [
+       {
+        "lang": "en-US",
+        "value": "GENERAL"
+       }
+      ],
+      "cvssV4_0": {
+       "version": "4.0",
+       "baseSeverity": "MEDIUM",
+       "baseScore": 6.9,
+       "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [],
+   "exploits_present": false,
+   "credit_types": [],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://growi.co.jp/news/52/",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://jvn.jp/en/jp/JVN29322985/",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/155xxx/CVE-2026-155469.json",
+   "first_seen_at": "2026-12-23T05:46:54Z",
+   "last_seen_at": "2026-12-23T05:46:54Z",
+   "epss_checked": "2026-12-23"
+  },
+  {
+   "cve_id": "CVE-2026-103483",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Page scroll to id"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-09-30T16:24:40.911Z",
+   "date_published": "2026-12-23T05:33:23.486Z",
+   "date_updated": "2026-12-23T05:33:23.486Z",
+   "title": "Page scroll to id <= 1.7.9 - Unauthenticated Stored DOM-Based Cross-Site Scripting via 'target' Attribute of [ps2id_wrap] Shortcode via Guest Comment",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Page scroll to id plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 1.7.9 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This requires an administrator to approve a comment containing the malicious shortcode payload, after which the script executes automatically for any visitor loading the affected page."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "malihu",
+     "product": "Page scroll to id",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "1.7.9",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 5.4,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 5.4,
+       "baseSeverity": "MEDIUM"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-09-30T19:47:31.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T16:55:53.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/6193bd02-912d-4121-b352-4daac38907f4?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/page-scroll-to-id/tags/1.7.9/js/jquery.malihu.PageScroll2id.js#L478",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/page-scroll-to-id/tags/1.7.9/js/jquery.malihu.PageScroll2id.js#L477",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/page-scroll-to-id/tags/1.7.9/includes/malihu-pagescroll2id-shortcodes.php#L43",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/page-scroll-to-id/tags/1.7.9/js/jquery.malihu.PageScroll2id.js#L489",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/changeset/3878936/page-scroll-to-id/trunk/js/jquery.malihu.PageScroll2id.js",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/103xxx/CVE-2026-103483.json",
+   "first_seen_at": "2026-12-23T05:46:54Z",
+   "last_seen_at": "2026-12-23T05:46:54Z",
+   "epss_checked": "2026-12-23"
+  },
+  {
+   "cve_id": "CVE-2026-147719",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Product Option Kit – Product Options & Addons for WooCommerce"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-12-08T19:46:18.756Z",
+   "date_published": "2026-12-23T05:33:23.049Z",
+   "date_updated": "2026-12-23T05:33:23.049Z",
+   "title": "Product Option Kit <= 1.6.0 - Unauthenticated Stored Cross-Site Scripting via Text Field Option Values",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Product Option Kit – Product Options & Addons for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'pkset_field_data' parameter in all versions up to, and including, 1.6.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload is smuggled via a less-than-space sequence or HTML-encoded attribute pattern that survives sanitize_textarea_field() and is subsequently normalized into real markup by WooCommerce's wp_kses_post(force_balance_tags()) call on the admin order screen, activating WordPress core's tagBox.init() through post.js/tags-box.js."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "pluginshift",
+     "product": "Product Option Kit – Product Options & Addons for WooCommerce",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "1.6.0",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 7.2,
+       "baseSeverity": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-12-17T06:43:25.000Z",
+     "lang": "en",
+     "value": "Vendor Notified"
+    },
+    {
+     "time": "2026-12-22T17:15:03.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/421ae038-0b8b-43b2-87c7-8ed8310103e2?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pickset-product-options/tags/1.3.1/includes/Integration/WooCommerce/CheckoutHooks.php#L83",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pickset-product-options/tags/1.3.1/includes/Integration/WooCommerce/OrderHooks.php#L106",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pickset-product-options/tags/1.3.1/includes/Integration/WooCommerce/CartHooks.php#L180",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pickset-product-options/tags/1.3.1/includes/Support/Str.php#L52",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/pickset-product-options/tags/1.3.1/includes/Fields/AbstractField.php#L381",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147719.json",
+   "first_seen_at": "2026-12-23T05:46:54Z",
+   "last_seen_at": "2026-12-23T05:46:54Z",
+   "epss_checked": "2026-12-23"
+  },
+  {
+   "cve_id": "CVE-2026-85039",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Massive Cryptocurrency Widgets | Crypto Plugin"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-09-02T20:39:02.540Z",
+   "date_published": "2026-12-23T05:33:22.209Z",
+   "date_updated": "2026-12-23T05:33:22.209Z",
+   "title": "Massive Cryptocurrency Widgets | Crypto Plugin <= 3.3.1 - Authenticated (Subscriber+) Stored Cross-Site Scripting via 'default_currency_format[symbol]' Parameter",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Massive Cryptocurrency Widgets | Crypto Plugin plugin for WordPress is vulnerable to Stored Cross-Site Scripting via 'default_currency_format[symbol]' Parameter in all versions up to, and including, 3.3.1 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The save_settings() function also lacks nonce verification, meaning a logged-in attacker or a logged-in victim tricked via CSRF can store the malicious payload without a valid nonce; however, because the hook requires an authenticated session, unauthenticated visitors cannot exploit this vector directly."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "Blocksera",
+     "product": "Massive Cryptocurrency Widgets | Crypto Plugin",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "3.3.1",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-79 Improper Neutralization of Input During Web Page Generation",
+       "cweId": "CWE-79",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+       "baseScore": 7.2,
+       "baseSeverity": "HIGH"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-12-22T17:17:39.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/00954be6-12c6-4809-8ff5-68cb9a2c3f73?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://codecanyon.net/item/massive-cryptocurrency-widgets/22093978",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/85xxx/CVE-2026-85039.json",
+   "first_seen_at": "2026-12-23T05:46:54Z",
+   "last_seen_at": "2026-12-23T05:46:54Z",
+   "epss_checked": "2026-12-23"
+  },
+  {
+   "cve_id": "CVE-2026-154834",
+   "state": "PUBLISHED",
+   "vendor_id": "jpcert",
+   "vendor": "JPCERT/CC",
+   "products": [
+    "Ninja Forms"
+   ],
+   "assigner": "jpcert",
+   "date_reserved": "2026-12-17T02:52:34.538Z",
+   "date_published": "2026-12-23T05:28:23.699Z",
+   "date_updated": "2026-12-23T05:28:23.699Z",
+   "title": null,
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The WordPress plugin \"Ninja Forms\" provided by Saturday Drive is vulnerable to Improper Encoding or Escaping of Output (CWE-116), which may allow an unauthenticated attacker to inject arbitrary HTML into emails sent by the affected website."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "Saturday Drive",
+     "product": "Ninja Forms",
+     "defaultStatus": "unaffected",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "versionType": "semver",
+       "lessThan": "3.15.7"
+      }
+     ]
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "description": "Improper encoding or escaping of output",
+       "lang": "en-US",
+       "cweId": "CWE-116",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-116"
+   ],
+   "cvss": {
+    "score": 6.9,
+    "severity": "MEDIUM",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
+    "version": "4.0"
+   },
+   "metrics": [
+    {
+     "provider": "jpcert",
+     "metric": {
+      "format": "CVSS",
+      "scenarios": [
+       {
+        "lang": "en-US",
+        "value": "GENERAL"
+       }
+      ],
+      "cvssV3_0": {
+       "version": "3.0",
+       "baseSeverity": "MEDIUM",
+       "baseScore": 5.3,
+       "vectorString": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+      }
+     }
+    },
+    {
+     "provider": "jpcert",
+     "metric": {
+      "format": "CVSS",
+      "scenarios": [
+       {
+        "lang": "en-US",
+        "value": "GENERAL"
+       }
+      ],
+      "cvssV4_0": {
+       "version": "4.0",
+       "baseSeverity": "MEDIUM",
+       "baseScore": 6.9,
+       "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [],
+   "exploits_present": false,
+   "credit_types": [],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://wordpress.org/plugins/ninja-forms/",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://jvn.jp/en/jp/JVN15964389/",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154834.json",
+   "first_seen_at": "2026-12-23T05:46:54Z",
+   "last_seen_at": "2026-12-23T05:46:54Z",
+   "epss_checked": "2026-12-23"
+  },
+  {
+   "cve_id": "CVE-2026-154833",
+   "state": "PUBLISHED",
+   "vendor_id": "jpcert",
+   "vendor": "JPCERT/CC",
+   "products": [
+    "Ninja Forms"
+   ],
+   "assigner": "jpcert",
+   "date_reserved": "2026-12-17T02:52:34.538Z",
+   "date_published": "2026-12-23T05:28:10.453Z",
+   "date_updated": "2026-12-23T05:28:10.453Z",
+   "title": null,
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The WordPress plugin \"Ninja Forms\" developed by Saturday Drive contains an information disclosure vulnerability that allows an unauthenticated attacker to obtain administrator email addresses and details of non-public posts."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "Saturday Drive",
+     "product": "Ninja Forms",
+     "defaultStatus": "unaffected",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "versionType": "semver",
+       "lessThan": "3.15.7"
+      }
+     ]
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "description": "Improper neutralization of special elements used in a template engine",
+       "lang": "en-US",
+       "cweId": "CWE-1336",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-1336"
+   ],
+   "cvss": {
+    "score": 6.9,
+    "severity": "MEDIUM",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+    "version": "4.0"
+   },
+   "metrics": [
+    {
+     "provider": "jpcert",
+     "metric": {
+      "format": "CVSS",
+      "scenarios": [
+       {
+        "lang": "en-US",
+        "value": "GENERAL"
+       }
+      ],
+      "cvssV3_0": {
+       "version": "3.0",
+       "baseSeverity": "MEDIUM",
+       "baseScore": 5.3,
+       "vectorString": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+      }
+     }
+    },
+    {
+     "provider": "jpcert",
+     "metric": {
+      "format": "CVSS",
+      "scenarios": [
+       {
+        "lang": "en-US",
+        "value": "GENERAL"
+       }
+      ],
+      "cvssV4_0": {
+       "version": "4.0",
+       "baseSeverity": "MEDIUM",
+       "baseScore": 6.9,
+       "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [],
+   "exploits_present": false,
+   "credit_types": [],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://wordpress.org/plugins/ninja-forms/",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://jvn.jp/en/jp/JVN15964389/",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154833.json",
+   "first_seen_at": "2026-12-23T05:46:54Z",
+   "last_seen_at": "2026-12-23T05:46:54Z",
+   "epss_checked": "2026-12-23"
+  },
   {
    "cve_id": "CVE-2026-109451",
    "state": "PUBLISHED",
