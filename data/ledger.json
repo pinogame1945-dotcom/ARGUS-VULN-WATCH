@@ -1,9 +1,593 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T07:47:05Z",
- "checkpoint_fetch_time": "2026-12-23T07:44:53.553Z",
- "count": 6745,
+ "updated_at": "2026-12-23T08:02:46Z",
+ "checkpoint_fetch_time": "2026-12-23T07:56:43.650Z",
+ "count": 6750,
  "items": [
+  {
+   "cve_id": "CVE-2026-158520",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Sky Addons for Elementor"
+   ],
+   "assigner": "Patchstack",
+   "date_reserved": "2026-12-23T05:40:01.890Z",
+   "date_published": "2026-12-23T07:55:41.161Z",
+   "date_updated": "2026-12-23T07:55:41.161Z",
+   "title": "WordPress Sky Addons for Elementor plugin < 4.4.0 - Content Injection vulnerability",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Shahidul Islam Sky Addons for Elementor sky-elementor-addons allows Code Injection.This issue affects Sky Addons for Elementor: from n/a before 4.4.0.",
+     "supportingMedia": [
+      {
+       "type": "text/html",
+       "base64": false,
+       "value": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Shahidul Islam Sky Addons for Elementor sky-elementor-addons allows Code Injection.<p>This issue affects Sky Addons for Elementor: from n/a before 4.4.0.</p>"
+      }
+     ]
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "Shahidul Islam",
+     "product": "Sky Addons for Elementor",
+     "packageName": "sky-elementor-addons",
+     "collectionURL": "https://wordpress.org/plugins",
+     "defaultStatus": "unaffected",
+     "versions": [
+      {
+       "version": "0",
+       "versionType": "custom",
+       "status": "affected",
+       "lessThan": "4.4.0",
+       "changes": [
+        {
+         "at": "4.4.0",
+         "status": "unaffected"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "cweId": "CWE-80",
+       "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS)",
+       "lang": "en",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-80"
+   ],
+   "cvss": {
+    "score": 5.3,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Patchstack",
+     "metric": {
+      "format": "CVSS",
+      "scenarios": [
+       {
+        "lang": "en",
+        "value": "GENERAL"
+       }
+      ],
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+       "baseScore": 5.3,
+       "baseSeverity": "MEDIUM",
+       "attackVector": "NETWORK",
+       "attackComplexity": "LOW",
+       "privilegesRequired": "NONE",
+       "userInteraction": "NONE",
+       "scope": "UNCHANGED",
+       "confidentialityImpact": "LOW",
+       "integrityImpact": "NONE",
+       "availabilityImpact": "NONE"
+      }
+     }
+    }
+   ],
+   "solutions": [
+    {
+     "lang": "en",
+     "value": "Update the WordPress Sky Addons for Elementor plugin to the latest available version (at least 4.4.0).",
+     "supportingMedia": [
+      {
+       "type": "text/html",
+       "base64": false,
+       "value": "Update the WordPress Sky Addons for Elementor plugin to the latest available version (at least 4.4.0)."
+      }
+     ]
+    }
+   ],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [
+    {
+     "capecId": "CAPEC-242",
+     "descriptions": [
+      {
+       "lang": "en",
+       "value": "Code Injection"
+      }
+     ]
+    }
+   ],
+   "timeline": [],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://patchstack.com/database/wordpress/plugin/sky-elementor-addons/vulnerability/wordpress-sky-addons-for-elementor-plugin-4-4-0-content-injection-vulnerability?_s_id=cve",
+     "name": null,
+     "tags": [
+      "vdb-entry"
+     ]
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/158xxx/CVE-2026-158520.json",
+   "first_seen_at": "2026-12-23T08:02:46Z",
+   "last_seen_at": "2026-12-23T08:02:46Z",
+   "epss_checked": "2026-12-23"
+  },
+  {
+   "cve_id": "CVE-2026-152409",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "YITH Infinite Scrolling"
+   ],
+   "assigner": "Patchstack",
+   "date_reserved": "2026-12-15T11:38:18.001Z",
+   "date_published": "2026-12-23T07:55:31.971Z",
+   "date_updated": "2026-12-23T07:55:31.971Z",
+   "title": "WordPress YITH Infinite Scrolling plugin < 2.15.1 - Cross Site Scripting (XSS) vulnerability",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in YITH YITH Infinite Scrolling yith-infinite-scrolling allows Stored XSS.This issue affects YITH Infinite Scrolling: from n/a before 2.15.1.",
+     "supportingMedia": [
+      {
+       "type": "text/html",
+       "base64": false,
+       "value": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in YITH YITH Infinite Scrolling yith-infinite-scrolling allows Stored XSS.<p>This issue affects YITH Infinite Scrolling: from n/a before 2.15.1.</p>"
+      }
+     ]
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "YITH",
+     "product": "YITH Infinite Scrolling",
+     "packageName": "yith-infinite-scrolling",
+     "collectionURL": "https://wordpress.org/plugins",
+     "defaultStatus": "unaffected",
+     "versions": [
+      {
+       "version": "0",
+       "versionType": "custom",
+       "status": "affected",
+       "lessThan": "2.15.1",
+       "changes": [
+        {
+         "at": "2.15.1",
+         "status": "unaffected"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "cweId": "CWE-79",
+       "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+       "lang": "en",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-79"
+   ],
+   "cvss": {
+    "score": 6.5,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Patchstack",
+     "metric": {
+      "format": "CVSS",
+      "scenarios": [
+       {
+        "lang": "en",
+        "value": "GENERAL"
+       }
+      ],
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L",
+       "baseScore": 6.5,
+       "baseSeverity": "MEDIUM",
+       "attackVector": "NETWORK",
+       "attackComplexity": "LOW",
+       "privilegesRequired": "LOW",
+       "userInteraction": "REQUIRED",
+       "scope": "CHANGED",
+       "confidentialityImpact": "LOW",
+       "integrityImpact": "LOW",
+       "availabilityImpact": "LOW"
+      }
+     }
+    }
+   ],
+   "solutions": [
+    {
+     "lang": "en",
+     "value": "Update the WordPress YITH Infinite Scrolling plugin to the latest available version (at least 2.15.1).",
+     "supportingMedia": [
+      {
+       "type": "text/html",
+       "base64": false,
+       "value": "Update the WordPress YITH Infinite Scrolling plugin to the latest available version (at least 2.15.1)."
+      }
+     ]
+    }
+   ],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [
+    {
+     "capecId": "CAPEC-592",
+     "descriptions": [
+      {
+       "lang": "en",
+       "value": "Stored XSS"
+      }
+     ]
+    }
+   ],
+   "timeline": [],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://patchstack.com/database/wordpress/plugin/yith-infinite-scrolling/vulnerability/wordpress-yith-infinite-scrolling-plugin-2-15-1-cross-site-scripting-xss-vulnerability?_s_id=cve",
+     "name": null,
+     "tags": [
+      "vdb-entry"
+     ]
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152409.json",
+   "first_seen_at": "2026-12-23T08:02:46Z",
+   "last_seen_at": "2026-12-23T08:02:46Z",
+   "epss_checked": "2026-12-23"
+  },
+  {
+   "cve_id": "CVE-2026-141079",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "VikRestaurants"
+   ],
+   "assigner": "Patchstack",
+   "date_reserved": "2026-12-01T09:17:16.692Z",
+   "date_published": "2026-12-23T07:55:11.613Z",
+   "date_updated": "2026-12-23T07:55:11.613Z",
+   "title": "WordPress VikRestaurants plugin < 1.6 - Broken Access Control vulnerability",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "Missing Authorization vulnerability in E4J srl VikRestaurants vikrestaurants allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects VikRestaurants: from n/a before 1.6.",
+     "supportingMedia": [
+      {
+       "type": "text/html",
+       "base64": false,
+       "value": "Missing Authorization vulnerability in E4J srl VikRestaurants vikrestaurants allows Exploiting Incorrectly Configured Access Control Security Levels.<p>This issue affects VikRestaurants: from n/a before 1.6.</p>"
+      }
+     ]
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "E4J srl",
+     "product": "VikRestaurants",
+     "packageName": "vikrestaurants",
+     "collectionURL": "https://wordpress.org/plugins",
+     "defaultStatus": "unaffected",
+     "versions": [
+      {
+       "version": "0",
+       "versionType": "custom",
+       "status": "affected",
+       "lessThan": "1.6",
+       "changes": [
+        {
+         "at": "1.6",
+         "status": "unaffected"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "cweId": "CWE-862",
+       "description": "Missing Authorization",
+       "lang": "en",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-862"
+   ],
+   "cvss": {
+    "score": 5.3,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Patchstack",
+     "metric": {
+      "format": "CVSS",
+      "scenarios": [
+       {
+        "lang": "en",
+        "value": "GENERAL"
+       }
+      ],
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+       "baseScore": 5.3,
+       "baseSeverity": "MEDIUM",
+       "attackVector": "NETWORK",
+       "attackComplexity": "LOW",
+       "privilegesRequired": "NONE",
+       "userInteraction": "NONE",
+       "scope": "UNCHANGED",
+       "confidentialityImpact": "LOW",
+       "integrityImpact": "NONE",
+       "availabilityImpact": "NONE"
+      }
+     }
+    }
+   ],
+   "solutions": [
+    {
+     "lang": "en",
+     "value": "Update the WordPress VikRestaurants plugin to the latest available version (at least 1.6).",
+     "supportingMedia": [
+      {
+       "type": "text/html",
+       "base64": false,
+       "value": "Update the WordPress VikRestaurants plugin to the latest available version (at least 1.6)."
+      }
+     ]
+    }
+   ],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [
+    {
+     "capecId": "CAPEC-180",
+     "descriptions": [
+      {
+       "lang": "en",
+       "value": "Exploiting Incorrectly Configured Access Control Security Levels"
+      }
+     ]
+    }
+   ],
+   "timeline": [],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://patchstack.com/database/wordpress/plugin/vikrestaurants/vulnerability/wordpress-vikrestaurants-plugin-1-6-broken-access-control-vulnerability?_s_id=cve",
+     "name": null,
+     "tags": [
+      "vdb-entry"
+     ]
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141079.json",
+   "first_seen_at": "2026-12-23T08:02:46Z",
+   "last_seen_at": "2026-12-23T08:02:46Z",
+   "epss_checked": "2026-12-23"
+  },
+  {
+   "cve_id": "CVE-2026-157174",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "picu"
+   ],
+   "assigner": "Patchstack",
+   "date_reserved": "2026-12-22T09:24:53.884Z",
+   "date_published": "2026-12-23T07:54:50.176Z",
+   "date_updated": "2026-12-23T07:54:50.176Z",
+   "title": "WordPress picu plugin < 3.11.0 - Broken Access Control vulnerability",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "Missing Authorization vulnerability in Haptiq picu picu allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects picu: from n/a before 3.11.0.",
+     "supportingMedia": [
+      {
+       "type": "text/html",
+       "base64": false,
+       "value": "Missing Authorization vulnerability in Haptiq picu picu allows Exploiting Incorrectly Configured Access Control Security Levels.<p>This issue affects picu: from n/a before 3.11.0.</p>"
+      }
+     ]
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "Haptiq",
+     "product": "picu",
+     "packageName": "picu",
+     "collectionURL": "https://wordpress.org/plugins",
+     "defaultStatus": "unaffected",
+     "versions": [
+      {
+       "version": "0",
+       "versionType": "custom",
+       "status": "affected",
+       "lessThan": "3.11.0",
+       "changes": [
+        {
+         "at": "3.11.0",
+         "status": "unaffected"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "cweId": "CWE-862",
+       "description": "Missing Authorization",
+       "lang": "en",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-862"
+   ],
+   "cvss": {
+    "score": 4.3,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Patchstack",
+     "metric": {
+      "format": "CVSS",
+      "scenarios": [
+       {
+        "lang": "en",
+        "value": "GENERAL"
+       }
+      ],
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+       "baseScore": 4.3,
+       "baseSeverity": "MEDIUM",
+       "attackVector": "NETWORK",
+       "attackComplexity": "LOW",
+       "privilegesRequired": "LOW",
+       "userInteraction": "NONE",
+       "scope": "UNCHANGED",
+       "confidentialityImpact": "LOW",
+       "integrityImpact": "NONE",
+       "availabilityImpact": "NONE"
+      }
+     }
+    }
+   ],
+   "solutions": [
+    {
+     "lang": "en",
+     "value": "Update the WordPress picu plugin to the latest available version (at least 3.11.0).",
+     "supportingMedia": [
+      {
+       "type": "text/html",
+       "base64": false,
+       "value": "Update the WordPress picu plugin to the latest available version (at least 3.11.0)."
+      }
+     ]
+    }
+   ],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [
+    {
+     "capecId": "CAPEC-180",
+     "descriptions": [
+      {
+       "lang": "en",
+       "value": "Exploiting Incorrectly Configured Access Control Security Levels"
+      }
+     ]
+    }
+   ],
+   "timeline": [],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://patchstack.com/database/wordpress/plugin/picu/vulnerability/wordpress-picu-plugin-3-11-0-broken-access-control-vulnerability?_s_id=cve",
+     "name": null,
+     "tags": [
+      "vdb-entry"
+     ]
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/157xxx/CVE-2026-157174.json",
+   "first_seen_at": "2026-12-23T08:02:46Z",
+   "last_seen_at": "2026-12-23T08:02:46Z",
+   "epss_checked": "2026-12-23"
+  },
   {
    "cve_id": "CVE-2026-158518",
    "state": "PUBLISHED",
@@ -260793,6 +261377,272 @@
    "epss": {
     "score": 0.00239,
     "percentile": 0.1563,
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "cve_id": "CVE-2026-145195",
+   "state": "PUBLISHED",
+   "vendor_id": "redhat",
+   "vendor": "Red Hat",
+   "products": [
+    "Red Hat Enterprise Linux 10",
+    "Red Hat Enterprise Linux 6",
+    "Red Hat Enterprise Linux 7",
+    "Red Hat Enterprise Linux 8",
+    "Red Hat Enterprise Linux 9"
+   ],
+   "assigner": "redhat",
+   "date_reserved": "2026-12-04T16:47:23.934Z",
+   "date_published": "2026-12-14T04:59:20.928Z",
+   "date_updated": "2026-12-23T07:53:22.795Z",
+   "title": "Gstreamer1: gstreamer: null pointer dereference when parsing rtsp authentication challenges without parameters",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "A flaw was found in GStreamer's RTSP authentication credential parsing. When an RTSP Digest challenge or Authorization header contains no parameters, a NULL parameter array can be returned and later dereferenced. A remote attacker could cause a denial of service by crashing an RTSP client or digest-authenticating RTSP server."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "Red Hat",
+     "product": "Red Hat Enterprise Linux 10",
+     "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+     "packageName": "gstreamer1",
+     "defaultStatus": "unaffected",
+     "cpes": [
+      "cpe:/o:redhat:enterprise_linux:10"
+     ]
+    },
+    {
+     "vendor": "Red Hat",
+     "product": "Red Hat Enterprise Linux 10",
+     "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+     "packageName": "snapshot",
+     "defaultStatus": "unaffected",
+     "cpes": [
+      "cpe:/o:redhat:enterprise_linux:10"
+     ]
+    },
+    {
+     "vendor": "Red Hat",
+     "product": "Red Hat Enterprise Linux 6",
+     "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+     "packageName": "gstreamer",
+     "defaultStatus": "unaffected",
+     "cpes": [
+      "cpe:/o:redhat:rhel_els:6"
+     ]
+    },
+    {
+     "vendor": "Red Hat",
+     "product": "Red Hat Enterprise Linux 7",
+     "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+     "packageName": "gstreamer",
+     "defaultStatus": "unaffected",
+     "cpes": [
+      "cpe:/o:redhat:rhel_els:7"
+     ]
+    },
+    {
+     "vendor": "Red Hat",
+     "product": "Red Hat Enterprise Linux 7",
+     "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+     "packageName": "gstreamer1",
+     "defaultStatus": "unaffected",
+     "cpes": [
+      "cpe:/o:redhat:rhel_els:7"
+     ]
+    },
+    {
+     "vendor": "Red Hat",
+     "product": "Red Hat Enterprise Linux 8",
+     "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+     "packageName": "gstreamer1",
+     "defaultStatus": "unaffected",
+     "cpes": [
+      "cpe:/o:redhat:enterprise_linux:8"
+     ]
+    },
+    {
+     "vendor": "Red Hat",
+     "product": "Red Hat Enterprise Linux 8",
+     "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+     "packageName": "mingw-gstreamer1",
+     "defaultStatus": "affected",
+     "cpes": [
+      "cpe:/o:redhat:enterprise_linux:8"
+     ]
+    },
+    {
+     "vendor": "Red Hat",
+     "product": "Red Hat Enterprise Linux 9",
+     "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+     "packageName": "gnome-tour",
+     "defaultStatus": "unaffected",
+     "cpes": [
+      "cpe:/o:redhat:enterprise_linux:9"
+     ]
+    },
+    {
+     "vendor": "Red Hat",
+     "product": "Red Hat Enterprise Linux 9",
+     "collectionURL": "https://access.redhat.com/downloads/content/package-browser/",
+     "packageName": "gstreamer1",
+     "defaultStatus": "unaffected",
+     "cpes": [
+      "cpe:/o:redhat:enterprise_linux:9"
+     ]
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "cweId": "CWE-476",
+       "description": "NULL Pointer Dereference",
+       "lang": "en",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-476"
+   ],
+   "cvss": {
+    "score": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "redhat",
+     "metric": {
+      "other": {
+       "content": {
+        "value": "Important",
+        "namespace": "https://access.redhat.com/security/updates/classification/"
+       },
+       "type": "Red Hat severity rating"
+      }
+     }
+    },
+    {
+     "provider": "redhat",
+     "metric": {
+      "cvssV3_1": {
+       "attackComplexity": "LOW",
+       "attackVector": "NETWORK",
+       "availabilityImpact": "HIGH",
+       "baseScore": 7.5,
+       "baseSeverity": "HIGH",
+       "confidentialityImpact": "NONE",
+       "integrityImpact": "NONE",
+       "privilegesRequired": "NONE",
+       "scope": "UNCHANGED",
+       "userInteraction": "NONE",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+       "version": "3.1"
+      },
+      "format": "CVSS"
+     }
+    },
+    {
+     "provider": "CISA-ADP",
+     "metric": {
+      "other": {
+       "type": "ssvc",
+       "content": {
+        "timestamp": "2026-12-15T19:38:05.189400Z",
+        "id": "CVE-2026-145195",
+        "options": [
+         {
+          "Exploitation": "none"
+         },
+         {
+          "Automatable": "yes"
+         },
+         {
+          "Technical Impact": "partial"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [
+    {
+     "lang": "en",
+     "value": "If unused, disable rtspsrc / rtspclientsink plugins. Applications embedding libgstrtsp-server digest auth cannot fully mitigate via plugin blacklist; restrict RTSP peers to trusted endpoints."
+    }
+   ],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "lang": "en",
+     "time": "2026-12-04T00:00:00.000Z",
+     "value": "Reported to Red Hat."
+    },
+    {
+     "lang": "en",
+     "time": "2026-12-11T00:00:00.000Z",
+     "value": "Made public."
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [],
+   "kev": null,
+   "ssvc": {
+    "timestamp": "2026-12-15T19:38:05.189400Z",
+    "options": {
+     "Exploitation": "none",
+     "Automatable": "yes",
+     "Technical Impact": "partial"
+    }
+   },
+   "references": [
+    {
+     "url": "https://access.redhat.com/security/cve/CVE-2026-145195",
+     "name": null,
+     "tags": [
+      "vdb-entry",
+      "x_refsource_REDHAT"
+     ]
+    },
+    {
+     "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2592395",
+     "name": "RHBZ#2592395",
+     "tags": [
+      "issue-tracking",
+      "x_refsource_REDHAT"
+     ]
+    },
+    {
+     "url": "https://gitlab.freedesktop.org/gstreamer/gstreamer/-/issues/5382",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://gstreamer.freedesktop.org/security/sa-2026-0111.html",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145195.json",
+   "first_seen_at": "2026-12-23T08:02:46Z",
+   "last_seen_at": "2026-12-23T08:02:46Z",
+   "epss_checked": "2026-12-23",
+   "epss": {
+    "score": 0.01005,
+    "percentile": 0.6479,
     "date": "2026-12-22"
    }
   },
