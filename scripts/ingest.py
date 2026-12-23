@@ -638,6 +638,42 @@ def version_label(v):
     return html.escape(label)
 
 
+def load_cwe_master():
+    import os
+    for path in ("cwe-ja.json",
+                 os.path.join(os.path.dirname(__file__), "..", "cwe-ja.json")):
+        try:
+            with open(path, encoding="utf-8") as f:
+                return json.load(f).get("entries", {})
+        except (OSError, ValueError):
+            continue
+    return {}
+
+
+CWE_MASTER = load_cwe_master()
+
+
+def cwe_block(it):
+    blocks = []
+    for cid in it.get("cwe_ids", []):
+        e = CWE_MASTER.get(cid)
+        if not e:
+            continue
+        num = cid.split("-")[-1]
+        blocks.append(
+            f"<p class='desc'><strong>{esc(cid)}｜{esc(e['name_ja'])}</strong>"
+            f"（{esc(e['name_en'])}）</p>"
+            f"<p class='desc'>{esc(e['summary'])}</p>"
+            f"<p class='desc'>一般的な影響：{esc(e['impact'])}</p>"
+            f"<p class='sub'><a href='https://cwe.mitre.org/data/definitions/"
+            f"{num}.html'>MITRE公式原典</a></p>")
+    if not blocks:
+        return ""
+    return ("<h2>弱点の解説</h2>" + "".join(blocks)
+            + "<p class='sub'>上記は弱点一般の説明だよぉ。"
+              "このCVEで実際に生じる影響は、日本語要約とCVSSを見てねぇ。</p>")
+
+
 def render_detail(it):
     kev = "<span class='badge'>KEV</span>" if it.get("kev") else ""
     rows = [
@@ -713,6 +749,7 @@ def render_detail(it):
 <p class="sub"><a href="../index.html">← 一覧へ戻る</a></p>
 <h1>{esc(it['cve_id'])}{kev}</h1>
 <table>{table}</table>
+{cwe_block(it)}
 <h2>日本語要約</h2>{summary_block}
 <h2>説明（原文）</h2><details><summary>CVEレコード原文を開く</summary>{desc or '<p>-</p>'}</details>
 <h2>影響範囲</h2>{affected}
