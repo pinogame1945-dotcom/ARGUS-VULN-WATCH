@@ -705,10 +705,10 @@ def render_detail(it):
 
     if it.get("summary_ja"):
         summary_block = (f"<p class='desc'>"
-                         f"{esc(it['summary_ja']).replace('。', '。\\n')}</p>")
+                         f"{esc(it['summary_ja']).replace('。', '。' + chr(10))}</p>")
     else:
         summary_block = (f"<p class='desc'>"
-                         f"{esc(template_summary_ja(it)).replace('。', '。\\n')}</p>"
+                         f"{esc(template_summary_ja(it)).replace('。', '。' + chr(10))}</p>"
                          "<p class='sub'>構造化情報からの機械生成概要です。"
                          "警戒分は巡回で日本語要約に置き換わります。</p>")
     desc = ""
