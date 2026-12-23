@@ -1,9 +1,121 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T23:43:57Z",
- "checkpoint_fetch_time": "2026-12-22T23:37:44.238Z",
- "count": 2346,
+ "updated_at": "2026-12-23T01:32:38Z",
+ "checkpoint_fetch_time": "2026-12-23T01:25:38.524Z",
+ "count": 2347,
  "items": [
+  {
+   "cve_id": "CVE-2026-137310",
+   "state": "PUBLISHED",
+   "vendor_id": "wordpress",
+   "vendor": "WordPress",
+   "products": [
+    "Quiz and Survey Master (QSM) – Quiz Maker & Survey Maker"
+   ],
+   "assigner": "Wordfence",
+   "date_reserved": "2026-11-26T00:36:43.347Z",
+   "date_published": "2026-12-23T01:25:15.936Z",
+   "date_updated": "2026-12-23T01:25:15.936Z",
+   "title": "Quiz Master Next <= 11.1.2 - Missing Authorization",
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "The Quiz and Survey Master (QSM) – Quiz Maker & Survey Maker plugin for WordPress is vulnerable to unauthorized access due to a missing capability check on the qsm_load_all_quiz_questions_ajax AJAX handler in all versions up to, and including, 11.1.2. This makes it possible for authenticated attackers, with Subscriber-level access and above, to dump all quiz questions."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "expresstech",
+     "product": "Quiz and Survey Master (QSM) – Quiz Maker & Survey Maker",
+     "versions": [
+      {
+       "version": "0",
+       "status": "affected",
+       "lessThanOrEqual": "11.1.2",
+       "versionType": "semver"
+      }
+     ],
+     "defaultStatus": "unaffected"
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "lang": "en",
+       "description": "CWE-862 Missing Authorization",
+       "cweId": "CWE-862",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-862"
+   ],
+   "cvss": {
+    "score": 4.3,
+    "severity": "MEDIUM",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
+    "version": "3.1"
+   },
+   "metrics": [
+    {
+     "provider": "Wordfence",
+     "metric": {
+      "cvssV3_1": {
+       "version": "3.1",
+       "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
+       "baseScore": 4.3,
+       "baseSeverity": "MEDIUM"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [
+    {
+     "time": "2026-12-22T00:00:00.000Z",
+     "lang": "en",
+     "value": "Disclosed"
+    }
+   ],
+   "exploits_present": false,
+   "credit_types": [
+    "finder"
+   ],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/00284982-84da-437b-83a1-bcdad1349322?source=cve",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/quiz-master-next/trunk/php/admin/options-page-questions-tab.php#L1111",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/quiz-master-next/tags/11.1.2/php/admin/options-page-questions-tab.php#L1119",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://plugins.trac.wordpress.org/browser/quiz-master-next/tags/11.1.3/php/admin/options-page-questions-tab.php#L1119",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137310.json",
+   "first_seen_at": "2026-12-23T01:32:38Z",
+   "last_seen_at": "2026-12-23T01:32:38Z"
+  },
   {
    "cve_id": "CVE-2026-132593",
    "state": "PUBLISHED",
