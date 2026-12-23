@@ -1,9 +1,893 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T05:46:54Z",
- "checkpoint_fetch_time": "2026-12-23T05:44:33.740Z",
- "count": 2450,
+ "updated_at": "2026-12-23T06:03:36Z",
+ "checkpoint_fetch_time": "2026-12-23T05:56:19.077Z",
+ "count": 2455,
  "items": [
+  {
+   "cve_id": "CVE-2026-154041",
+   "state": "PUBLISHED",
+   "vendor_id": "jpcert",
+   "vendor": "JPCERT/CC",
+   "products": [
+    "EC-CUBE"
+   ],
+   "assigner": "jpcert",
+   "date_reserved": "2026-12-21T04:46:50.067Z",
+   "date_published": "2026-12-23T05:54:04.358Z",
+   "date_updated": "2026-12-23T05:54:04.358Z",
+   "title": null,
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "A vulnerability exists in EC-CUBE 3.0.2 to 3.0.18-p7 (EC-CUBE 3 series) in which authentication is bypassed using an alternate path or channel, and a remote attacker may thereby perform operations on the administrative page without authentication and view and/or alter data."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "EC-CUBE CO.,LTD.",
+     "product": "EC-CUBE",
+     "defaultStatus": "unaffected",
+     "versions": [
+      {
+       "version": "3.0.2",
+       "status": "affected",
+       "versionType": "semver",
+       "lessThanOrEqual": "3.0.18-p7"
+      }
+     ]
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "description": "Authentication Bypass Using an Alternate Path or Channel",
+       "lang": "en-US",
+       "cweId": "CWE-288",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-288"
+   ],
+   "cvss": {
+    "score": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N",
+    "version": "4.0"
+   },
+   "metrics": [
+    {
+     "provider": "jpcert",
+     "metric": {
+      "format": "CVSS",
+      "scenarios": [
+       {
+        "lang": "en-US",
+        "value": "GENERAL"
+       }
+      ],
+      "cvssV3_0": {
+       "version": "3.0",
+       "baseSeverity": "MEDIUM",
+       "baseScore": 6.5,
+       "vectorString": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:H/A:N"
+      }
+     }
+    },
+    {
+     "provider": "jpcert",
+     "metric": {
+      "format": "CVSS",
+      "scenarios": [
+       {
+        "lang": "en-US",
+        "value": "GENERAL"
+       }
+      ],
+      "cvssV4_0": {
+       "version": "4.0",
+       "baseSeverity": "HIGH",
+       "baseScore": 8.3,
+       "vectorString": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [],
+   "exploits_present": false,
+   "credit_types": [],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://www.ec-cube.net/info/weakness/20261130/index.php",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://jvn.jp/en/jp/JVN03446866/",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154041.json",
+   "first_seen_at": "2026-12-23T06:03:36Z",
+   "last_seen_at": "2026-12-23T06:03:36Z",
+   "epss_checked": "2026-12-23"
+  },
+  {
+   "cve_id": "CVE-2026-139968",
+   "state": "PUBLISHED",
+   "vendor_id": "jpcert",
+   "vendor": "JPCERT/CC",
+   "products": [
+    "Movable Type",
+    "Movable Type Advanced",
+    "Movable Type Premium",
+    "Movable Type Premium Advanced Edition"
+   ],
+   "assigner": "jpcert",
+   "date_reserved": "2026-12-16T12:07:59.416Z",
+   "date_published": "2026-12-23T05:52:17.190Z",
+   "date_updated": "2026-12-23T05:52:17.190Z",
+   "title": null,
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "Six Apart Ltd.",
+     "product": "Movable Type",
+     "defaultStatus": "affected",
+     "versions": [
+      {
+       "version": "9.3.3",
+       "status": "unaffected"
+      },
+      {
+       "version": "9.0.13",
+       "status": "unaffected"
+      },
+      {
+       "version": "8.8.9",
+       "status": "unaffected"
+      }
+     ]
+    },
+    {
+     "vendor": "Six Apart Ltd.",
+     "product": "Movable Type Advanced",
+     "defaultStatus": "affected",
+     "versions": [
+      {
+       "version": "9.3.3",
+       "status": "unaffected"
+      },
+      {
+       "version": "9.0.13",
+       "status": "unaffected"
+      },
+      {
+       "version": "8.8.9",
+       "status": "unaffected"
+      }
+     ]
+    },
+    {
+     "vendor": "Six Apart Ltd.",
+     "product": "Movable Type Premium",
+     "defaultStatus": "affected",
+     "versions": [
+      {
+       "version": "9.3.3",
+       "status": "unaffected"
+      },
+      {
+       "version": "9.0.13",
+       "status": "unaffected"
+      },
+      {
+       "version": "2.21",
+       "status": "affected"
+      }
+     ]
+    },
+    {
+     "vendor": "Six Apart Ltd.",
+     "product": "Movable Type Premium Advanced Edition",
+     "defaultStatus": "affected",
+     "versions": [
+      {
+       "version": "9.3.3",
+       "status": "unaffected"
+      },
+      {
+       "version": "9.0.13",
+       "status": "unaffected"
+      },
+      {
+       "version": "2.21",
+       "status": "affected"
+      }
+     ]
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "description": "Code injection",
+       "lang": "en-US",
+       "cweId": "CWE-94",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-94"
+   ],
+   "cvss": {
+    "score": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "version": "3.0"
+   },
+   "metrics": [
+    {
+     "provider": "jpcert",
+     "metric": {
+      "format": "CVSS",
+      "scenarios": [
+       {
+        "lang": "en-US",
+        "value": "GENERAL"
+       }
+      ],
+      "cvssV3_0": {
+       "version": "3.0",
+       "baseSeverity": "CRITICAL",
+       "baseScore": 9.8,
+       "vectorString": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      }
+     }
+    },
+    {
+     "provider": "jpcert",
+     "metric": {
+      "format": "CVSS",
+      "scenarios": [
+       {
+        "lang": "en-US",
+        "value": "GENERAL"
+       }
+      ],
+      "cvssV4_0": {
+       "version": "4.0",
+       "baseSeverity": "CRITICAL",
+       "baseScore": 9.3,
+       "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [],
+   "exploits_present": false,
+   "credit_types": [],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://movabletype.org/news/2026/12/mt-933-released.html",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://jvn.jp/en/jp/JVN87281170/",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/139xxx/CVE-2026-139968.json",
+   "first_seen_at": "2026-12-23T06:03:36Z",
+   "last_seen_at": "2026-12-23T06:03:36Z",
+   "epss_checked": "2026-12-23"
+  },
+  {
+   "cve_id": "CVE-2026-154040",
+   "state": "PUBLISHED",
+   "vendor_id": "jpcert",
+   "vendor": "JPCERT/CC",
+   "products": [
+    "Movable Type",
+    "Movable Type Advanced",
+    "Movable Type Premium",
+    "Movable Type Premium Advanced Edition"
+   ],
+   "assigner": "jpcert",
+   "date_reserved": "2026-12-16T12:08:00.331Z",
+   "date_published": "2026-12-23T05:52:11.391Z",
+   "date_updated": "2026-12-23T05:52:11.391Z",
+   "title": null,
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "Movable Type contains a SQL injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary SQL."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "Six Apart Ltd.",
+     "product": "Movable Type",
+     "defaultStatus": "affected",
+     "versions": [
+      {
+       "version": "9.3.3",
+       "status": "unaffected"
+      },
+      {
+       "version": "9.0.13",
+       "status": "unaffected"
+      },
+      {
+       "version": "8.8.9",
+       "status": "unaffected"
+      }
+     ]
+    },
+    {
+     "vendor": "Six Apart Ltd.",
+     "product": "Movable Type Advanced",
+     "defaultStatus": "affected",
+     "versions": [
+      {
+       "version": "9.3.3",
+       "status": "unaffected"
+      },
+      {
+       "version": "9.0.13",
+       "status": "unaffected"
+      },
+      {
+       "version": "8.8.9",
+       "status": "unaffected"
+      }
+     ]
+    },
+    {
+     "vendor": "Six Apart Ltd.",
+     "product": "Movable Type Premium",
+     "defaultStatus": "affected",
+     "versions": [
+      {
+       "version": "9.3.3",
+       "status": "unaffected"
+      },
+      {
+       "version": "9.0.13",
+       "status": "unaffected"
+      },
+      {
+       "version": "2.21",
+       "status": "affected"
+      }
+     ]
+    },
+    {
+     "vendor": "Six Apart Ltd.",
+     "product": "Movable Type Premium Advanced Edition",
+     "defaultStatus": "affected",
+     "versions": [
+      {
+       "version": "9.3.3",
+       "status": "unaffected"
+      },
+      {
+       "version": "9.0.13",
+       "status": "unaffected"
+      },
+      {
+       "version": "2.21",
+       "status": "affected"
+      }
+     ]
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "description": "Improper neutralization of special elements used in an SQL command ('SQL Injection')",
+       "lang": "en-US",
+       "cweId": "CWE-89",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-89"
+   ],
+   "cvss": {
+    "score": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+    "version": "3.0"
+   },
+   "metrics": [
+    {
+     "provider": "jpcert",
+     "metric": {
+      "format": "CVSS",
+      "scenarios": [
+       {
+        "lang": "en-US",
+        "value": "GENERAL"
+       }
+      ],
+      "cvssV3_0": {
+       "version": "3.0",
+       "baseSeverity": "HIGH",
+       "baseScore": 7.3,
+       "vectorString": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+      }
+     }
+    },
+    {
+     "provider": "jpcert",
+     "metric": {
+      "format": "CVSS",
+      "scenarios": [
+       {
+        "lang": "en-US",
+        "value": "GENERAL"
+       }
+      ],
+      "cvssV4_0": {
+       "version": "4.0",
+       "baseSeverity": "MEDIUM",
+       "baseScore": 6.9,
+       "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [],
+   "exploits_present": false,
+   "credit_types": [],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://movabletype.org/news/2026/12/mt-933-released.html",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://jvn.jp/en/jp/JVN87281170/",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/154xxx/CVE-2026-154040.json",
+   "first_seen_at": "2026-12-23T06:03:36Z",
+   "last_seen_at": "2026-12-23T06:03:36Z",
+   "epss_checked": "2026-12-23"
+  },
+  {
+   "cve_id": "CVE-2026-150519",
+   "state": "PUBLISHED",
+   "vendor_id": "jpcert",
+   "vendor": "JPCERT/CC",
+   "products": [
+    "Movable Type",
+    "Movable Type Advanced",
+    "Movable Type Premium",
+    "Movable Type Premium Advanced Edition"
+   ],
+   "assigner": "jpcert",
+   "date_reserved": "2026-12-16T12:07:57.680Z",
+   "date_published": "2026-12-23T05:52:05.275Z",
+   "date_updated": "2026-12-23T05:52:05.275Z",
+   "title": null,
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "Movable Type contains a vulnerability in which output is improperly encoded or escaped, which may allow a remote unauthenticated attacker to tamper with the content of password reset emails."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "Six Apart Ltd.",
+     "product": "Movable Type",
+     "defaultStatus": "affected",
+     "versions": [
+      {
+       "version": "9.3.3",
+       "status": "unaffected"
+      },
+      {
+       "version": "9.0.13",
+       "status": "unaffected"
+      },
+      {
+       "version": "8.8.9",
+       "status": "unaffected"
+      }
+     ]
+    },
+    {
+     "vendor": "Six Apart Ltd.",
+     "product": "Movable Type Advanced",
+     "defaultStatus": "affected",
+     "versions": [
+      {
+       "version": "9.3.3",
+       "status": "unaffected"
+      },
+      {
+       "version": "9.0.13",
+       "status": "unaffected"
+      },
+      {
+       "version": "8.8.9",
+       "status": "unaffected"
+      }
+     ]
+    },
+    {
+     "vendor": "Six Apart Ltd.",
+     "product": "Movable Type Premium",
+     "defaultStatus": "affected",
+     "versions": [
+      {
+       "version": "9.3.3",
+       "status": "unaffected"
+      },
+      {
+       "version": "9.0.13",
+       "status": "unaffected"
+      },
+      {
+       "version": "2.21",
+       "status": "affected"
+      }
+     ]
+    },
+    {
+     "vendor": "Six Apart Ltd.",
+     "product": "Movable Type Premium Advanced Edition",
+     "defaultStatus": "affected",
+     "versions": [
+      {
+       "version": "9.3.3",
+       "status": "unaffected"
+      },
+      {
+       "version": "9.0.13",
+       "status": "unaffected"
+      },
+      {
+       "version": "2.21",
+       "status": "affected"
+      }
+     ]
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "description": "Improper encoding or escaping of output",
+       "lang": "en-US",
+       "cweId": "CWE-116",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-116"
+   ],
+   "cvss": {
+    "score": 6.9,
+    "severity": "MEDIUM",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
+    "version": "4.0"
+   },
+   "metrics": [
+    {
+     "provider": "jpcert",
+     "metric": {
+      "format": "CVSS",
+      "scenarios": [
+       {
+        "lang": "en-US",
+        "value": "GENERAL"
+       }
+      ],
+      "cvssV3_0": {
+       "version": "3.0",
+       "baseSeverity": "MEDIUM",
+       "baseScore": 5.3,
+       "vectorString": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+      }
+     }
+    },
+    {
+     "provider": "jpcert",
+     "metric": {
+      "format": "CVSS",
+      "scenarios": [
+       {
+        "lang": "en-US",
+        "value": "GENERAL"
+       }
+      ],
+      "cvssV4_0": {
+       "version": "4.0",
+       "baseSeverity": "MEDIUM",
+       "baseScore": 6.9,
+       "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [],
+   "exploits_present": false,
+   "credit_types": [],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://movabletype.org/news/2026/12/mt-933-released.html",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://jvn.jp/en/jp/JVN87281170/",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150519.json",
+   "first_seen_at": "2026-12-23T06:03:36Z",
+   "last_seen_at": "2026-12-23T06:03:36Z",
+   "epss_checked": "2026-12-23"
+  },
+  {
+   "cve_id": "CVE-2026-144980",
+   "state": "PUBLISHED",
+   "vendor_id": "jpcert",
+   "vendor": "JPCERT/CC",
+   "products": [
+    "Movable Type",
+    "Movable Type Advanced",
+    "Movable Type Premium",
+    "Movable Type Premium Advanced Edition"
+   ],
+   "assigner": "jpcert",
+   "date_reserved": "2026-12-16T12:07:58.597Z",
+   "date_published": "2026-12-23T05:51:56.575Z",
+   "date_updated": "2026-12-23T05:51:56.575Z",
+   "title": null,
+   "descriptions": [
+    {
+     "lang": "en",
+     "value": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information."
+    }
+   ],
+   "affected": [
+    {
+     "vendor": "Six Apart Ltd.",
+     "product": "Movable Type",
+     "defaultStatus": "affected",
+     "versions": [
+      {
+       "version": "9.3.3",
+       "status": "unaffected"
+      },
+      {
+       "version": "9.0.13",
+       "status": "unaffected"
+      },
+      {
+       "version": "8.8.9",
+       "status": "unaffected"
+      }
+     ]
+    },
+    {
+     "vendor": "Six Apart Ltd.",
+     "product": "Movable Type Advanced",
+     "defaultStatus": "affected",
+     "versions": [
+      {
+       "version": "9.3.3",
+       "status": "unaffected"
+      },
+      {
+       "version": "9.0.13",
+       "status": "unaffected"
+      },
+      {
+       "version": "8.8.9",
+       "status": "unaffected"
+      }
+     ]
+    },
+    {
+     "vendor": "Six Apart Ltd.",
+     "product": "Movable Type Premium",
+     "defaultStatus": "affected",
+     "versions": [
+      {
+       "version": "9.3.3",
+       "status": "unaffected"
+      },
+      {
+       "version": "9.0.13",
+       "status": "unaffected"
+      },
+      {
+       "version": "2.21",
+       "status": "affected"
+      }
+     ]
+    },
+    {
+     "vendor": "Six Apart Ltd.",
+     "product": "Movable Type Premium Advanced Edition",
+     "defaultStatus": "affected",
+     "versions": [
+      {
+       "version": "9.3.3",
+       "status": "unaffected"
+      },
+      {
+       "version": "9.0.13",
+       "status": "unaffected"
+      },
+      {
+       "version": "2.21",
+       "status": "affected"
+      }
+     ]
+    }
+   ],
+   "adp_affected": [],
+   "problem_types": [
+    {
+     "descriptions": [
+      {
+       "description": "Observable discrepancy",
+       "lang": "en-US",
+       "cweId": "CWE-203",
+       "type": "CWE"
+      }
+     ]
+    }
+   ],
+   "cwe_ids": [
+    "CWE-203"
+   ],
+   "cvss": {
+    "score": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+    "version": "4.0"
+   },
+   "metrics": [
+    {
+     "provider": "jpcert",
+     "metric": {
+      "format": "CVSS",
+      "scenarios": [
+       {
+        "lang": "en-US",
+        "value": "GENERAL"
+       }
+      ],
+      "cvssV3_0": {
+       "version": "3.0",
+       "baseSeverity": "HIGH",
+       "baseScore": 7.5,
+       "vectorString": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+      }
+     }
+    },
+    {
+     "provider": "jpcert",
+     "metric": {
+      "format": "CVSS",
+      "scenarios": [
+       {
+        "lang": "en-US",
+        "value": "GENERAL"
+       }
+      ],
+      "cvssV4_0": {
+       "version": "4.0",
+       "baseSeverity": "HIGH",
+       "baseScore": 8.7,
+       "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N"
+      }
+     }
+    }
+   ],
+   "solutions": [],
+   "workarounds": [],
+   "configurations": [],
+   "impacts": [],
+   "timeline": [],
+   "exploits_present": false,
+   "credit_types": [],
+   "kev": null,
+   "ssvc": null,
+   "references": [
+    {
+     "url": "https://movabletype.org/news/2026/12/mt-933-released.html",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+     "name": null,
+     "tags": []
+    },
+    {
+     "url": "https://jvn.jp/en/jp/JVN87281170/",
+     "name": null,
+     "tags": []
+    }
+   ],
+   "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144980.json",
+   "first_seen_at": "2026-12-23T06:03:36Z",
+   "last_seen_at": "2026-12-23T06:03:36Z",
+   "epss_checked": "2026-12-23"
+  },
   {
    "cve_id": "CVE-2026-155469",
    "state": "PUBLISHED",
