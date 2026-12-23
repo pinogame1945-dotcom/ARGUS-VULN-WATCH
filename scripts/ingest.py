@@ -363,6 +363,36 @@ UI = {"N": "利用者操作不要", "R": "利用者操作が必要"}
 IMP = {"H": "高い", "L": "低い", "N": "なし"}
 SEV = {"CRITICAL": "緊急", "HIGH": "高", "MEDIUM": "中", "LOW": "低", "NONE": "なし"}
 
+def cvss_facts(cvss):
+    """Vector as short labelled lines, not a sentence."""
+    if not cvss or not cvss.get("vector"):
+        return ""
+    parts = dict(p.split(":", 1) for p in cvss["vector"].split("/")[1:]
+                 if ":" in p)
+    lines = []
+    av = {"N": "ネットワーク", "A": "隣接ネットワーク",
+          "L": "ローカル", "P": "物理"}.get(parts.get("AV"))
+    if av:
+        lines.append(f"攻撃経路：{av}")
+    ac = {"L": "容易", "H": "複雑"}.get(parts.get("AC"))
+    if ac:
+        lines.append(f"攻撃条件：{ac}")
+    pr = {"N": "不要", "L": "低権限", "H": "高権限"}.get(parts.get("PR"))
+    if pr:
+        lines.append(f"認証：{pr}")
+    ui = {"N": "不要", "R": "必要"}.get(parts.get("UI"))
+    if ui:
+        lines.append(f"利用者操作：{ui}")
+    imp = []
+    for key, label in (("C", "機密性"), ("I", "完全性"), ("A", "可用性")):
+        v = {"H": "高", "L": "低", "N": "なし"}.get(parts.get(key))
+        if v:
+            imp.append(f"{label} {v}")
+    if imp:
+        lines.append("影響：" + " ／ ".join(imp))
+    return "<br>".join(lines)
+
+
 def cvss_sentence(cvss):
     if not cvss or not cvss.get("vector"):
         return "CVSS評価は未付与"
@@ -614,9 +644,7 @@ def render_detail(it):
         ("ベンダー", esc(it.get("vendor"))),
         ("製品", "<br>".join(esc(p) for p in it.get("products", [])) or "-"),
         ("CVSS", cvss_label(it) + (
-            "<br><span class='sub'>"
-            + esc(re.sub(r"。CVSS.*$", "。", cvss_sentence(it.get('cvss'))))
-            + "</span>"
+            f"<br><span class='sub'>{cvss_facts(it.get('cvss'))}</span>"
             f"<br><span class='sub'>{esc((it.get('cvss') or {}).get('vector'))}</span>"
             if it.get("cvss") else "")),
         ("CWE", esc(", ".join(it.get("cwe_ids", [])))),
