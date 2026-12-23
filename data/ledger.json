@@ -7577,7 +7577,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/119xxx/CVE-2026-119016.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
-   "last_seen_at": "2026-12-23T03:55:58Z"
+   "last_seen_at": "2026-12-23T03:55:58Z",
+   "summary_ja": "Adobe Experience Manager Formsにおける信頼できないデータのデシリアライゼーションの脆弱性で、低特権の攻撃者がユーザー操作なしに現在のユーザーの権限で任意のコードを実行できます。6.5系は6.5.25.0以下が対象で、6.5.26.0では影響を受けません。CVSSは9.9で、KEV掲載はありません。",
+   "summary_source_hash": "4baa53030425b8814f78df1b982b24e51ac631d1807558e50e8db7204358142b",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2026-71361",
@@ -8707,7 +8710,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/119xxx/CVE-2026-119015.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
-   "last_seen_at": "2026-12-23T03:55:58Z"
+   "last_seen_at": "2026-12-23T03:55:58Z",
+   "summary_ja": "Adobe Experience Manager Formsにおけるコードインジェクションの脆弱性で、低特権の攻撃者がユーザー操作なしに現在のユーザーの権限で任意のコードを実行できます。6.5系は6.5.25.0以下が対象で、6.5.26.0では影響を受けません。CVSSは9.9で、KEV掲載はありません。",
+   "summary_source_hash": "0fa00d9c4fbcf87c848b42d6bd75c81cb184cb93e7dd29b7c26e48efd5978e3e",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2026-122333",
@@ -14865,7 +14871,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/121xxx/CVE-2026-121278.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
-   "last_seen_at": "2026-12-23T03:55:58Z"
+   "last_seen_at": "2026-12-23T03:55:58Z",
+   "summary_ja": "Adobe Experience Managerにおけるパストラバーサルの脆弱性で、低特権の攻撃者がユーザー操作なしに現在のユーザーの権限で任意のコードを実行できます。6.5.26以下などが対象で、専用ホットフィックスが提供されています。CVSSは9.9で、KEV掲載はありません。",
+   "summary_source_hash": "e013f09898c7026d73d4e3f857a0c1fa51c7fd46b0ef87c922521beb75f349b6",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2026-140221",
@@ -19434,7 +19443,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125422.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
-   "last_seen_at": "2026-12-23T03:55:58Z"
+   "last_seen_at": "2026-12-23T03:55:58Z",
+   "summary_ja": "Apache NimBLE 1.10.0以下のホスト側EATTにおけるUse-After-Free、ダブルフリー、NULLポインタ参照の脆弱性で、メモリ破壊やデバイスのクラッシュ（DoS）につながります。悪用にはデフォルト無効のEATT有効化が必要で、1.11.0で修正されています。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "d8a2134d50bb0dffa58fd010b9440f5a6d8402b81cb49507ed3214992135db3b",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2026-125421",
@@ -19983,7 +19995,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125417.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
-   "last_seen_at": "2026-12-23T03:55:58Z"
+   "last_seen_at": "2026-12-23T03:55:58Z",
+   "summary_ja": "Apache NimBLE 1.10.0以下のホスト側セキュリティマネージャにおける認証回避とボンド上書きの脆弱性で、悪意あるペアリング相手がパスキーやOOBデータを知らずにペアリングを完了し、認証済み（MITM保護）と表示されるボンドを攻撃者の知る鍵で作成できます。1.11.0で修正されています。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "05f0a7d3b0d3cf61ff8821cea4b4f2f88dea29e4d6f5cc2b4ef81bfb98f29003",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2026-125416",
@@ -20734,7 +20749,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125427.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
-   "last_seen_at": "2026-12-23T03:55:58Z"
+   "last_seen_at": "2026-12-23T03:55:58Z",
+   "summary_ja": "Apache Mynewt 1.15.0以下のJSONデコーダにおけるスタックベースバッファオーバーフローの脆弱性で、エスケープシーケンスを多く含む細工したJSONによりスタック上のバッファ外へ書き込みができ、メモリ破壊、コード実行、DoSにつながります。信頼できない入力をJSONデコーダで処理するアプリが対象で、1.16.0で修正されています。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "d67d4a03bc960a6405977cfa92271e76b6eab79e537a3fb8c96d6098f3007c8a",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2026-125426",
@@ -21338,7 +21356,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/107xxx/CVE-2026-107235.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
-   "last_seen_at": "2026-12-23T03:55:58Z"
+   "last_seen_at": "2026-12-23T03:55:58Z",
+   "summary_ja": "Apache Mynewt 1.15.0以下の設定サブシステムにおけるスタックベースバッファオーバーフローの脆弱性で、細工した設定名により固定長スタック配列を溢れさせ、メモリ破壊やDoSにつながります。1.16.0で修正されています。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "61c0669c79399e851e99773fd99e6e51e1ee48e21a66e4a0847971b57bf49ae6",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2026-107234",
@@ -21856,7 +21877,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/107xxx/CVE-2026-107233.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
-   "last_seen_at": "2026-12-23T03:55:58Z"
+   "last_seen_at": "2026-12-23T03:55:58Z",
+   "summary_ja": "Apache Mynewt 1.15.0以下のmcumgrデバイス管理リクエスト処理における入力検証不備の脆弱性で、細工した管理リクエストによりメモリ破壊、スタック枯渇、デバイスメモリの開示、デバイスのリセット（DoS）につながります。一部はシェルコマンド実行やシリアル転送の有効化が前提で、1.16.0で修正されています。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "2dacc492f4a1d3d688b5b1227e96d0a677de08920a62ac8e814e321804058ad4",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2026-157176",
@@ -29212,7 +29236,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140457.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
-   "last_seen_at": "2026-12-23T03:55:58Z"
+   "last_seen_at": "2026-12-23T03:55:58Z",
+   "summary_ja": "Hitachi Replication Manager 9.0.3-00未満における重要機能に対する認証欠如の脆弱性で、ネットワーク経由・認証不要で悪用可能と評価されています。9.0.3-00で修正されています。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "9927cf1cbb768ceb3404f47ddc961e765f95b59975903e8f012ee7b1eb95192f",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2026-140456",
@@ -29371,7 +29398,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140456.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
-   "last_seen_at": "2026-12-23T03:55:58Z"
+   "last_seen_at": "2026-12-23T03:55:58Z",
+   "summary_ja": "Hitachi Replication Manager 9.0.3-00未満におけるヒープベースバッファオーバーフローの脆弱性で、ネットワーク経由・認証不要で悪用可能と評価されています。9.0.3-00で修正されています。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "2f8a713f125569ba922b82490695890bf783d1191ebd9fc780697437b04fe3c1",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2026-140455",
@@ -29530,7 +29560,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140455.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
-   "last_seen_at": "2026-12-23T03:55:58Z"
+   "last_seen_at": "2026-12-23T03:55:58Z",
+   "summary_ja": "Hitachi Replication Manager 9.0.3-00未満におけるスタックベースバッファオーバーフローの脆弱性で、ネットワーク経由・認証不要で悪用可能と評価されています。9.0.3-00で修正されています。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "ffeaafdbe3d1f3995e830913a973f9148a6d000b4b24dff3f05f98a8f96b07d2",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2026-140454",
@@ -29689,7 +29722,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140454.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
-   "last_seen_at": "2026-12-23T03:55:58Z"
+   "last_seen_at": "2026-12-23T03:55:58Z",
+   "summary_ja": "Hitachi Replication Manager 9.0.3-00未満におけるOSコマンドの特殊要素の無害化不備（コマンドインジェクション）の脆弱性で、ネットワーク経由・認証不要で悪用可能と評価されています。9.0.3-00で修正されています。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "db8bfcda6ca7f6af538fee7fa1e47129f366860c581c05cb90aaf3383cb3ecba",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2026-140453",
@@ -29848,7 +29884,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140453.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
-   "last_seen_at": "2026-12-23T03:55:58Z"
+   "last_seen_at": "2026-12-23T03:55:58Z",
+   "summary_ja": "Hitachi Replication Manager 9.0.3-00未満におけるファイル名の外部制御の脆弱性で、ネットワーク経由・認証不要で悪用可能と評価されています。9.0.3-00で修正されています。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "8af1a8f6224c09e0de5210f3e0e8a4e64e57e1629c8e1f914343112f2562e131",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2026-140452",
@@ -30325,7 +30364,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140450.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
-   "last_seen_at": "2026-12-23T03:55:58Z"
+   "last_seen_at": "2026-12-23T03:55:58Z",
+   "summary_ja": "Hitachi Replication Manager 9.0.3-00未満におけるパストラバーサルの脆弱性で、ネットワーク経由・認証不要で悪用可能と評価されています。9.0.3-00で修正されています。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "9e1dd3b706ebd86b8e415f59b238e2f2599752d6c9c44b36e57da68803244915",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2026-140449",
@@ -62681,7 +62723,10 @@
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138442.json",
    "first_seen_at": "2026-12-23T03:55:58Z",
    "last_seen_at": "2026-12-23T03:55:58Z",
-   "exception_lane": true
+   "exception_lane": true,
+   "summary_ja": "ServiceNow AI Platformで、認証されていないユーザーがスクリプトのサンドボックス制限を回避して対象インスタンス上で任意のコードを実行できる脆弱性です。修正前に限定的な悪用が検知されており、ホスト型インスタンスには更新が適用済みで、自己ホスト型の顧客にも更新が提供されています。KEVに掲載されています。",
+   "summary_source_hash": "5857bc3a9cd74ddebd255b96adb800304a02fd7781011da08135a30a1fb06764",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2026-120182",
@@ -444708,7 +444753,10 @@
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/120xxx/CVE-2026-120017.json",
    "first_seen_at": "2026-12-23T03:55:58Z",
    "last_seen_at": "2026-12-23T03:55:58Z",
-   "exception_lane": true
+   "exception_lane": true,
+   "summary_ja": "SAP NetWeaver AS ABAPおよびABAP PlatformのSAML2 Service Providerで、特定の構成において受信した認証アサーションの検証が不十分な脆弱性です。認証されていない攻撃者が細工したデータを送ることで認証を回避し、特権アカウントを含む任意のユーザーになりすましてシステム全体を侵害でき、影響が接続先のコンポーネントやシステムへ及ぶ可能性があります。KEVに掲載されています。",
+   "summary_source_hash": "b9e3d26d9e63f4176c0707c84467cbb302747cffa564bf3cd267a7f2767caedc",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2026-62007",
@@ -447341,7 +447389,10 @@
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/58xxx/CVE-2026-58072.json",
    "first_seen_at": "2026-12-23T03:55:58Z",
    "last_seen_at": "2026-12-23T03:55:58Z",
-   "exception_lane": true
+   "exception_lane": true,
+   "summary_ja": "Veeam Service Provider Console 9.3未満で、管理サーバーへの任意ファイル書き込みが可能で、リモートコード実行につながる脆弱性です。KEVに掲載されています。",
+   "summary_source_hash": "4b16b55d3fdd8ae95e75f5d759ad957483e5c629a4b684721d7dbc92b67ef245",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2026-58073",
@@ -447492,7 +447543,10 @@
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/58xxx/CVE-2026-58073.json",
    "first_seen_at": "2026-12-23T03:55:58Z",
    "last_seen_at": "2026-12-23T03:55:58Z",
-   "exception_lane": true
+   "exception_lane": true,
+   "summary_ja": "Veeam Service Provider Console 9.3未満で、認証されていない攻撃者が管理対象エージェントになりすましてそのエージェントの資格情報を取得できる脆弱性です。KEVに掲載されています。",
+   "summary_source_hash": "87630a13802da10bfc2a5a108f0ea1b98d51310d78e82645cc520d9b96232f0d",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2026-55040",
@@ -448655,7 +448709,10 @@
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/52xxx/CVE-2026-52910.json",
    "first_seen_at": "2026-12-23T03:55:58Z",
    "last_seen_at": "2026-12-23T03:55:58Z",
-   "exception_lane": true
+   "exception_lane": true,
+   "summary_ja": "Linuxカーネルのbpfにおけるreuseport用cBPFプログラムの解放処理で、RCUの猶予期間を待たずに解放するため、解放済みメモリへの参照などの不具合が生じる脆弱性です。ローカルの低権限ユーザーによる操作が前提となります。KEVに掲載されています。",
+   "summary_source_hash": "89dc86f154e7219b65783375eb1250d31d3f82e45fbc15b8d8871deaa0292ba1",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2026-48827",
@@ -449051,7 +449108,10 @@
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/48xxx/CVE-2026-48172.json",
    "first_seen_at": "2026-12-23T03:55:58Z",
    "last_seen_at": "2026-12-23T03:55:58Z",
-   "exception_lane": true
+   "exception_lane": true,
+   "summary_ja": "LiteSpeedのユーザー向けcPanelプラグイン2.4.5未満で、Redisの有効化・無効化機能の処理不備により権限昇格（rootへの昇格の可能性）が可能な脆弱性で、2026年5月に実環境での悪用が確認されています。推奨される最低バージョンはcPanelプラグイン2.4.7およびWHMプラグイン5.3.1.0です。KEVに掲載されています。",
+   "summary_source_hash": "ba96b18b8ce8e8a51ac456b200e11a4aae45d21d03ba9a718a40d2bc14d4874b",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2026-41225",
@@ -449328,7 +449388,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/41xxx/CVE-2026-41225.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
-   "last_seen_at": "2026-12-23T03:55:58Z"
+   "last_seen_at": "2026-12-23T03:55:58Z",
+   "summary_ja": "F5 BIG-IPのiControl RESTで、Manager以上の高い特権を持つ認証済み攻撃者が構成オブジェクトを作成して任意のコマンドを実行できる脆弱性です。KEVに掲載されています。",
+   "summary_source_hash": "1da3bc46e6de8ea7132ebdfa0300d8896875ef25eebc78cd143ae9b2676fbf3e",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2026-40786",
@@ -479123,7 +479186,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/32xxx/CVE-2026-32536.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
-   "last_seen_at": "2026-12-23T03:55:58Z"
+   "last_seen_at": "2026-12-23T03:55:58Z",
+   "summary_ja": "WordPressプラグインGreen Downloads 2.08以下における危険な形式のファイルの無制限アップロードの脆弱性で、認証済みの低権限ユーザーが悪意あるファイルを利用できます。2.09で修正されています。CVSSは9.9で、KEV掲載はありません。",
+   "summary_source_hash": "c44cd05b90c5d2d46c5b7aafc0999584b186507ebe287a504cb647db0c91eb2e",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2026-32535",
@@ -480938,7 +481004,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/32xxx/CVE-2026-32525.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
-   "last_seen_at": "2026-12-23T03:55:58Z"
+   "last_seen_at": "2026-12-23T03:55:58Z",
+   "summary_ja": "WordPressプラグインJetFormBuilder 3.5.6.1以下におけるコードインジェクションの脆弱性で、認証済みの低権限ユーザーがリモートコード実行を行えます。3.5.6.2で修正されています。CVSSは9.9で、KEV掲載はありません。",
+   "summary_source_hash": "35f5293af8db3bb268b1433645ed1024863a4f5137fb582bc5535013a1ddcfc8",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2026-32524",
@@ -481268,7 +481337,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/32xxx/CVE-2026-32523.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
-   "last_seen_at": "2026-12-23T03:55:58Z"
+   "last_seen_at": "2026-12-23T03:55:58Z",
+   "summary_ja": "WordPressプラグインWPJAM Basic 6.9.2以下における危険な形式のファイルの無制限アップロードの脆弱性で、認証済みの低権限ユーザーが悪意あるファイルを利用できます。6.9.2.1で修正されています。CVSSは9.9で、KEV掲載はありません。",
+   "summary_source_hash": "c14e5553e38e9e84a0a45f6aea8cb24cb7ff4b0b1efd4a5a282f938f84f503dc",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2026-32522",
@@ -487538,7 +487610,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/32xxx/CVE-2026-32482.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
-   "last_seen_at": "2026-12-23T03:55:58Z"
+   "last_seen_at": "2026-12-23T03:55:58Z",
+   "summary_ja": "WordPressテーマOna 1.24未満における危険な形式のファイルの無制限アップロードの脆弱性で、認証済みの低権限ユーザーがWebサーバーへWebシェルをアップロードできます。1.24で修正されています。CVSSは9.9で、KEV掲載はありません。",
+   "summary_source_hash": "c12aa7a005f0e3ceadbb4d28c1a0b8fd397398f144e2afd0b0aa2bcd07b7d8b7",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2026-32441",
@@ -519765,7 +519840,10 @@
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/39xxx/CVE-2025-39964.json",
    "first_seen_at": "2026-12-23T03:55:58Z",
    "last_seen_at": "2026-12-23T03:55:58Z",
-   "exception_lane": true
+   "exception_lane": true,
+   "summary_ja": "Linuxカーネルのaf_algで、同一ソケットへの並行書き込みによりデータが予測不能に混在し、ソケット内部状態の不整合が生じる脆弱性です。ローカルの低権限ユーザーによる操作が前提となります。KEVに掲載されています。",
+   "summary_source_hash": "fafb05d9f295584fb800275988287f7527aa8b2bf985a5b4a5a9e17068532651",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2025-20364",
@@ -520349,7 +520427,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/54xxx/CVE-2025-54249.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
-   "last_seen_at": "2026-12-23T03:55:58Z"
+   "last_seen_at": "2026-12-23T03:55:58Z",
+   "summary_ja": "Adobe Experience Manager 6.5.23.0以前におけるSSRFの脆弱性で、低特権の攻撃者がサーバー側リクエストを操作してセキュリティ制御を回避し、不正な読み取りアクセスを得られる可能性があります。KEVに掲載されています。",
+   "summary_source_hash": "474eb14ab1fac2326f0aa1517ed974969b7be1b26443f7d0506940147c63db14",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2025-54988",
@@ -520745,7 +520826,10 @@
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/4xxx/CVE-2025-4576.json",
    "first_seen_at": "2026-12-23T03:55:58Z",
    "last_seen_at": "2026-12-23T03:55:58Z",
-   "exception_lane": true
+   "exception_lane": true,
+   "summary_ja": "Liferay PortalおよびDXPのブログカバー画像キャプション画面（entry_cover_image_caption.jsp）に、認証されていないリモート攻撃者がJavaScriptを注入できる反射型XSSの脆弱性です。KEVに掲載されています。",
+   "summary_source_hash": "d12cfee33ef2181fdfe69226df52921831c707fd9c4a5ecc8f433318e56d6d01",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2025-4123",
@@ -521001,7 +521085,10 @@
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/4xxx/CVE-2025-4123.json",
    "first_seen_at": "2026-12-23T03:55:58Z",
    "last_seen_at": "2026-12-23T03:55:58Z",
-   "exception_lane": true
+   "exception_lane": true,
+   "summary_ja": "Grafanaで、クライアント側パストラバーサルとオープンリダイレクトを組み合わせることで、任意のJavaScriptを実行するフロントエンドプラグインをホストするサイトへユーザーをリダイレクトできるXSSの脆弱性です。編集権限は不要で匿名アクセス有効時にも成立し、Grafana Image Rendererプラグインがある場合はSSRFにもつながりますが、デフォルトのCSPでXSSは遮断されます。KEVに掲載されています。",
+   "summary_source_hash": "2d57002952882b861fffe91e370a5b82ab5659fde372672d239f80196d5bd3ed",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2025-4388",
@@ -521223,7 +521310,10 @@
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/4xxx/CVE-2025-4388.json",
    "first_seen_at": "2026-12-23T03:55:58Z",
    "last_seen_at": "2026-12-23T03:55:58Z",
-   "exception_lane": true
+   "exception_lane": true,
+   "summary_ja": "Liferay PortalおよびDXPのマーケットプレイスアプリ管理画面（marketplace-app-manager-web）に、認証されていないリモート攻撃者がJavaScriptを注入できる反射型XSSの脆弱性です。KEVに掲載されています。",
+   "summary_source_hash": "fac5c48e2e3e2d064d2dcbae510ef8491051bf605d301256e984ddab687cb392",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2025-46337",
@@ -521405,7 +521495,10 @@
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/46xxx/CVE-2025-46337.json",
    "first_seen_at": "2026-12-23T03:55:58Z",
    "last_seen_at": "2026-12-23T03:55:58Z",
-   "exception_lane": true
+   "exception_lane": true,
+   "summary_ja": "PHPのデータベース抽象化ライブラリADOdb 5.22.9未満のPostgreSQLドライバで、pg_insert_id()にユーザー入力を渡した場合にクエリパラメータのエスケープ不備により任意のSQL文を実行できるSQLインジェクションの脆弱性です。バージョン5.22.9で修正されています。KEVに掲載されています。",
+   "summary_source_hash": "3486532ab0cd32e6a6033e46a27dde71e790b4f6e250139ea4de981d569b0a17",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2025-29927",
@@ -521618,7 +521711,10 @@
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/29xxx/CVE-2025-29927.json",
    "first_seen_at": "2026-12-23T03:55:58Z",
    "last_seen_at": "2026-12-23T03:55:58Z",
-   "exception_lane": true
+   "exception_lane": true,
+   "summary_ja": "Next.jsで、認可チェックをミドルウェアで行っている場合に、細工したリクエストで認可チェックを回避できる脆弱性です。12.3.5、13.5.9、14.2.25、15.2.3で修正されており、更新できない場合はx-middleware-subrequestヘッダを含む外部リクエストを遮断することが推奨されています。KEVに掲載されています。",
+   "summary_source_hash": "66555455dbc3f2697398a70eff03fac8b4e89c5fa06d144dae9c22006a9e23a3",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2022-3180",
@@ -524605,7 +524701,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2024/8xxx/CVE-2024-8436.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
-   "last_seen_at": "2026-12-23T03:55:58Z"
+   "last_seen_at": "2026-12-23T03:55:58Z",
+   "summary_ja": "WordPressプラグインWP Easy Gallery 4.8.5以下で、edit_imageIdおよびedit_imageDeleteパラメータのエスケープとクエリ準備の不備によるSQLインジェクションの脆弱性です。購読者以上の認証済み攻撃者が追加のSQLクエリを実行してデータベースから機微情報を抽出できます。CVSSは9.9で、KEV掲載はありません。",
+   "summary_source_hash": "24b1a9c278e96c4aea3f9d5c6b8f0b6ad851cc93d9a4ba5c53691314c6fe437a",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2024-8914",
@@ -526170,7 +526269,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2024/38xxx/CVE-2024-38474.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
-   "last_seen_at": "2026-12-23T03:55:58Z"
+   "last_seen_at": "2026-12-23T03:55:58Z",
+   "summary_ja": "Apache HTTP Server 2.4.59以前のmod_rewriteにおける置換エンコーディングの問題で、構成上は許可されているがURLでは直接到達できないディレクトリ内のスクリプト実行や、CGIとしてのみ実行されるべきスクリプトのソース開示が可能な脆弱性です。バージョン2.4.60で修正されています。KEVに掲載されています。",
+   "summary_source_hash": "e828558834fe7eae670509a271992354fd9652049ee045f3d9bd97ca10e6db34",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2024-36971",
@@ -526470,7 +526572,10 @@
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2024/36xxx/CVE-2024-36971.json",
    "first_seen_at": "2026-12-23T03:55:58Z",
    "last_seen_at": "2026-12-23T03:55:58Z",
-   "exception_lane": true
+   "exception_lane": true,
+   "summary_ja": "Linuxカーネルの__dst_negative_advice()で、RCUルールに反した順序でキャッシュをクリアするためUse-After-Freeが生じる競合状態の脆弱性で、UDPソケットの使用で顕在化します。ローカルの低権限ユーザーによる操作が前提となります。KEVに掲載されています。",
+   "summary_source_hash": "565c8e92152784234d1e2e653f8e72896705b1b83621b9a0e9ab0dee66160429",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2024-32715",
@@ -526821,7 +526926,10 @@
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2024/37xxx/CVE-2024-37152.json",
    "first_seen_at": "2026-12-23T03:55:58Z",
    "last_seen_at": "2026-12-23T03:55:58Z",
-   "exception_lane": true
+   "exception_lane": true,
+   "summary_ja": "Argo CDで、/api/v1/settingsエンドポイントの機微な設定に認証なしでアクセスできる脆弱性です（passwordPattern以外の設定は隠蔽されています）。2.11.3、2.10.12、2.9.17で修正されています。KEVに掲載されています。",
+   "summary_source_hash": "84f7ac49df5e0d907a11db854597139279be5890b025174502d06c49e850487a",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2024-36246",
@@ -527869,7 +527977,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2024/3xxx/CVE-2024-3157.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
-   "last_seen_at": "2026-12-23T03:55:58Z"
+   "last_seen_at": "2026-12-23T03:55:58Z",
+   "summary_ja": "Google Chrome 123.0.6312.122未満のCompositingにおける境界外メモリアクセスの脆弱性です。GPUプロセスを侵害済みのリモート攻撃者が特定のUIジェスチャを通じてサンドボックスエスケープを行える可能性があります。KEVに掲載されています。",
+   "summary_source_hash": "a395bab4ea19f0a30de498f4245627ad96e559de3c582491291ea50ad802eb80",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2024-2654",
@@ -531291,7 +531402,10 @@
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2024/25xxx/CVE-2024-25608.json",
    "first_seen_at": "2026-12-23T03:55:58Z",
    "last_seen_at": "2026-12-23T03:55:58Z",
-   "exception_lane": true
+   "exception_lane": true,
+   "summary_ja": "Liferay PortalおよびDXPのHtmlUtil.escapeRedirectが置換文字（U+FFFD）で回避でき、redirectなどのパラメータを通じてユーザーを任意の外部URLへリダイレクトできる脆弱性です。KEVに掲載されています。",
+   "summary_source_hash": "3e62cb08ec3bc59044548751de588aef38be0384ab9d297566709804704099b7",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2023-29428",
@@ -541652,7 +541766,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2023/36xxx/CVE-2023-36529.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
-   "last_seen_at": "2026-12-23T03:55:58Z"
+   "last_seen_at": "2026-12-23T03:55:58Z",
+   "summary_ja": "WordPressテーマHouzez 1.3.4以下におけるSQLインジェクションの脆弱性で、認証済みの低権限ユーザーが悪用できます。1.3.5以上への更新が推奨されています。CVSSは9.9で、KEV掲載はありません。",
+   "summary_source_hash": "8738b573739c7302ed9b9c619572b4b2a799a00416c8a7bdf7f6132d3b15ba62",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2023-34179",
@@ -545876,7 +545993,10 @@
    ],
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2023/45xxx/CVE-2023-45648.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
-   "last_seen_at": "2026-12-23T03:55:58Z"
+   "last_seen_at": "2026-12-23T03:55:58Z",
+   "summary_ja": "Apache TomcatでHTTPトレーラヘッダの解析が緩く、細工した不正なトレーラヘッダにより単一のリクエストを複数リクエストとして処理させることができ、リバースプロキシの背後ではリクエストスマグリングにつながる脆弱性です。各系統の修正版（11.0.0-M12、10.1.14、8.5.94以降など）への更新が推奨されています。KEVに掲載されています。",
+   "summary_source_hash": "2444a8731a1189f60f58bafe5809130089d3b92efca0673c1873cbe1a31118b7",
+   "summary_at": "2026-12-23T04:29:55Z"
   },
   {
    "cve_id": "CVE-2023-2976",
