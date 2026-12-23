@@ -649,7 +649,7 @@ def render_index(ledger):
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>脆弱性情報 — ARGUS</title>
-<style>{CSS}</style></head><body><main>{NAV}{NAV}
+<style>{CSS}</style></head><body><main>{NAV}
 <h1>脆弱性速報台帳</h1>
 <p class="meta">主要ベンダー厳選・脆弱性速報台帳／台帳 {ledger['count']} 件／表示は警戒・注目・通常の階層制（CVSS 6.9以下 {len(tiers['ledger'])} 件は台帳のみ）／台帳更新 {html.escape(str(ledger.get('updated_at')))} (UTC)／出典 CVEProject/cvelistV5</p>
 <div class="controls">
@@ -813,7 +813,7 @@ def render_detail(it):
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(it['cve_id'])} — ARGUS 脆弱性情報</title>
-<style>{CSS}</style></head><body><main>
+<style>{CSS}</style></head><body><main>{NAV}
 <p class="sub"><a href="../index.html">← 一覧へ戻る</a></p>
 <h1>{esc(it['cve_id'])}{kev}</h1>
 <table>{table}</table>
