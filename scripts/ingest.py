@@ -250,6 +250,7 @@ vertical-align:top;overflow-wrap:anywhere}
 th{color:#9aa3ad;font-weight:normal;width:34%}
 a{color:#7db3e8}
 details{margin:18px 0}summary{cursor:pointer;font-size:17px;border-bottom:1px solid #2a3342;padding-bottom:4px}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.controls input[type=search]{flex:1 1 220px}.controls input,.controls select{background:#151c26;color:#e8e4da;border:1px solid #2a3342;border-radius:8px;padding:8px 10px;font-size:15px}.kevonly{display:flex;align-items:center;gap:4px;font-size:14px}
 footer{color:#9aa3ad;font-size:12px;margin-top:32px}
 .desc{white-space:pre-wrap}
 """
@@ -435,14 +436,59 @@ def card_html(it):
     kev = "<span class='badge'>KEV</span>" if it.get("kev") else ""
     products = html.escape(", ".join(it.get("products", [])[:3]) or "-")
     cwe = html.escape(", ".join(it.get("cwe_ids", [])) or "-")
+    score = (it.get("cvss") or {}).get("score")
+    search = html.escape(
+        f"{it['cve_id']} {it.get('vendor') or ''} "
+        f"{' '.join(it.get('products', []))} "
+        f"{' '.join(it.get('cwe_ids', []))}".lower(), quote=True)
     return (
-        f"<a class='card' href='cve/{it['cve_id']}.html'>"
+        f"<a class='card' href='cve/{it['cve_id']}.html' "
+        f"data-search=\"{search}\" "
+        f"data-vendor=\"{html.escape(it.get('vendor') or '', quote=True)}\" "
+        f"data-score=\"{score if score is not None else -1}\" "
+        f"data-published=\"{html.escape(it.get('date_published') or '', quote=True)}\" "
+        f"data-detected=\"{html.escape(it.get('first_seen_at') or '', quote=True)}\" "
+        f"data-kev=\"{1 if it.get('kev') else 0}\">"
         f"<span class='cve'>{html.escape(it['cve_id'])}</span>{kev}"
         f"<div class='prod'>{html.escape(it.get('vendor') or '-')} / "
         f"{products}</div>"
         f"<div class='sub'>{cvss_label(it)} ・ {cwe} ・ "
         f"CVE公開 {fmt_jst(it.get('date_published'))} ・ "
         f"ARGUS検知 {fmt_jst(it.get('first_seen_at'))} (JST)</div></a>")
+
+
+INDEX_SCRIPT = r"""
+const q=document.getElementById('q'),vendor=document.getElementById('vendor'),
+sort=document.getElementById('sort'),kev=document.getElementById('kev'),
+hit=document.getElementById('hit');
+function apply(){
+  const words=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const active=words.length||vendor.value||kev.checked;
+  let shown=0;
+  document.querySelectorAll('.tier').forEach(sec=>{
+    const cards=[...sec.querySelectorAll('.card')];
+    cards.sort((a,b)=>{
+      if(sort.value==='score')return b.dataset.score-a.dataset.score;
+      return (b.dataset[sort.value]||'').localeCompare(a.dataset[sort.value]||'');
+    });
+    const box=sec.querySelector('.cards');
+    let secShown=0;
+    cards.forEach(c=>{
+      const ok=words.every(w=>c.dataset.search.includes(w))
+        &&(!vendor.value||c.dataset.vendor===vendor.value)
+        &&(!kev.checked||c.dataset.kev==='1');
+      c.style.display=ok?'':'none';
+      if(ok){secShown++;shown++;}
+      box.appendChild(c);
+    });
+    sec.style.display=secShown?'':'none';
+    if(sec.tagName==='DETAILS'&&active&&secShown)sec.open=true;
+  });
+  hit.textContent=active?shown+'件が一致':'';
+}
+[q,vendor,sort,kev].forEach(el=>el.addEventListener('input',apply));
+apply();
+"""
 
 
 def render_index(ledger):
@@ -456,10 +502,16 @@ def render_index(ledger):
             return ""
         cards = "".join(card_html(it) for it in items)
         if open_:
-            return f"<h2>{title}（{len(items)}件）</h2>{cards}"
-        return (f"<details><summary>{title}（{len(items)}件）</summary>"
-                f"{cards}</details>")
+            return (f"<section class='tier'><h2>{title}（{len(items)}件）</h2>"
+                    f"<div class='cards'>{cards}</div></section>")
+        return (f"<details class='tier'><summary>{title}（{len(items)}件）"
+                f"</summary><div class='cards'>{cards}</div></details>")
 
+    vendor_names = sorted({it.get("vendor") for it in ledger["items"]
+                           if it.get("vendor")})
+    vendor_options = "".join(
+        f'<option value="{html.escape(v, quote=True)}">'
+        f'{html.escape(v)}</option>' for v in vendor_names)
     body = (
         section("警戒 — CVSS 9.0以上・悪用中", tiers["alert"], open_=True)
         + section("注目 — CVSS 8.0〜8.9", tiers["watch"])
@@ -473,8 +525,21 @@ def render_index(ledger):
 <style>{CSS}</style></head><body><main>
 <h1>ARGUS VULN WATCH</h1>
 <p class="meta">主要ベンダー厳選・脆弱性速報台帳（試作）／台帳 {ledger['count']} 件／表示は警戒・注目・通常の階層制（CVSS 6.9以下 {len(tiers['ledger'])} 件は台帳のみ）／台帳更新 {html.escape(str(ledger.get('updated_at')))} (UTC)／出典 CVEProject/cvelistV5</p>
+<div class="controls">
+<input id="q" type="search" placeholder="CVE番号・ベンダー・製品・CWEで検索">
+<select id="vendor"><option value="">全ベンダー</option>{vendor_options}</select>
+<select id="sort">
+<option value="published">CVE公開が新しい順</option>
+<option value="detected">ARGUS検知が新しい順</option>
+<option value="score">CVSSが高い順</option>
+</select>
+<label class="kevonly"><input id="kev" type="checkbox"> KEVのみ</label>
+<span id="hit" class="meta"></span>
+</div>
 {body}
 <footer>{LICENCE}</footer>
+<script>
+{INDEX_SCRIPT}</script>
 </main></body></html>
 """
 
