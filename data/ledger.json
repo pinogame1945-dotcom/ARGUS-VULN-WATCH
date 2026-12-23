@@ -313,7 +313,10 @@
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/139xxx/CVE-2026-139968.json",
    "first_seen_at": "2026-12-23T06:03:36Z",
    "last_seen_at": "2026-12-23T06:03:36Z",
-   "epss_checked": "2026-12-23"
+   "epss_checked": "2026-12-23",
+   "summary_ja": "Movable Type（Advanced／Premium等を含む）のコードインジェクション脆弱性で、リモートの未認証攻撃者が任意のPerlコードを実行できるおそれがあります。9.3.3、9.0.13、8.8.9は影響を受けない版として挙げられています。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "abe819c425b3a178fa562d818e1c8dbfe3e244d5d0a243f90ed24164028836ea",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-154040",
@@ -25474,7 +25477,10 @@
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/125xxx/CVE-2026-125428.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
    "last_seen_at": "2026-12-23T03:55:58Z",
-   "epss_checked": "2026-12-23"
+   "epss_checked": "2026-12-23",
+   "summary_ja": "Apache NimBLE 1.10.0以下のLE AudioブロードキャストシンクおよびBASSにおける境界外アクセス脆弱性で、近くの未認証デバイスによる細工したBASEや接続ピアの操作により、メモリ破壊・情報漏えい・DoSにつながるおそれがあります。悪用にはブロードキャストシンクまたはBASSの有効化が必要です。1.11.0で修正されており、CVSSは9.1、KEV掲載はありません。",
+   "summary_source_hash": "cc51302ec71c5df7777fe587533cc4d80a1f153a14cab59bed83eadb3573224c",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-125425",
@@ -26849,7 +26855,10 @@
    "source_url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/107xxx/CVE-2026-107760.json",
    "first_seen_at": "2026-12-22T23:43:57Z",
    "last_seen_at": "2026-12-23T03:55:58Z",
-   "epss_checked": "2026-12-23"
+   "epss_checked": "2026-12-23",
+   "summary_ja": "Apache NimBLE 1.10.0以下のコントローラにおける拡張アドバタイジングPDU処理の境界外読み取り脆弱性で、近くの未認証デバイスが細工したPDUを送ると受信データの範囲外を読み取らせるおそれがあります。悪用には拡張アドバタイジング対応の有効化とスキャン中であることが必要です。1.11.0で修正されており、CVSSは9.1、KEV掲載はありません。",
+   "summary_source_hash": "ae6aaf92661cac777e1c6bdcc4639adfee10b6a453f5d9c6b0df00609f0f6f9d",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-107749",
@@ -36789,7 +36798,10 @@
     "score": 0.00671,
     "percentile": 0.53706,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "Hitachi Replication Manager 9.0.3-00未満における、ファイル名の外部制御に関する脆弱性です。9.0.3-00は影響を受けない版として示されています。CVSSは9.4で、KEV掲載はありません。",
+   "summary_source_hash": "8af1a8f6224c09e0de5210f3e0e8a4e64e57e1629c8e1f914343112f2562e131",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-140451",
@@ -36954,7 +36966,10 @@
     "score": 0.00723,
     "percentile": 0.55785,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "Hitachi Replication Manager 9.0.3-00未満における、ファイル名の外部制御に関する脆弱性です。9.0.3-00は影響を受けない版として示されています。CVSSは9.1で、KEV掲載はありません。",
+   "summary_source_hash": "8af1a8f6224c09e0de5210f3e0e8a4e64e57e1629c8e1f914343112f2562e131",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-140450",
@@ -37602,7 +37617,10 @@
     "score": 0.00962,
     "percentile": 0.63452,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "WordPressプラグインBricksforge 4.1.0以下における未認証の任意ファイルアップロード脆弱性で、細工したZIPの展開を通じてPHPファイル等を配置し、リモートコード実行につなげられます。悪用にはzipを受け付ける公開Pro Form等の条件が原文に示されています。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "5df698659bb5459d183a98d848651f9526beffde92784ec8a91ddaff610812b0",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-156996",
@@ -39961,7 +39979,10 @@
     "score": 0.00959,
     "percentile": 0.63351,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "Google Cloud Dataproc Metastore等のThriftメタストア式処理における信頼できないデータのデシリアライゼーション脆弱性で、Thriftエンドポイントへネットワークアクセスできる未認証攻撃者が、細工したシリアライズ済みパーティションフィルタ式で任意コードを実行できるおそれがありました。マネージド版は2026-11-26に修正済みで顧客対応不要とされ、Dataproc 2.3クラスタはイメージ2.3.42以上への更新が案内されています。CVSSは9.3で、KEV掲載はありません。",
+   "summary_source_hash": "bfc6d77036de6413cb40eec6c5888795e602652ecc1d3da6586ac84ecf1624ad",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-155758",
@@ -44510,7 +44531,10 @@
     "score": 0.01539,
     "percentile": 0.76313,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "Apache Roller 6.1.6から6.1.7の式言語インジェクション脆弱性で、セットアップ完了済みサイトでも未認証攻撃者がインストーラ経由の単一リクエストでサーバー上のコマンドを実行できるおそれがあります。ログイン済みウェブログ所有者も他の執筆ページから悪用可能です。6.1.8で修正されており、CVSSは9.8、KEV掲載はありません。",
+   "summary_source_hash": "a391feb629852a4cbc055892b630f6b03744628193d56950f6a3a4fed6c06149",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-129489",
@@ -55347,7 +55371,10 @@
     "score": 0.00301,
     "percentile": 0.24156,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "Apache Syncopeにおける委任管理者によるレルムをまたぐリソース再割り当て脆弱性で、あるレルムの権限を持つ委任管理者が別レルムのコネクタを参照するExternal Resource更新を送り、レルム単位の委任管理制限を回避できるおそれがあります。対象は3.0.0-M0から3.0.16、4.0.0-M0から4.0.9、4.1.0-M0modから4.1.4です。4.1.5／4.2.0で修正されており、CVSSは9.1、KEV掲載はありません。",
+   "summary_source_hash": "f8f84cc92d647ea2424038f453eff55f985d0a4e9658cfc6e26fb03f1a2f57ce",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-152665",
@@ -56059,7 +56086,10 @@
     "score": 0.01104,
     "percentile": 0.67525,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "Apache SyncopeにおけるGroovyサンドボックス回避によるリモートコード実行脆弱性で、十分な権限を持つ委任管理者が細工したGroovy実装により、Syncopeプロセスの権限で任意コマンド実行やサーバー設定値の読み取りができるおそれがあります。対象は3.0.0-M0から3.0.16、4.0.0-M0から4.0.9、4.1.0-M0から4.1.4です。4.1.5／4.2.0で修正されており、CVSSは9.6、KEV掲載はありません。",
+   "summary_source_hash": "2b1fc2db68bd36f296bd8ee3b8677d677f1690044da05c8a1994456646a17060",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-152153",
@@ -56415,7 +56445,10 @@
     "score": 0.00205,
     "percentile": 0.10641,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "Apache SyncopeにおけるMicrosoft Entra JWTのaudおよび有効性クレーム未検証による認証回避脆弱性で、同一テナント内の別アプリケーション向けに発行された有効なトークンを持つ攻撃者が、設定済みユーザーとして認証できるおそれがあります。対象は3.0.0-M0から3.0.16、4.0.0-M0から4.0.9、4.1.0-M0から4.1.4です。4.1.5／4.2.0で修正されており、CVSSは9.1、KEV掲載はありません。",
+   "summary_source_hash": "39ffdc25df97c6387ed52dd47855bbb6265884d3f6dd9654b5331a151ad7b346",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-146684",
@@ -57127,7 +57160,10 @@
     "score": 0.0018,
     "percentile": 0.07553,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "Apache Syncopeにおける不正確な認可脆弱性で、委任管理者が管理権限のないレルムのクライアントアプリケーション等を自レルムへ移して再設定し、機密設定へ不正アクセスできるおそれがあります。対象は3.0.0-M0から3.0.16、4.0.0-M0から4.0.9、4.1.0-M0から4.1.4です。4.1.5／4.2.0で修正されており、CVSSは9.1、KEV掲載はありません。",
+   "summary_source_hash": "f11d594e5db292ad92df38b7ab2740819607a8fca158f6f03dec40450c120d29",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-141352",
@@ -58710,7 +58746,10 @@
     "score": 0.00224,
     "percentile": 0.13392,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "Neo4j永続化を使うApache SyncopeにおけるCypherインジェクションの脆弱性で、検索値末尾のバックスラッシュが引用符をエスケープし、クエリ破壊やCypherインジェクションにつながるおそれがあります。対象は4.0.8から4.0.9および4.1.3から4.1.4です。4.1.5で修正されており、CVSSは9.8、KEV掲載はありません。",
+   "summary_source_hash": "5b862b58f8d0743311da9a433617f15dd74696e2b3bffe6e12f25c0b4d6ba1e7",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-135064",
@@ -59076,7 +59115,10 @@
     "score": 0.00224,
     "percentile": 0.13392,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "Apache SyncopeにおけるFlowableデリゲート式経由のリモートコード実行脆弱性で、十分な権限を持つ管理者が悪意あるBPMNプロセス定義をREST APIで取り込んで開始すると、サンドボックスなしで式がサーバー上で実行されます。対象は4.0.0-M0から4.0.9および4.1.0-M0から4.1.4です。4.1.5で修正されており、CVSSは9.8、KEV掲載はありません。",
+   "summary_source_hash": "4a0079824311427eb2825921b7f4062f29c402cf104a278669123c237506cbc9",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-126689",
@@ -66503,7 +66545,10 @@
     "score": 0.0051,
     "percentile": 0.4498,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "WordPressテーマXStore 9.7.12未満におけるSQLインジェクション脆弱性で、ブラインドSQLインジェクションが可能になります。9.7.12以上への更新が案内されています。CVSSは9.3で、KEV掲載はありません。",
+   "summary_source_hash": "d91ca007ff95ba34c5fa653ddbdb26c224dc5fc4a945524dbb7e6156bcad8953",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-152378",
@@ -68492,7 +68537,10 @@
     "score": 0.00614,
     "percentile": 0.51034,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "Oracle Open Source ProjectsのOpenGrok 1.15.0における脆弱性で、HTTP経由でネットワークアクセスできる未認証攻撃者が容易に悪用し、OpenGrokを乗っ取るおそれがあります。機密性・完全性・可用性への影響が示されています。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "b44a7289cff9a67e301be1640699e94686e760f111d8c9b7034663e94c09f640",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-127464",
@@ -68806,7 +68854,10 @@
     "score": 0.00569,
     "percentile": 0.48589,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "WordPressプラグインRelevanssi Live Ajax Search 2.6以下におけるSQLインジェクション脆弱性で、ブラインドSQLインジェクションが可能になります。2.7以上への更新が案内されています。CVSSは9.3で、KEV掲載はありません。",
+   "summary_source_hash": "91277c5a8a56ecaac2c77fff198a6cf6247028003ea1b76d48f969cd4c215785",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-152598",
@@ -71086,7 +71137,10 @@
     "score": 0.0091,
     "percentile": 0.61829,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "Apache SpamAssassin 3.3.1から4.0.3未満における脆弱性で、自身のspamd設定を変更できるユーザーが、他ユーザーのメールに適用されるDNSベース検査を制御または無効化できるおそれがあります。4.0.3で修正されています。CVSSは9.1で、KEV掲載はありません。",
+   "summary_source_hash": "154375dba0e5baac5f3790f9b2e070ba29390595fd36c999c8567f98165379c3",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-120395",
@@ -71408,7 +71462,10 @@
     "score": 0.0078,
     "percentile": 0.57763,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "Apache SpamAssassin 3.0.0から4.0.3未満における脆弱性で、自身のspamd設定を変更できるユーザーが、他ユーザーのウェルカムリストへ送信者を追加できるおそれがあります。4.0.3で修正されています。CVSSは9.1で、KEV掲載はありません。",
+   "summary_source_hash": "faad639c32db4d3ecb365968a01c49e7cb452a16ca7d2821efbf376cf9b2c4a9",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-117484",
@@ -72770,7 +72827,10 @@
     "score": 0.00842,
     "percentile": 0.59787,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "Apache SpamAssassin 3.4.0から4.0.3未満における脆弱性で、自身のspamd設定を変更できるユーザーがspamdの内部関数を呼び出し、他ユーザーのメールスキャンを終了させるおそれがあります。4.0.3で修正されています。CVSSは9.1で、KEV掲載はありません。",
+   "summary_source_hash": "a9ad06d7991577c8b7886145eb87719946b82e26a17af3e2c07be18bcb50e93c",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-133529",
@@ -72931,7 +72991,10 @@
     "score": 0.00793,
     "percentile": 0.58197,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "Apache SpamAssassin 3.2.0から4.0.3未満における脆弱性で、ルール更新チャネルが、プラグイン許可オプションなしでsa-updateを実行した場合でも、更新内のコードを読み込ませて実行させるおそれがあります。4.0.3で修正されています。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "9bae67ae3e613bb18d7235d9c01dcf52454b562bb136d88ad9ffe22047c7ef29",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-133506",
@@ -73092,7 +73155,10 @@
     "score": 0.00757,
     "percentile": 0.57007,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "Apache SpamAssassin 3.4.0から4.0.3未満における脆弱性で、sa-updateが受け取るDNS応答を改ざんできる攻撃者が、署名なしルールファイルをインストールさせるおそれがあります。4.0.3で修正されています。CVSSは9.1で、KEV掲載はありません。",
+   "summary_source_hash": "6715c7df610d940f1544dbffac493242ca5239d20967e4e53ef410a791086a51",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-133550",
@@ -73253,7 +73319,10 @@
     "score": 0.00857,
     "percentile": 0.60272,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "Apache SpamAssassin 3.4.0から4.0.3未満における脆弱性で、悪意あるルール設定ファイルによりsa-compileに任意コードを実行させるおそれがあります。4.0.3で修正されています。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "b4a51f459d551ed3b35222816ee881516f86780c17dd57a8b8d5d35c6abed3db",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-133485",
@@ -73750,7 +73819,10 @@
     "score": 0.00755,
     "percentile": 0.56948,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "Apache Jena Fuseki 6.3.0以下における脆弱性で、SERVICE操作により管理操作への制限を回避できるおそれがあります。6.4.0で修正されています。CVSSは9.1で、KEV掲載はありません。",
+   "summary_source_hash": "1642eeeb641ee1a0d2b5f07221e5ad63cced56e888346ac2db4f1fe60799059e",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-154815",
@@ -73921,7 +73993,10 @@
     "score": 0.00865,
     "percentile": 0.60491,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "Apache IoTDB MCP Server 0.3.0から0.4.0未満における不正確な認可の脆弱性で、厳格な読み取り専用モードでもSELECT ... INTOによるデータ書き込みが許される問題です。0.4.0で修正されています。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "89545e1ae9ff91ffcda79df897faacc77e81bea758587a3ab66efc9cc635c1a8",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-150580",
@@ -75618,7 +75693,10 @@
     "score": 0.00762,
     "percentile": 0.57165,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "Apache Traffic Serverのprefetchプラグインで--cmcd-norを有効にした場合の脆弱性で、クライアントが単一引用符のCMCD nor値を送るとスタックバッファの範囲外へ書き込みます。対象は10.0.0から10.1.5および10.2.0から10.2.1です。10.2.2で修正されており、CVSSは9.2、KEV掲載はありません。",
+   "summary_source_hash": "ef48966ed3158a1f1bc74777087171a5a4fc71638e25e6ca90264105ef77cd6b",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-150531",
@@ -75836,7 +75914,10 @@
     "score": 0.00783,
     "percentile": 0.57863,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "Apache Traffic ServerでOCSPステープリングを有効にした場合の脆弱性で、大きすぎるOCSP応答をキャッシュする際にスタックバッファをオーバーフローさせるおそれがあります。対象は9.0.0から9.2.16、10.0.0から10.1.5、10.2.0から10.2.1です。9.2.17または10.2.2で修正されており、CVSSは9.2、KEV掲載はありません。",
+   "summary_source_hash": "2e4d008bc83713fe941b86bded84db61e221f9aebce303375e931fc76a353cbf",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-150912",
@@ -463084,7 +463165,10 @@
     "score": 0.0041,
     "percentile": 0.37063,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "WordPress用rtMedia for WordPress, BuddyPress and bbPress 4.7.13以下におけるパストラバーサル脆弱性で、任意ファイル削除につながります。4.7.14以上への更新が案内されています。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "dda47ab4f34fe97bad6d2490097ebeacad5965ecd99d1aae64350cfa95d56ec7",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-97253",
@@ -479831,7 +479915,10 @@
     "score": 0.0017,
     "percentile": 0.06309,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "WordPressプラグインTheme Editor 3.2以下におけるCSRF脆弱性で、コードインジェクションからリモートコード実行につながります。原文に対象範囲が示されています。CVSSは9.6で、KEV掲載はありません。",
+   "summary_source_hash": "ef00146fa14ee57426ddc96d38f06563fb60ee148a368946736bb9d623c5cfb1",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-39639",
@@ -482801,7 +482888,10 @@
     "score": 0.0017,
     "percentile": 0.06308,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "WordPressテーマAppointment 3.5.5以下におけるCSRF脆弱性で、任意ファイルアップロードによりWebサーバーへWebシェルを配置できるおそれがあります。原文に対象範囲が示されています。CVSSは9.6で、KEV掲載はありません。",
+   "summary_source_hash": "e974244d25047ae87ff584089bea7b2e3011f079397559d58365b4af4a04efef",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-39619",
@@ -482966,7 +483056,10 @@
     "score": 0.0017,
     "percentile": 0.06308,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "WordPressテーマBusiprof 2.5.2以下におけるCSRF脆弱性で、任意ファイルアップロードによりWebサーバーへWebシェルを配置できるおそれがあります。原文に対象範囲が示されています。CVSSは9.6で、KEV掲載はありません。",
+   "summary_source_hash": "3d04b1cc569a7103909bdd0012ca7ac6235d09ab9a6a60a13a164a1d2048f92b",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-39618",
@@ -483296,7 +483389,10 @@
     "score": 0.0017,
     "percentile": 0.06308,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "WordPressテーマBluestreet 1.7.3以下におけるCSRF脆弱性で、任意プラグインインストールにつながります。原文に対象範囲が示されています。CVSSは9.6で、KEV掲載はありません。",
+   "summary_source_hash": "29e6ef1f60ced1c91c5276138efd86307e8f28c50604a8c6efe01640167c9e1e",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-39616",
@@ -496562,7 +496658,10 @@
     "score": 0.00288,
     "percentile": 0.22484,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "WordPressプラグインPublishPress Revisions 3.7.23以下におけるSQLインジェクション脆弱性で、ブラインドSQLインジェクションが可能になります。原文に対象範囲が示されています。CVSSは9.3で、KEV掲載はありません。",
+   "summary_source_hash": "50d7f562fb7b38147820d4faed30f3ab2d5ca45a22c83af79d87242584ef64ac",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-32538",
@@ -499820,7 +499919,10 @@
     "score": 0.00382,
     "percentile": 0.34,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "WordPressプラグインRewardsWP 1.0.4以下における不正確な特権割り当て脆弱性で、権限昇格が可能になります。原文に対象範囲が示されています。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "367911f0b51a849597c5ad8fc4083e83ef3a478f525953aa269401f6075320a7",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-32519",
@@ -501188,7 +501290,10 @@
     "score": 0.00456,
     "percentile": 0.41101,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "WordPressテーマPelicula 1.10未満における信頼できないデータのデシリアライゼーション脆弱性で、PHPオブジェクトインジェクションが可能になります。原文に対象範囲が示されています。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "5bd371a7b4254f6e552af6f62db0f81b79749b4b00a7695a437ce42c113487c6",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-32511",
@@ -502898,7 +503003,10 @@
     "score": 0.00456,
     "percentile": 0.41097,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "WordPressテーマBorgholm 1.6未満における信頼できないデータのデシリアライゼーション脆弱性で、PHPオブジェクトインジェクションが可能になります。原文に対象範囲が示されています。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "eb6f8dcbbdf6c0dad156fca9189457561142b0fd56f6216a5c0229910e9168a5",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-32501",
@@ -503411,7 +503519,10 @@
     "score": 0.00336,
     "percentile": 0.28546,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "WordPressプラグインChatBot 7.7.9以下におけるSQLインジェクション脆弱性で、ブラインドSQLインジェクションが可能になります。原文に対象範囲が示されています。CVSSは9.3で、KEV掲載はありません。",
+   "summary_source_hash": "dc93dd1a1b17ea1cedaeb4ae447556c57fc2572b0d7019c0af848fc653629cbd",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-32498",
@@ -506309,7 +506420,10 @@
     "score": 0.00336,
     "percentile": 0.28546,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "WordPressプラグインProduct Rearrange for WooCommerce 1.2.2以下におけるSQLインジェクション脆弱性で、ブラインドSQLインジェクションが可能になります。原文に対象範囲が示されています。CVSSは9.3で、KEV掲載はありません。",
+   "summary_source_hash": "903f2828774d4aeec014d2440caa18bdeb7e29f5ba5f7cb89e427205f74c5e29",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2026-31914",
@@ -541259,7 +541373,10 @@
     "score": 0.10666,
     "percentile": 0.96037,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "WordPressプラグインWPGateway 3.5以下における権限昇格脆弱性で、未認証攻撃者が任意の悪意ある管理者アカウントを作成できます。原文に対象範囲が示されています。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "748c76f4267fb06e1e3a80d3076440b101058b61bca2586b1bb53650ec8e8f49",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2025-21603",
@@ -546712,7 +546829,10 @@
     "score": 0.00546,
     "percentile": 0.47307,
     "date": "2026-12-22"
-   }
+   },
+   "summary_ja": "UnifierおよびUnifier Castにおける認可欠落の脆弱性で、悪用されるとLocalSystem権限で任意コードが実行され、悪意あるプログラムの設置やデータの改変・削除につながるおそれがあります。対象はパッチ「20240527」未適用の、5.0以降5.10.6未満やUnifier Cast 6.0以降6.5.0未満等です。CVSSは9.8で、KEV掲載はありません。",
+   "summary_source_hash": "ce3983750aab1d882ef477f1a2bcb0ab99091af043c7ca69c4e3a318a04c6545",
+   "summary_at": "2026-12-23T06:56:59Z"
   },
   {
    "cve_id": "CVE-2024-33542",
