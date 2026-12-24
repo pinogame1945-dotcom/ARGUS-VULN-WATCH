@@ -249,7 +249,9 @@ padding:12px 14px;margin:10px 0;color:inherit;text-decoration:none;
 background:#151c26}
 .card:hover{border-color:#4a5a70}
 .cve{font-weight:bold;font-size:16px}
-.badge.exc{background:#5b4a8a}.badge{background:#8f1d22;color:#fff;border-radius:4px;padding:1px 6px;
+.badge.exc{background:#5b4a8a}.badge.deep{background:#1f6f5b}
+.deepdive{border:1px solid #2a3342;border-radius:10px;padding:4px 16px 12px;margin:18px 0;background:#131a24}
+.deepdive h3{font-size:16px;margin:20px 0 6px}.deepdive h4{font-size:14px;margin:14px 0 4px;color:#cfd6df}.badge{background:#8f1d22;color:#fff;border-radius:4px;padding:1px 6px;
 font-size:12px;margin-left:8px;vertical-align:2px}
 .prod{color:#cfd6df;margin:2px 0}
 .sub{color:#9aa3ad;font-size:13px}
@@ -569,6 +571,8 @@ def card_html(it):
     kev = "<span class='badge'>KEV</span>" if it.get("kev") else ""
     if it.get("exception_lane"):
         kev += "<span class='badge exc'>例外レーン</span>"
+    if it["cve_id"] in DEEP_DIVE:
+        kev += "<span class='badge deep'>深掘り</span>"
     products = html.escape(", ".join(it.get("products", [])[:3]) or "-")
     cwe = html.escape(", ".join(it.get("cwe_ids", [])) or "-")
     score = (it.get("cvss") or {}).get("score")
@@ -730,6 +734,28 @@ def load_cwe_master():
 CWE_MASTER = load_cwe_master()
 
 
+def load_deep_dive():
+    """KEV深掘り（検証済み原稿のHTML）。壊れていたら生成を止める
+    （空で上書き公開しないため）。"""
+    path = os.path.join(ROOT, "data", "deep_dive.json")
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8") as f:
+        return json.load(f).get("items", {})
+
+
+DEEP_DIVE = load_deep_dive()
+
+
+def deep_dive_block(it):
+    d = DEEP_DIVE.get(it["cve_id"])
+    if not d:
+        return ""
+    return (f"<section class='deepdive'><h2>深掘り — KEV対応分析</h2>"
+            f"<p class='prod'>{esc(d.get('title'))}</p>{d.get('html', '')}"
+            f"</section>")
+
+
 def cwe_block(it):
     blocks = []
     for cid in it.get("cwe_ids", []):
@@ -837,6 +863,7 @@ def render_detail(it):
 <p class="sub"><a href="../index.html">← 一覧へ戻る</a></p>
 <h1>{esc(it['cve_id'])}{kev}</h1>
 <table>{table}</table>
+{deep_dive_block(it)}
 {cwe_block(it)}
 <h2>日本語要約</h2>{summary_block}
 <h2>説明（原文）</h2><details><summary>CVEレコード原文を開く</summary>{desc or '<p>-</p>'}</details>
