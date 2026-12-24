@@ -11,7 +11,9 @@ padding:12px 14px;margin:10px 0;color:inherit;text-decoration:none;
 background:#151c26}
 .card:hover{border-color:#4a5a70}
 .cve{font-weight:bold;font-size:16px}
-.badge.exc{background:#5b4a8a}.badge{background:#8f1d22;color:#fff;border-radius:4px;padding:1px 6px;
+.badge.exc{background:#5b4a8a}.badge.deep{background:#1f6f5b}
+.deepdive{border:1px solid #2a3342;border-radius:10px;padding:4px 16px 12px;margin:18px 0;background:#131a24}
+.deepdive h3{font-size:16px;margin:20px 0 6px}.deepdive h4{font-size:14px;margin:14px 0 4px;color:#cfd6df}.badge{background:#8f1d22;color:#fff;border-radius:4px;padding:1px 6px;
 font-size:12px;margin-left:8px;vertical-align:2px}
 .prod{color:#cfd6df;margin:2px 0}
 .sub{color:#9aa3ad;font-size:13px}
