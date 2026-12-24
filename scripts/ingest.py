@@ -1101,8 +1101,43 @@ def render_mcss_index(ledger):
 """
 
 
+def write_kev_index(ledger):
+    """KEV掲載分だけの軽量索引 data/kev_index.json を書く。
+
+    台帳32分割後、KEV深掘りの対象選定（ChatGPT）が32シャード全読み
+    しなくて済むようにするための索引。KEV追加日の新しい順。
+    詳細は shard 番号の data/ledger/NN.json を参照。
+    """
+    rows = []
+    for it in ledger["items"]:
+        kev = it.get("kev")
+        if not kev:
+            continue
+        num = int(it["cve_id"].rsplit("-", 1)[1])
+        rows.append({
+            "cve_id": it["cve_id"],
+            "vendor": it.get("vendor"),
+            "products": it.get("products"),
+            "title": it.get("title"),
+            "cvss_score": (it.get("cvss") or {}).get("score"),
+            "kev_date_added": kev.get("date_added"),
+            "kev_reference": kev.get("reference"),
+            "epss_score": (it.get("epss") or {}).get("score"),
+            "summary_ja": it.get("summary_ja"),
+            "shard": f"{num % 32:02d}",
+        })
+    rows.sort(key=lambda r: (r["kev_date_added"] or "", r["cve_id"]),
+              reverse=True)
+    index = {"updated_at": ledger.get("updated_at"),
+             "count": len(rows), "items": rows}
+    with open(os.path.join(ROOT, "data", "kev_index.json"), "w",
+              encoding="utf-8") as f:
+        json.dump(index, f, ensure_ascii=False, indent=1)
+
+
 def write_outputs(ledger):
     save_ledger(ledger)
+    write_kev_index(ledger)
     with open(os.path.join(ROOT, "style.css"), "w", encoding="utf-8") as f:
         f.write(CSS)
     with open(INDEX_PATH, "w", encoding="utf-8") as f:
