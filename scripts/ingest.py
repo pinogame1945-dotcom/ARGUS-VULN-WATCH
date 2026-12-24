@@ -251,6 +251,7 @@ background:#151c26}
 .cve{font-weight:bold;font-size:16px}
 .badge.exc{background:#5b4a8a}.badge.deep{background:#1f6f5b}
 .badge.mcss{background:#8f1d22}.badge.mcss2{background:#7a4a12}
+.badge.hit{background:#14532d}
 .deepdive{border:1px solid #2a3342;border-radius:10px;padding:4px 16px 12px;margin:18px 0;background:#131a24}
 .deepdive h3{font-size:16px;margin:20px 0 6px}.deepdive h4{font-size:14px;margin:14px 0 4px;color:#cfd6df}.badge{background:#8f1d22;color:#fff;border-radius:4px;padding:1px 6px;
 font-size:12px;margin-left:8px;vertical-align:2px}
@@ -711,7 +712,7 @@ def render_index(ledger):
 <label class="kevonly"><input id="kev" type="checkbox"> KEVのみ</label>
 <span id="hit" class="meta"></span>
 </div>
-<p class="meta">MCSS V1＝CVSSを補完する独自判定／MCSS V2＝CVSSに依存しない独自判定。両方に該当する場合は両方のバッジを表示します。</p>
+<p class="meta">MCSS V1＝CVSSを補完する独自判定／MCSS V2＝CVSSに依存しない独自判定。両方に該当する場合は両方のバッジを表示します。MCSS該当と判定した後にKEV登録された脆弱性には🎯を表示します（的中🎯 {len(MCSS_HITS)} 件）。</p>
 {body}
 <footer>{LICENCE}</footer>
 <script>
@@ -792,12 +793,44 @@ MCSS_BADGES = load_mcss_badges()
 MCSS_V2_BADGES = load_mcss_badges("mcss_v2_badges.json")
 
 
+def load_mcss_hits():
+    """MCSS的中の結果（MCSS該当の判定後にKEV登録されたCVE）。
+
+    的中の判定は非公開側で行われ、結果のみが data/mcss_hits.json で
+    連携される（{CVE番号: {"v1"/"v2": {judged_on, kev_on,
+    days_before}}}）。ここでは表示だけを行う。
+    ファイルが無ければ表示なし。壊れていれば生成を止める。"""
+    path = os.path.join(ROOT, "data", "mcss_hits.json")
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8") as f:
+        return json.load(f).get("items", {})
+
+
+MCSS_HITS = load_mcss_hits()
+
+
+def mcss_hit(it, model):
+    return (MCSS_HITS.get(it["cve_id"]) or {}).get(model)
+
+
 def mcss_badge(it):
+    # 的中したモデルは🎯をそのモデルのバッジ直後に置く。
+    # 現在のバッジ集合から外れていても、的中は過去の事実として
+    # バッジと🎯を表示し続ける。
     out = ""
-    if it["cve_id"] in MCSS_BADGES:
-        out += "<span class='badge mcss'>MCSS V1</span>"
-    if it["cve_id"] in MCSS_V2_BADGES:
-        out += "<span class='badge mcss2'>MCSS V2</span>"
+    for model, badges, cls, label in (
+            ("v1", MCSS_BADGES, "mcss", "MCSS V1"),
+            ("v2", MCSS_V2_BADGES, "mcss2", "MCSS V2")):
+        hit = mcss_hit(it, model)
+        if it["cve_id"] in badges or hit:
+            out += f"<span class='badge {cls}'>{label}</span>"
+        if hit:
+            title = (f"{label}的中：KEV登録より{hit.get('days_before')}日前"
+                     f"に警戒（判定 {hit.get('judged_on')}／"
+                     f"KEV登録 {hit.get('kev_on')}）")
+            out += (f"<span class='badge hit' "
+                    f"title='{html.escape(title, quote=True)}'>🎯</span>")
     return out
 
 
@@ -857,10 +890,16 @@ def render_detail(it):
                         f"<br><span class='sub'>全CVE中 上位"
                         f"{(1 - e['percentile']) * 100:.1f}%"
                         f"（{esc(e.get('date'))} 時点・FIRST公式）</span>"))
-    if it["cve_id"] in MCSS_BADGES:
-        rows.append(("MCSS V1", "該当"))
-    if it["cve_id"] in MCSS_V2_BADGES:
-        rows.append(("MCSS V2", "該当"))
+    for model, badges, label in (("v1", MCSS_BADGES, "MCSS V1"),
+                                 ("v2", MCSS_V2_BADGES, "MCSS V2")):
+        hit = mcss_hit(it, model)
+        if it["cve_id"] in badges or hit:
+            value = "該当"
+            if hit:
+                value += (f" 🎯 KEV登録より{hit.get('days_before')}日前"
+                          f"に警戒（判定 {esc(hit.get('judged_on'))}／"
+                          f"KEV登録 {esc(hit.get('kev_on'))}）")
+            rows.append((label, value))
     if it.get("kev"):
         rows.append(("KEV追加日", esc(it["kev"].get("date_added"))))
     if it.get("ssvc"):
@@ -966,6 +1005,7 @@ def render_mcss_index(ledger):
 <h1>MCSS WATCH</h1>
 <p class="meta">脆弱性速報台帳の掲載基準では対象外だが、ARGUS独自の警戒優先度判定（MCSS V1またはV2）に該当した脆弱性の一覧／{len(items)} 件／台帳更新 {html.escape(str(ledger.get('updated_at')))} (UTC)／出典 CVEProject/cvelistV5</p>
 <p class="meta">MCSS V1＝CVSSを補完する独自判定／MCSS V2＝CVSSに依存しない独自判定。両方に該当する場合は両方のバッジを表示します。</p>
+<p class="meta">的中🎯 {len(MCSS_HITS)} 件（V1 {sum(1 for h in MCSS_HITS.values() if 'v1' in h)} 件・V2 {sum(1 for h in MCSS_HITS.values() if 'v2' in h)} 件）／MCSS該当と判定した後にKEV登録された脆弱性に🎯を表示します。的中した脆弱性は警戒レーンへ移るため、この一覧には残りません。</p>
 <div class="controls">
 <input id="q" type="search" placeholder="CVE番号・ベンダー・製品・CWEで検索">
 <select id="vendor"><option value="">全ベンダー</option>{vendor_options}</select>
