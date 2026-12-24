@@ -254,6 +254,7 @@ font-size:12px;margin-left:8px;vertical-align:2px}
 .prod{color:#cfd6df;margin:2px 0}
 .sub{color:#9aa3ad;font-size:13px}
 .crit{color:#ff7b72;font-weight:bold}.high{color:#ffa657;font-weight:bold}
+.epss-hi{color:#ff7b72;font-weight:bold}.epss-mid{color:#ffa657;font-weight:bold}.epss-low{color:#e3b341}
 table{border-collapse:collapse;width:100%;font-size:14px}
 th,td{border-bottom:1px solid #2a3342;padding:9px 8px;text-align:left;
 vertical-align:top;overflow-wrap:anywhere;line-height:1.75}
@@ -488,11 +489,23 @@ def is_wp_plugin(it):
 
 
 
+def epss_class(score):
+    # EPSSは大半が1%未満。1%以上で色を付け、10%以上を強く示す。
+    if score is None:
+        return ""
+    if score >= 0.10:
+        return "epss-hi"
+    if score >= 0.01:
+        return "epss-mid"
+    return "epss-low" if score >= 0.001 else ""
+
+
 def epss_label(it):
     e = it.get("epss") or {}
     if e.get("score") is None:
         return ""
-    return f"EPSS {e['score'] * 100:.1f}%"
+    cls = epss_class(e["score"])
+    return f"<span class='{cls}'>EPSS {e['score'] * 100:.1f}%</span>"
 
 
 def update_epss(items):
@@ -759,7 +772,8 @@ def render_detail(it):
     if it.get("epss"):
         e = it["epss"]
         rows.insert(3, ("EPSS（悪用確率）",
-                        f"{e['score'] * 100:.1f}%"
+                        f"<span class='{epss_class(e['score'])}'>"
+                        f"{e['score'] * 100:.1f}%</span>"
                         f"<br><span class='sub'>全CVE中 上位"
                         f"{(1 - e['percentile']) * 100:.1f}%"
                         f"（{esc(e.get('date'))} 時点・FIRST公式）</span>"))
