@@ -250,6 +250,7 @@ background:#151c26}
 .card:hover{border-color:#4a5a70}
 .cve{font-weight:bold;font-size:16px}
 .badge.exc{background:#5b4a8a}.badge.deep{background:#1f6f5b}
+.badge.mcss3{background:#8f1d22}.badge.mcss2{background:#9a5b13}.badge.mcss1{background:#6b6420}
 .deepdive{border:1px solid #2a3342;border-radius:10px;padding:4px 16px 12px;margin:18px 0;background:#131a24}
 .deepdive h3{font-size:16px;margin:20px 0 6px}.deepdive h4{font-size:14px;margin:14px 0 4px;color:#cfd6df}.badge{background:#8f1d22;color:#fff;border-radius:4px;padding:1px 6px;
 font-size:12px;margin-left:8px;vertical-align:2px}
@@ -279,11 +280,24 @@ footer{color:#9aa3ad;font-size:12px;margin-top:32px}
 .argusnav a.on{color:#fff;border-bottom:2px solid #8f1d22;padding-bottom:8px}
 """
 
-NAV = ("<nav class='argusnav'><a class='logo' href='https://argus-jp.com/'>ARGUS</a>"
-       "<a href='https://argus-jp.com/index.html'>ランサムウェア動向</a>"
-       "<a class='on' href='https://argus-jp.com/vuln/'>脆弱性情報</a>"
-       "<a href='https://argus-jp.com/news.html'>セキュリティニュース</a>"
-       "<a href='https://argus-jp.com/feature.html'>特集</a></nav>")
+def _nav(active):
+    def cls(name):
+        return " class='on'" if name == active else ""
+    return ("<nav class='argusnav'><a class='logo' "
+            "href='https://argus-jp.com/'>ARGUS</a>"
+            f"<a{cls('top')} href='https://argus-jp.com/index.html'>"
+            "ランサムウェア動向</a>"
+            f"<a{cls('vuln')} href='https://argus-jp.com/vuln/'>脆弱性情報</a>"
+            f"<a{cls('mcss')} href='https://argus-jp.com/vuln/mcss.html'>"
+            "MCSS WATCH</a>"
+            f"<a{cls('news')} href='https://argus-jp.com/news.html'>"
+            "セキュリティニュース</a>"
+            f"<a{cls('feature')} href='https://argus-jp.com/feature.html'>"
+            "特集</a></nav>")
+
+
+NAV = _nav("vuln")
+NAV_MCSS = _nav("mcss")
 
 LICENCE = ("CVE data: Copyright &copy; The MITRE Corporation. CVE is a "
            "registered trademark of The MITRE Corporation. Used under the "
@@ -580,6 +594,7 @@ def card_html(it):
         kev += "<span class='badge exc'>例外レーン</span>"
     if it["cve_id"] in DEEP_DIVE:
         kev += "<span class='badge deep'>深掘り</span>"
+    kev += mcss_badge(it)
     products = html.escape(", ".join(it.get("products", [])[:3]) or "-")
     cwe = html.escape(", ".join(it.get("cwe_ids", [])) or "-")
     score = (it.get("cvss") or {}).get("score")
@@ -595,6 +610,7 @@ def card_html(it):
         f"data-published=\"{html.escape(it.get('date_published') or '', quote=True)}\" "
         f"data-detected=\"{html.escape(it.get('first_seen_at') or '', quote=True)}\" "
         f"data-kev=\"{1 if it.get('kev') else 0}\" "
+        f"data-mcss=\"{MCSS_LEVELS.get(it['cve_id']) or 0}\" "
         f"data-epss=\"{(it.get('epss') or {}).get('score') or 0}\">"
         f"<span class='cve'>{html.escape(it['cve_id'])}</span>{kev}"
         f"<div class='prod'>{html.escape(it.get('vendor') or '-')} / "
@@ -754,6 +770,30 @@ def load_deep_dive():
 DEEP_DIVE = load_deep_dive()
 
 
+def load_mcss_levels():
+    """MCSS警戒レベルの判定結果（CVE番号 -> 3/2/1/null）。
+
+    判定は非公開側で計算され、結果のみが data/mcss_levels.json で
+    連携される。ここでは表示だけを行い、判定ロジックは持たない。
+    ファイルが無ければ表示なし（従来動作）。壊れていたら生成を止める
+    （誤った表示で上書き公開しないため）。"""
+    path = os.path.join(ROOT, "data", "mcss_levels.json")
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8") as f:
+        return json.load(f).get("items", {})
+
+
+MCSS_LEVELS = load_mcss_levels()
+
+
+def mcss_badge(it):
+    level = MCSS_LEVELS.get(it["cve_id"])
+    if level in (1, 2, 3):
+        return f"<span class='badge mcss{level}'>MCSS Level {level}</span>"
+    return ""
+
+
 def deep_dive_block(it):
     d = DEEP_DIVE.get(it["cve_id"])
     if not d:
@@ -785,6 +825,7 @@ def cwe_block(it):
 
 def render_detail(it):
     kev = "<span class='badge'>KEV</span>" if it.get("kev") else ""
+    kev += mcss_badge(it)
     rows = [
         ("ベンダー", esc(it.get("vendor"))),
         ("製品", "<br>".join(esc(p) for p in it.get("products", [])) or "-"),
@@ -809,6 +850,9 @@ def render_detail(it):
                         f"<br><span class='sub'>全CVE中 上位"
                         f"{(1 - e['percentile']) * 100:.1f}%"
                         f"（{esc(e.get('date'))} 時点・FIRST公式）</span>"))
+    level = MCSS_LEVELS.get(it["cve_id"])
+    if level in (1, 2, 3):
+        rows.append(("MCSS警戒レベル", f"Level {level}"))
     if it.get("kev"):
         rows.append(("KEV追加日", esc(it["kev"].get("date_added"))))
     if it.get("ssvc"):
@@ -883,6 +927,54 @@ def render_detail(it):
 """
 
 
+
+def mcss_watch_items(ledger):
+    """MCSS WATCH掲載対象: 既存掲載基準では対象外（台帳のみ）だが
+    MCSS Level 3と判定されたもの。判定結果のみを使い、判定ロジックは
+    持たない。"""
+    return [it for it in ledger["items"]
+            if tier_of(it) == "ledger"
+            and MCSS_LEVELS.get(it["cve_id"]) == 3]
+
+
+def render_mcss_index(ledger):
+    items = mcss_watch_items(ledger)
+    vendor_names = sorted({it.get("vendor") for it in items
+                           if it.get("vendor")})
+    vendor_options = "".join(
+        f'<option value="{html.escape(v, quote=True)}">'
+        f'{html.escape(v)}</option>' for v in vendor_names)
+    cards = "".join(card_html(it) for it in items)
+    body = (f"<section class='tier'><h2>MCSS Level 3"
+            f"<span class='count' data-total='{len(items)}'>"
+            f"（{len(items)}件）</span></h2>"
+            f"<div class='cards'>{cards}</div></section>")
+    return f"""<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCSS WATCH — ARGUS</title>
+<link rel="stylesheet" href="style.css"></head><body><main>{NAV_MCSS}
+<h1>MCSS WATCH</h1>
+<p class="meta">脆弱性速報台帳の掲載基準では対象外だが、ARGUS独自の警戒優先度判定（MCSS）でLevel 3と判定された脆弱性の一覧／{len(items)} 件／台帳更新 {html.escape(str(ledger.get('updated_at')))} (UTC)／出典 CVEProject/cvelistV5</p>
+<div class="controls">
+<input id="q" type="search" placeholder="CVE番号・ベンダー・製品・CWEで検索">
+<select id="vendor"><option value="">全ベンダー</option>{vendor_options}</select>
+<select id="sort">
+<option value="published">CVE公開が新しい順</option>
+<option value="detected">ARGUS検知が新しい順</option>
+<option value="score">CVSSが高い順</option><option value="epss">EPSSが高い順</option>
+</select>
+<label class="kevonly"><input id="kev" type="checkbox"> KEVのみ</label>
+<span id="hit" class="meta"></span>
+</div>
+{body}
+<footer>{LICENCE}</footer>
+<script>
+{INDEX_SCRIPT}</script>
+</main></body></html>
+"""
+
+
 def write_outputs(ledger):
     with open(LEDGER_PATH, "w", encoding="utf-8") as f:
         json.dump(ledger, f, ensure_ascii=False, separators=(",", ":"))
@@ -891,10 +983,13 @@ def write_outputs(ledger):
         f.write(CSS)
     with open(INDEX_PATH, "w", encoding="utf-8") as f:
         f.write(render_index(ledger))
+    with open(os.path.join(ROOT, "mcss.html"), "w", encoding="utf-8") as f:
+        f.write(render_mcss_index(ledger))
     os.makedirs("cve", exist_ok=True)
+    mcss_ids = {it["cve_id"] for it in mcss_watch_items(ledger)}
     listed = set()
     for it in ledger["items"]:
-        if tier_of(it) == "ledger":
+        if tier_of(it) == "ledger" and it["cve_id"] not in mcss_ids:
             continue
         listed.add(f"{it['cve_id']}.html")
         with open(f"cve/{it['cve_id']}.html", "w", encoding="utf-8") as f:
