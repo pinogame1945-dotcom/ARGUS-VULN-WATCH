@@ -16,6 +16,7 @@ font-size:12px;margin-left:8px;vertical-align:2px}
 .prod{color:#cfd6df;margin:2px 0}
 .sub{color:#9aa3ad;font-size:13px}
 .crit{color:#ff7b72;font-weight:bold}.high{color:#ffa657;font-weight:bold}
+.epss-hi{color:#ff7b72;font-weight:bold}.epss-mid{color:#ffa657;font-weight:bold}.epss-low{color:#e3b341}
 table{border-collapse:collapse;width:100%;font-size:14px}
 th,td{border-bottom:1px solid #2a3342;padding:9px 8px;text-align:left;
 vertical-align:top;overflow-wrap:anywhere;line-height:1.75}
