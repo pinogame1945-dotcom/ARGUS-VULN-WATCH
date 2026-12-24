@@ -266,6 +266,13 @@ details{margin:18px 0}summary{cursor:pointer;font-size:17px;border-bottom:1px so
 .controls{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.controls input[type=search]{flex:1 1 220px}.controls input,.controls select{background:#151c26;color:#e8e4da;border:1px solid #2a3342;border-radius:8px;padding:8px 10px;font-size:15px}.kevonly{display:flex;align-items:center;gap:4px;font-size:14px}
 footer{color:#9aa3ad;font-size:12px;margin-top:32px}
 .desc{white-space:pre-wrap;line-height:1.9}
+.deepdive{margin-top:8px}
+.deepdive h3{font-size:16px;margin:26px 0 8px;padding-bottom:4px;border-bottom:1px solid #2a3342}
+.deepdive h4{font-size:15px;margin:18px 0 6px;color:#cfd6df}
+.deepdive p{line-height:1.9;margin:8px 0}
+.deepdive ul{line-height:1.9;margin:8px 0;padding-left:22px}
+.deepdive li{margin:4px 0}
+.deepdive table{margin:10px 0}
 .argusnav{display:flex;gap:18px;flex-wrap:wrap;border-bottom:2px solid #2a3342;padding:0 0 10px;margin:0 0 18px;font-size:15px}
 .argusnav a{color:#cfd6df;text-decoration:none}
 .argusnav a.logo{font-family:serif;font-weight:bold;letter-spacing:.08em;color:#e8e4da}
@@ -752,8 +759,7 @@ def deep_dive_block(it):
     if not d:
         return ""
     return (f"<section class='deepdive'><h2>深掘り — KEV対応分析</h2>"
-            f"<p class='prod'>{esc(d.get('title'))}</p>{d.get('html', '')}"
-            f"</section>")
+            f"{d.get('html', '')}</section>")
 
 
 def cwe_block(it):
