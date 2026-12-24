@@ -14,6 +14,9 @@
 <option value="published">CVE公開が新しい順</option>
 <option value="detected">ARGUS検知が新しい順</option>
 <option value="score">CVSSが高い順</option><option value="epss">EPSSが高い順</option>
+<option value="mcssBoth">MCSS両方該当が先</option>
+<option value="mcssV1">MCSS V1該当が先</option>
+<option value="mcssV2">MCSS V2該当が先</option>
 </select>
 <label class="kevonly"><input id="kev" type="checkbox"> KEVのみ</label>
 <span id="hit" class="meta"></span>
@@ -25,6 +28,13 @@
 const q=document.getElementById('q'),vendor=document.getElementById('vendor'),
 sort=document.getElementById('sort'),kev=document.getElementById('kev'),
 hit=document.getElementById('hit');
+function mcssRank(c){
+  if(sort.value==='mcssBoth')
+    return (+c.dataset.mcssV1||0)+(+c.dataset.mcssV2||0);
+  if(sort.value==='mcssV1')return +c.dataset.mcssV1||0;
+  if(sort.value==='mcssV2')return +c.dataset.mcssV2||0;
+  return 0;
+}
 function apply(){
   const words=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const active=words.length||vendor.value||kev.checked;
@@ -32,6 +42,11 @@ function apply(){
   document.querySelectorAll('.tier').forEach(sec=>{
     const cards=[...sec.querySelectorAll('.card')];
     cards.sort((a,b)=>{
+      if(sort.value.startsWith('mcss')){
+        const d=mcssRank(b)-mcssRank(a);
+        if(d)return d;
+        return (b.dataset.published||'').localeCompare(a.dataset.published||'');
+      }
       if(sort.value==='score'||sort.value==='epss')return b.dataset[sort.value]-a.dataset[sort.value];
       return (b.dataset[sort.value]||'').localeCompare(a.dataset[sort.value]||'');
     });
