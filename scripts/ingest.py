@@ -497,7 +497,7 @@ def epss_class(score):
         return "epss-hi"
     if score >= 0.01:
         return "epss-mid"
-    return "epss-low" if score >= 0.001 else ""
+    return "epss-low" if score >= 0.005 else ""
 
 
 def epss_label(it):
