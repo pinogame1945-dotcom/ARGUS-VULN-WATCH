@@ -3,8 +3,10 @@
 
 Polls CVEProject/cvelistV5 for changed CVE records since the last
 checkpoint, keeps only records matching the vendor ledger
-(vendors.json), accumulates them in data/ledger.json and regenerates
-index.html. No AI in the path: extraction and rendering are mechanical.
+(vendors.json), accumulates them in data/ledger/ (32 shards by CVE number modulo 32,
+meta.json holds checkpoint/count; the legacy single-file
+data/ledger.json is read as fallback and no longer written) and
+regenerates index.html. No AI in the path: extraction and rendering are mechanical.
 
 Checkpoint rule: the checkpoint fetchTime stored in the ledger only advances
 in a commit that also changes ledger items. Runs with no matching
@@ -23,11 +25,67 @@ import urllib.error
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LEDGER_PATH = os.path.join(ROOT, "data", "ledger.json")
+LEDGER_PATH = os.path.join(ROOT, "data", "ledger.json")  # legacy, read-only
+LEDGER_DIR = os.path.join(ROOT, "data", "ledger")
+LEDGER_META_PATH = os.path.join(LEDGER_DIR, "meta.json")
+SHARD_COUNT = 32
 VENDORS_PATH = os.path.join(ROOT, "vendors.json")
 INDEX_PATH = os.path.join(ROOT, "index.html")
 DELTA_LOG = "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/deltaLog.json"
 LOOKBACK_HOURS = float(os.environ.get("LOOKBACK_HOURS", "24"))
+
+
+def shard_index(cve_id):
+    m = re.match(r"CVE-\d{4}-(\d+)$", cve_id or "")
+    return int(m.group(1)) % SHARD_COUNT if m else 0
+
+
+def load_ledger():
+    """台帳を読む。新形式（data/ledger/meta.json+00〜31.json）を優先し、
+    無ければ旧data/ledger.jsonにフォールバックする。"""
+    if os.path.exists(LEDGER_META_PATH):
+        with open(LEDGER_META_PATH, encoding="utf-8") as f:
+            meta = json.load(f)
+        items = []
+        for i in range(meta.get("shard_count", SHARD_COUNT)):
+            with open(os.path.join(LEDGER_DIR, f"{i:02d}.json"),
+                      encoding="utf-8") as f:
+                items.extend(json.load(f).get("items", []))
+        items.sort(key=lambda x: (x.get("date_published") or "",
+                                  x.get("cve_id") or ""), reverse=True)
+        ledger = dict(meta)
+        ledger["items"] = items
+        ledger["count"] = len(items)
+        return ledger
+    if os.path.exists(LEDGER_PATH):
+        with open(LEDGER_PATH, encoding="utf-8") as f:
+            return json.load(f)
+    return {"version": 2, "updated_at": None,
+            "checkpoint_fetch_time": None, "count": 0, "items": []}
+
+
+def save_ledger(ledger):
+    """台帳を32分割で書く。旧data/ledger.jsonは更新しない
+    （数日の様子見後に削除予定。それまでは移行時点のsnapshotとして残る）。"""
+    os.makedirs(LEDGER_DIR, exist_ok=True)
+    shards = [[] for _ in range(SHARD_COUNT)]
+    for it in ledger["items"]:
+        shards[shard_index(it["cve_id"])].append(it)
+    for i, shard_items in enumerate(shards):
+        with open(os.path.join(LEDGER_DIR, f"{i:02d}.json"), "w",
+                  encoding="utf-8") as f:
+            json.dump({"shard": i, "count": len(shard_items),
+                       "items": shard_items}, f,
+                      ensure_ascii=False, separators=(",", ":"))
+            f.write(chr(10))
+    meta = {"version": 2, "format": "sharded-32",
+            "shard_count": SHARD_COUNT,
+            "count": len(ledger["items"]),
+            "updated_at": ledger.get("updated_at"),
+            "checkpoint_fetch_time": ledger.get("checkpoint_fetch_time")}
+    with open(LEDGER_META_PATH, "w", encoding="utf-8") as f:
+        json.dump(meta, f, ensure_ascii=False, separators=(",", ":"))
+        f.write(chr(10))
 
 
 def now_iso():
@@ -1044,9 +1102,7 @@ def render_mcss_index(ledger):
 
 
 def write_outputs(ledger):
-    with open(LEDGER_PATH, "w", encoding="utf-8") as f:
-        json.dump(ledger, f, ensure_ascii=False, separators=(",", ":"))
-        f.write(chr(10))
+    save_ledger(ledger)
     with open(os.path.join(ROOT, "style.css"), "w", encoding="utf-8") as f:
         f.write(CSS)
     with open(INDEX_PATH, "w", encoding="utf-8") as f:
@@ -1069,12 +1125,7 @@ def write_outputs(ledger):
 
 def main():
     cna_map, alias_map = load_vendors()
-    if os.path.exists(LEDGER_PATH):
-        with open(LEDGER_PATH, encoding="utf-8") as f:
-            ledger = json.load(f)
-    else:
-        ledger = {"version": 1, "updated_at": None,
-                  "checkpoint_fetch_time": None, "count": 0, "items": []}
+    ledger = load_ledger()
     items = {it["cve_id"]: it for it in ledger["items"]}
     before = json.dumps(ledger["items"], sort_keys=True, ensure_ascii=False)
 
@@ -1211,7 +1262,6 @@ def main():
         ledger["checkpoint_fetch_time"] = latest_fetch
     else:
         print(f"checkpoint held: {failures} fetch failures", file=sys.stderr)
-    os.makedirs(os.path.dirname(LEDGER_PATH), exist_ok=True)
     write_outputs(ledger)
     print(f"ledger updated: {ledger['count']} items")
     return 0
