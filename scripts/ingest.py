@@ -250,7 +250,7 @@ background:#151c26}
 .card:hover{border-color:#4a5a70}
 .cve{font-weight:bold;font-size:16px}
 .badge.exc{background:#5b4a8a}.badge.deep{background:#1f6f5b}
-.badge.mcss{background:#8f1d22}
+.badge.mcss{background:#8f1d22}.badge.mcss2{background:#7a4a12}
 .deepdive{border:1px solid #2a3342;border-radius:10px;padding:4px 16px 12px;margin:18px 0;background:#131a24}
 .deepdive h3{font-size:16px;margin:20px 0 6px}.deepdive h4{font-size:14px;margin:14px 0 4px;color:#cfd6df}.badge{background:#8f1d22;color:#fff;border-radius:4px;padding:1px 6px;
 font-size:12px;margin-left:8px;vertical-align:2px}
@@ -610,7 +610,9 @@ def card_html(it):
         f"data-published=\"{html.escape(it.get('date_published') or '', quote=True)}\" "
         f"data-detected=\"{html.escape(it.get('first_seen_at') or '', quote=True)}\" "
         f"data-kev=\"{1 if it.get('kev') else 0}\" "
-        f"data-mcss=\"{1 if it['cve_id'] in MCSS_BADGES else 0}\" "
+        f"data-mcss=\"{1 if it['cve_id'] in MCSS_BADGES or it['cve_id'] in MCSS_V2_BADGES else 0}\" "
+        f"data-mcss-v1=\"{1 if it['cve_id'] in MCSS_BADGES else 0}\" "
+        f"data-mcss-v2=\"{1 if it['cve_id'] in MCSS_V2_BADGES else 0}\" "
         f"data-epss=\"{(it.get('epss') or {}).get('score') or 0}\">"
         f"<span class='cve'>{html.escape(it['cve_id'])}</span>{kev}"
         f"<div class='prod'>{html.escape(it.get('vendor') or '-')} / "
@@ -709,6 +711,7 @@ def render_index(ledger):
 <label class="kevonly"><input id="kev" type="checkbox"> KEVのみ</label>
 <span id="hit" class="meta"></span>
 </div>
+<p class="meta">MCSS V1＝CVSSを補完する独自判定／MCSS V2＝CVSSに依存しない独自判定。両方に該当する場合は両方のバッジを表示します。</p>
 {body}
 <footer>{LICENCE}</footer>
 <script>
@@ -770,14 +773,15 @@ def load_deep_dive():
 DEEP_DIVE = load_deep_dive()
 
 
-def load_mcss_badges():
+def load_mcss_badges(filename="mcss_badges.json"):
     """MCSS該当の判定結果（該当CVE番号の集合）。
 
-    判定は非公開側で計算され、該当有無のみが data/mcss_badges.json で
-    連携される。ここでは表示だけを行い、判定ロジックは持たない。
+    判定は非公開側で計算され、該当有無のみが data/ 配下の結果JSONで
+    連携される（v1: mcss_badges.json、v2: mcss_v2_badges.json）。
+    ここでは表示だけを行い、判定ロジックは持たない。
     ファイルが無ければ表示なし（従来動作）。壊れていれば生成を止める
     （誤った表示で上書き公開しないため）。"""
-    path = os.path.join(ROOT, "data", "mcss_badges.json")
+    path = os.path.join(ROOT, "data", filename)
     if not os.path.exists(path):
         return set()
     with open(path, encoding="utf-8") as f:
@@ -785,12 +789,16 @@ def load_mcss_badges():
 
 
 MCSS_BADGES = load_mcss_badges()
+MCSS_V2_BADGES = load_mcss_badges("mcss_v2_badges.json")
 
 
 def mcss_badge(it):
+    out = ""
     if it["cve_id"] in MCSS_BADGES:
-        return "<span class='badge mcss'>MCSS</span>"
-    return ""
+        out += "<span class='badge mcss'>MCSS V1</span>"
+    if it["cve_id"] in MCSS_V2_BADGES:
+        out += "<span class='badge mcss2'>MCSS V2</span>"
+    return out
 
 
 def deep_dive_block(it):
@@ -850,7 +858,9 @@ def render_detail(it):
                         f"{(1 - e['percentile']) * 100:.1f}%"
                         f"（{esc(e.get('date'))} 時点・FIRST公式）</span>"))
     if it["cve_id"] in MCSS_BADGES:
-        rows.append(("MCSS", "該当"))
+        rows.append(("MCSS V1", "該当"))
+    if it["cve_id"] in MCSS_V2_BADGES:
+        rows.append(("MCSS V2", "該当"))
     if it.get("kev"):
         rows.append(("KEV追加日", esc(it["kev"].get("date_added"))))
     if it.get("ssvc"):
@@ -928,10 +938,12 @@ def render_detail(it):
 
 def mcss_watch_items(ledger):
     """MCSS WATCH掲載対象: 既存掲載基準では対象外（台帳のみ）だが
-    MCSSに該当したもの。判定結果のみを使い、判定ロジックは持たない。"""
+    MCSS V1またはV2に該当したもの。判定結果のみを使い、
+    判定ロジックは持たない。"""
     return [it for it in ledger["items"]
             if tier_of(it) == "ledger"
-            and it["cve_id"] in MCSS_BADGES]
+            and (it["cve_id"] in MCSS_BADGES
+                 or it["cve_id"] in MCSS_V2_BADGES)]
 
 
 def render_mcss_index(ledger):
@@ -952,7 +964,8 @@ def render_mcss_index(ledger):
 <title>MCSS WATCH — ARGUS</title>
 <link rel="stylesheet" href="style.css"></head><body><main>{NAV_MCSS}
 <h1>MCSS WATCH</h1>
-<p class="meta">脆弱性速報台帳の掲載基準では対象外だが、ARGUS独自の警戒優先度判定（MCSS）に該当した脆弱性の一覧／{len(items)} 件／台帳更新 {html.escape(str(ledger.get('updated_at')))} (UTC)／出典 CVEProject/cvelistV5</p>
+<p class="meta">脆弱性速報台帳の掲載基準では対象外だが、ARGUS独自の警戒優先度判定（MCSS V1またはV2）に該当した脆弱性の一覧／{len(items)} 件／台帳更新 {html.escape(str(ledger.get('updated_at')))} (UTC)／出典 CVEProject/cvelistV5</p>
+<p class="meta">MCSS V1＝CVSSを補完する独自判定／MCSS V2＝CVSSに依存しない独自判定。両方に該当する場合は両方のバッジを表示します。</p>
 <div class="controls">
 <input id="q" type="search" placeholder="CVE番号・ベンダー・製品・CWEで検索">
 <select id="vendor"><option value="">全ベンダー</option>{vendor_options}</select>

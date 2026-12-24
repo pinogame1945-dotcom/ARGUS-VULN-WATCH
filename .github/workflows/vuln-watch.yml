@@ -45,12 +45,14 @@ jobs:
           EOF
       - name: Commit ledger if changed
         run: |
-          if [ -z "$(git status --porcelain -- data/ledger.json data/mcss_badges.json index.html mcss.html style.css cve)" ]; then
+          if [ -z "$(git status --porcelain -- data/ledger.json data/mcss_badges.json data/mcss_v2_badges.json index.html mcss.html style.css cve)" ]; then
             echo "no change"
             exit 0
           fi
           git config user.name "argus-vuln-watch[bot]"
           git config user.email "argus-vuln-watch@users.noreply.github.com"
-          git add data/ledger.json data/mcss_badges.json index.html mcss.html style.css cve
+          git add data/ledger.json index.html mcss.html style.css cve
+          [ -f data/mcss_badges.json ] && git add data/mcss_badges.json || true
+          [ -f data/mcss_v2_badges.json ] && git add data/mcss_v2_badges.json || true
           git commit -m "vuln-watch: ledger update $(date -u +%Y-%m-%dT%H:%MZ)"
           git push
