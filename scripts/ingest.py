@@ -379,12 +379,14 @@ border-bottom:1px solid var(--line)}
 ul{line-height:1.85;overflow-wrap:anywhere}
 footer{color:var(--faint);font-size:11.5px;line-height:1.8;margin-top:40px;
 border-top:1px solid var(--line);padding-top:16px}
-.about{margin:12px 0}
-.about>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:10px 14px;border:1px solid var(--line-strong);background:var(--surface);font-size:13.5px;font-weight:700;letter-spacing:.04em}
+/* ARGUS design fix 2026-12-26: about toggle is not a form control */
+.about{margin:6px 0 14px}
+.about>summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 2px;border:0;background:none;color:var(--muted);font-size:13px;font-weight:600;letter-spacing:.04em;text-decoration:underline dotted;text-underline-offset:4px}
+.about>summary:hover{color:var(--text)}
 .about>summary::-webkit-details-marker{display:none}
-.about>summary::after{content:"＋";color:var(--muted);font-weight:400}
+.about>summary::after{content:"＋";color:var(--muted);font-weight:400;text-decoration:none}
 .about[open]>summary::after{content:"−"}
-.about .meta{margin:10px 2px}
+.about .meta{margin:8px 0 8px 2px;padding-left:12px;border-left:2px solid var(--line-strong,#3d4957);line-height:1.8}
 @media(max-width:640px){
 body{padding:16px 12px 32px}
 .argusnav{gap:2px 14px;font-size:13.5px;margin-bottom:20px}
