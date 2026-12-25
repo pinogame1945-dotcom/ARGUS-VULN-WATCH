@@ -295,6 +295,7 @@ def fmt_jst(iso):
 
 
 CSS = """
+/* ARGUS design fix 2026-12-26: mobile controls height/checkbox */
 /* ARGUS design Phase 1: Carbon principles + ARGUS face (2026-12-26) */
 :root{
 --bg:#101418;--surface:#171d24;--surface2:#1d242e;--line:#2a333f;
@@ -327,14 +328,15 @@ h2{font-size:17px;letter-spacing:.04em;border-bottom:1px solid var(--line-strong
 padding-bottom:8px;margin:32px 0 0}
 .meta{color:var(--muted);font-size:12.5px;line-height:1.8}
 .controls{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0;align-items:stretch}
-.controls input[type=search]{flex:1 1 220px}
-.controls input,.controls select{background:var(--surface);color:var(--text);
+.controls input[type=search]{flex:1 1 220px;min-width:0}
+.controls input[type=search],.controls select{background:var(--surface);color:var(--text);
 border:1px solid var(--line-strong);border-radius:0;padding:10px 12px;
-font:inherit;font-size:14px;min-height:44px}
+font:inherit;font-size:14px;height:48px;min-height:48px}
 .controls input::placeholder{color:var(--faint)}
 .kevonly{display:flex;align-items:center;gap:6px;font-size:14px;
-min-height:44px;padding:0 4px;cursor:pointer}
-.kevonly input{width:18px;height:18px;accent-color:var(--red-deep)}
+min-height:44px;padding:0 4px;cursor:pointer;flex:0 0 auto;white-space:nowrap}
+.kevonly input[type=checkbox]{width:18px;height:18px;min-height:0;padding:0;
+margin:0;flex:0 0 auto;accent-color:var(--red-deep)}
 .tier{margin:0}
 .tier>summary{cursor:pointer;font-size:17px;font-weight:700;letter-spacing:.04em;
 border-bottom:1px solid var(--line-strong);padding:24px 0 8px;min-height:44px}
@@ -383,8 +385,9 @@ body{padding:16px 12px 32px}
 .argusnav a.logo{font-size:21px;width:100%}
 h1{font-size:22px}
 h2,.tier>summary{font-size:16px}
-.controls{flex-direction:column}
-.controls input,.controls select{width:100%}
+.controls{flex-direction:column;align-items:stretch}
+.controls input[type=search],.controls select{flex:0 0 auto;width:100%;height:48px}
+.kevonly{align-self:flex-start;min-height:36px}
 .card{padding:12px}
 table{font-size:13px}
 th{width:6.5em;padding:9px 8px}
