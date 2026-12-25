@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T22:28:38Z",
+ "updated_at": "2026-12-25T00:04:18Z",
  "count": 41,
  "items": [
   {
@@ -12,7 +12,7 @@
    "cvss_score": 7.7,
    "kev_date_added": "2026-12-23",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-156442",
-   "epss_score": 0.00457,
+   "epss_score": 0.00868,
    "summary_ja": "Quantum CatDV Server 10.8.1未満において、認証済みユーザーがネットワーク経由で機密性と完全性を損なえる脆弱性です。2026年12月に実環境での悪用が確認されています。対策はCatDV Server 10.8.1以降への更新で、CVSSは7.7、KEV掲載はありません。",
    "shard": "26"
   },
@@ -26,7 +26,7 @@
    "cvss_score": 9.1,
    "kev_date_added": "2026-12-23",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-156441",
-   "epss_score": 0.00817,
+   "epss_score": 0.01404,
    "summary_ja": "Quantum CatDV Server 10.8.1未満におけるユーザーアカウント作成の制限不備です。リモート攻撃者が管理者アカウントなどを作成し、認証済みアクセスを取得できるおそれがあり、2026年12月に実環境での悪用が確認されています。対策はCatDV Server 10.8.1以降への更新で、CVSSは9.1、KEV掲載はありません。",
    "shard": "25"
   },
@@ -43,7 +43,7 @@
    "cvss_score": 8.7,
    "kev_date_added": "2026-12-23",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-144980",
-   "epss_score": 0.00759,
+   "epss_score": 0.01172,
    "summary_ja": "Six ApartのMovable Type、Movable Type Advanced、Movable Type Premium、Movable Type Premium Advanced Editionにおける、観測可能な差異（CWE-203）に関する脆弱性です。リモートの未認証攻撃者が機密情報を取得できるおそれがあり、CISA KEVに2026-12-23付で掲載済みです。影響を受けない版として9.3.3、9.0.13、8.8.9（Premium系は9.3.3と9.0.13）が示されています。",
    "shard": "20"
   },
@@ -61,7 +61,7 @@
    "cvss_score": 9.8,
    "kev_date_added": "2026-12-23",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-125615",
-   "epss_score": 0.26413,
+   "epss_score": 0.74634,
    "summary_ja": "Movable TypeおよびPowerCMSにおけるOSコマンドインジェクションの脆弱性です。リモートの未認証攻撃者がmt-wizard.cgiへ細工したリクエストを送ることで、任意のOSコマンドを実行できるおそれがあります。Movable Type系では9.3.2、9.0.12、8.8.8が影響なしとされ、CVSSは9.8、CISA判定では悪用中（SSVC Exploitation=active）ですがKEV掲載はありません。",
    "shard": "15"
   },
@@ -222,7 +222,7 @@
    "cvss_score": 9.8,
    "kev_date_added": "2026-12-16",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142383",
-   "epss_score": 0.75921,
+   "epss_score": 0.71915,
    "summary_ja": "FortiWeb 8.0.2〜8.0.5、7.6.5〜7.6.9、7.4.10〜7.4.13、7.2.12のパストラバーサルにより、未認証の遠隔攻撃者が認証を回避し、管理者として任意のリクエストを実行できる。KEV掲載済みで、CISA判定は悪用中。",
    "shard": "15"
   },
