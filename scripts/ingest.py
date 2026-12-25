@@ -379,6 +379,12 @@ border-bottom:1px solid var(--line)}
 ul{line-height:1.85;overflow-wrap:anywhere}
 footer{color:var(--faint);font-size:11.5px;line-height:1.8;margin-top:40px;
 border-top:1px solid var(--line);padding-top:16px}
+.about{margin:12px 0}
+.about>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:10px 14px;border:1px solid var(--line-strong);background:var(--surface);font-size:13.5px;font-weight:700;letter-spacing:.04em}
+.about>summary::-webkit-details-marker{display:none}
+.about>summary::after{content:"＋";color:var(--muted);font-weight:400}
+.about[open]>summary::after{content:"−"}
+.about .meta{margin:10px 2px}
 @media(max-width:640px){
 body{padding:16px 12px 32px}
 .argusnav{gap:2px 14px;font-size:13.5px;margin-bottom:20px}
@@ -859,7 +865,11 @@ def render_index(ledger):
 <title>脆弱性情報 — ARGUS</title>
 <link rel="stylesheet" href="style.css"></head><body><main>{NAV}
 <h1>脆弱性速報台帳</h1>
+<p class="meta">台帳 {ledger['count']} 件／台帳更新 {html.escape(str(ledger.get('updated_at')))} (UTC)／出典 CVEProject/cvelistV5</p>
+<details class="about"><summary>この台帳について</summary>
 <p class="meta">主要ベンダー厳選・脆弱性速報台帳／台帳 {ledger['count']} 件／表示は警戒・注目・通常の階層制（台帳のみ {len(tiers['ledger'])} 件。LinuxカーネルはCVSS 7.0以上のみ表示）／台帳更新 {html.escape(str(ledger.get('updated_at')))} (UTC)／出典 CVEProject/cvelistV5</p>
+<p class="meta">MCSS V1＝CVSSを補完する独自判定／MCSS V2＝CVSSに依存しない独自判定。両方に該当する場合は両方のバッジを表示します。MCSS該当と判定した後にKEV登録された脆弱性には🎯を表示します（的中🎯 {len(MCSS_HITS)} 件）。</p>
+</details>
 <div class="controls">
 <input id="q" type="search" placeholder="CVE番号・ベンダー・製品・CWEで検索">
 <select id="vendor"><option value="">全ベンダー</option>{vendor_options}</select>
@@ -874,7 +884,6 @@ def render_index(ledger):
 <label class="kevonly"><input id="kev" type="checkbox"> KEVのみ</label>
 <span id="hit" class="meta"></span>
 </div>
-<p class="meta">MCSS V1＝CVSSを補完する独自判定／MCSS V2＝CVSSに依存しない独自判定。両方に該当する場合は両方のバッジを表示します。MCSS該当と判定した後にKEV登録された脆弱性には🎯を表示します（的中🎯 {len(MCSS_HITS)} 件）。</p>
 {body}
 <footer>{LICENCE}</footer>
 <script>
@@ -1165,9 +1174,12 @@ def render_mcss_index(ledger):
 <title>MCSS WATCH — ARGUS</title>
 <link rel="stylesheet" href="style.css"></head><body><main>{NAV_MCSS}
 <h1>MCSS WATCH</h1>
+<p class="meta">{len(items)} 件／的中🎯 {len(MCSS_HITS)} 件（V1 {sum(1 for h in MCSS_HITS.values() if 'v1' in h)} 件・V2 {sum(1 for h in MCSS_HITS.values() if 'v2' in h)} 件）／台帳更新 {html.escape(str(ledger.get('updated_at')))} (UTC)／出典 CVEProject/cvelistV5</p>
+<details class="about"><summary>MCSSについて</summary>
 <p class="meta">脆弱性速報台帳の掲載基準では対象外だが、ARGUS独自の警戒優先度判定（MCSS V1またはV2）に該当した脆弱性の一覧／{len(items)} 件／台帳更新 {html.escape(str(ledger.get('updated_at')))} (UTC)／出典 CVEProject/cvelistV5</p>
 <p class="meta">MCSS V1＝CVSSを補完する独自判定／MCSS V2＝CVSSに依存しない独自判定。両方に該当する場合は両方のバッジを表示します。</p>
 <p class="meta">的中🎯 {len(MCSS_HITS)} 件（V1 {sum(1 for h in MCSS_HITS.values() if 'v1' in h)} 件・V2 {sum(1 for h in MCSS_HITS.values() if 'v2' in h)} 件）／MCSS該当と判定した後にKEV登録された脆弱性に🎯を表示します。的中した脆弱性は警戒レーンへ移るため、この一覧には残りません。</p>
+</details>
 <div class="controls">
 <input id="q" type="search" placeholder="CVE番号・ベンダー・製品・CWEで検索">
 <select id="vendor"><option value="">全ベンダー</option>{vendor_options}</select>

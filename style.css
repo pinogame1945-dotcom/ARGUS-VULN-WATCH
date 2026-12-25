@@ -83,6 +83,12 @@ border-bottom:1px solid var(--line)}
 ul{line-height:1.85;overflow-wrap:anywhere}
 footer{color:var(--faint);font-size:11.5px;line-height:1.8;margin-top:40px;
 border-top:1px solid var(--line);padding-top:16px}
+.about{margin:12px 0}
+.about>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:10px 14px;border:1px solid var(--line-strong);background:var(--surface);font-size:13.5px;font-weight:700;letter-spacing:.04em}
+.about>summary::-webkit-details-marker{display:none}
+.about>summary::after{content:"＋";color:var(--muted);font-weight:400}
+.about[open]>summary::after{content:"−"}
+.about .meta{margin:10px 2px}
 @media(max-width:640px){
 body{padding:16px 12px 32px}
 .argusnav{gap:2px 14px;font-size:13.5px;margin-bottom:20px}
