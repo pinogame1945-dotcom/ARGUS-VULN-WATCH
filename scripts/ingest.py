@@ -534,6 +534,44 @@ def type_phrase(item):
             return ja, "phrase"
     return "詳細は原文参照", "none"
 
+def sanitize_summary_ja(text):
+    """要約文から可変情報（KEV掲載有無・SSVC判定）の記述を除去する。
+
+    KEV掲載や悪用判定は後から変わるため、生成時点の要約文に残ると
+    陳腐化して構造化欄と矛盾する（2026-12-25に3件で発生）。
+    可変情報は構造化されたKEV欄・SSVC欄だけに表示し、要約文には
+    含めない。巡回要約に混入した場合の表示側ガード。
+    """
+    if not text:
+        return text
+    s = text
+    s = re.sub(r"(?:CISA\s*)?KEV掲載済みで、CISA判定は悪用中。", "", s)
+    s = re.sub(r"(?:CISA\s*)?KEVに掲載されています。", "", s)
+    s = re.sub(r"(?:CISA\s*)?KEV掲載済み。", "", s)
+    s = re.sub(r"、CISA判定では悪用中（SSVC Exploitation=active）ですが"
+               r"KEV掲載はありません。", "です。", s)
+    s = re.sub(r"、KEV掲載はなく、", "で、", s)
+    s = re.sub(r"KEV掲載はなく、", "", s)
+    s = re.sub(r"で、(?:CISA\s*)?KEV掲載はありません。", "です。", s)
+    s = re.sub(r"で(?:CISA\s*)?KEV掲載はありません。", "です。", s)
+    s = re.sub(r"、(?:CISA\s*)?KEV掲載はありません。", "です。", s)
+    s = re.sub(r"で、(?:CISA\s*)?KEV掲載済みです。", "です。", s)
+    s = re.sub(r"、(?:CISA\s*)?KEV掲載済みです。", "です。", s)
+    s = re.sub(r"で(?:CISA\s*)?KEV掲載済みです。", "です。", s)
+    s = re.sub(r"されており、(?:CISA\s*)?KEVには未掲載です。",
+               "されています。", s)
+    s = re.sub(r"で、(?:CISA\s*)?KEVには未掲載です。", "です。", s)
+    s = re.sub(r"、(?:CISA\s*)?KEVには未掲載です。", "。", s)
+    s = re.sub(r"であり、(?:CISA\s*)?KEVに[^。]*?掲載済みです。",
+               "あります。", s)
+    s = re.sub(r"あり、(?:CISA\s*)?KEVに[^。]*?掲載済みです。",
+               "あります。", s)
+    s = re.sub(r"、(?:CISA\s*)?KEVに[^。]*?掲載済みです。", "。", s)
+    s = s.replace("ですです。", "です。").replace("でです。", "です。")
+    s = re.sub(r"。{2,}", "。", s)
+    return s
+
+
 def template_summary_ja(item):
     products = item.get("products") or [item.get("vendor", "")]
     prod = "、".join(products[:3]) + ("など" if len(products) > 3 else "")
@@ -545,15 +583,8 @@ def template_summary_ja(item):
     if vp:
         sentences.append(vp + "。")
     sentences.append(cvss_sentence(item.get("cvss")) + "。")
-    ssvc = (item.get("ssvc") or {}).get("options") or {}
-    if item.get("kev"):
-        sentences.append("CISA KEV掲載済み（悪用確認済み）。")
-    elif ssvc.get("Exploitation") == "active":
-        sentences.append("CISA判定では悪用中。")
-    elif ssvc.get("Exploitation") == "poc":
-        sentences.append("CISA判定ではPoC公開段階。")
-    if ssvc.get("Automatable") == "yes":
-        sentences.append("自動化可能な攻撃と判定されている。")
+    # KEV掲載有無・SSVC判定などの可変情報は要約文に含めない。
+    # 構造化されたKEV欄・SSVC欄だけに表示する（陳腐化防止）。
     return "".join(sentences)
 
 
@@ -982,7 +1013,7 @@ def render_detail(it):
 
     if it.get("summary_ja"):
         summary_block = (f"<p class='desc'>"
-                         f"{esc(it['summary_ja']).replace('。', '。' + chr(10))}</p>")
+                         f"{esc(sanitize_summary_ja(it['summary_ja'])).replace('。', '。' + chr(10))}</p>")
     else:
         summary_block = (f"<p class='desc'>"
                          f"{esc(template_summary_ja(it)).replace('。', '。' + chr(10))}</p>"
@@ -1123,7 +1154,7 @@ def write_kev_index(ledger):
             "kev_date_added": kev.get("date_added"),
             "kev_reference": kev.get("reference"),
             "epss_score": (it.get("epss") or {}).get("score"),
-            "summary_ja": it.get("summary_ja"),
+            "summary_ja": sanitize_summary_ja(it.get("summary_ja")),
             "shard": f"{num % 32:02d}",
         })
     rows.sort(key=lambda r: (r["kev_date_added"] or "", r["cve_id"]),
