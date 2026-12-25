@@ -13,7 +13,7 @@
    "kev_date_added": "2026-12-23",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-156442",
    "epss_score": 0.00868,
-   "summary_ja": "Quantum CatDV Server 10.8.1未満において、認証済みユーザーがネットワーク経由で機密性と完全性を損なえる脆弱性です。2026年12月に実環境での悪用が確認されています。対策はCatDV Server 10.8.1以降への更新で、CVSSは7.7、KEV掲載はありません。",
+   "summary_ja": "Quantum CatDV Server 10.8.1未満において、認証済みユーザーがネットワーク経由で機密性と完全性を損なえる脆弱性です。2026年12月に実環境での悪用が確認されています。対策はCatDV Server 10.8.1以降への更新で、CVSSは7.7です。",
    "shard": "26"
   },
   {
@@ -27,7 +27,7 @@
    "kev_date_added": "2026-12-23",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-156441",
    "epss_score": 0.01404,
-   "summary_ja": "Quantum CatDV Server 10.8.1未満におけるユーザーアカウント作成の制限不備です。リモート攻撃者が管理者アカウントなどを作成し、認証済みアクセスを取得できるおそれがあり、2026年12月に実環境での悪用が確認されています。対策はCatDV Server 10.8.1以降への更新で、CVSSは9.1、KEV掲載はありません。",
+   "summary_ja": "Quantum CatDV Server 10.8.1未満におけるユーザーアカウント作成の制限不備です。リモート攻撃者が管理者アカウントなどを作成し、認証済みアクセスを取得できるおそれがあり、2026年12月に実環境での悪用が確認されています。対策はCatDV Server 10.8.1以降への更新で、CVSSは9.1です。",
    "shard": "25"
   },
   {
@@ -44,7 +44,7 @@
    "kev_date_added": "2026-12-23",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-144980",
    "epss_score": 0.01172,
-   "summary_ja": "Six ApartのMovable Type、Movable Type Advanced、Movable Type Premium、Movable Type Premium Advanced Editionにおける、観測可能な差異（CWE-203）に関する脆弱性です。リモートの未認証攻撃者が機密情報を取得できるおそれがあり、CISA KEVに2026-12-23付で掲載済みです。影響を受けない版として9.3.3、9.0.13、8.8.9（Premium系は9.3.3と9.0.13）が示されています。",
+   "summary_ja": "Six ApartのMovable Type、Movable Type Advanced、Movable Type Premium、Movable Type Premium Advanced Editionにおける、観測可能な差異（CWE-203）に関する脆弱性です。リモートの未認証攻撃者が機密情報を取得できるおそれがあります。影響を受けない版として9.3.3、9.0.13、8.8.9（Premium系は9.3.3と9.0.13）が示されています。",
    "shard": "20"
   },
   {
@@ -62,7 +62,7 @@
    "kev_date_added": "2026-12-23",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-125615",
    "epss_score": 0.74634,
-   "summary_ja": "Movable TypeおよびPowerCMSにおけるOSコマンドインジェクションの脆弱性です。リモートの未認証攻撃者がmt-wizard.cgiへ細工したリクエストを送ることで、任意のOSコマンドを実行できるおそれがあります。Movable Type系では9.3.2、9.0.12、8.8.8が影響なしとされ、CVSSは9.8、CISA判定では悪用中（SSVC Exploitation=active）ですがKEV掲載はありません。",
+   "summary_ja": "Movable TypeおよびPowerCMSにおけるOSコマンドインジェクションの脆弱性です。リモートの未認証攻撃者がmt-wizard.cgiへ細工したリクエストを送ることで、任意のOSコマンドを実行できるおそれがあります。Movable Type系では9.3.2、9.0.12、8.8.8が影響なしとされ、CVSSは9.8です。",
    "shard": "15"
   },
   {
@@ -76,7 +76,7 @@
    "kev_date_added": "2026-12-22",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145459",
    "epss_score": 0.00574,
-   "summary_ja": "iOSおよびiPadOSで、バックアップ時にSQLiteデータベースを処理するフォルダの制限不備により、細工されたSQLiteデータベースの処理で任意コード実行につながる脆弱性です。iOS 27.3.1およびiPadOS 27.3.1で修正されており、iOS 27.3未満を対象とした高度な標的型攻撃で悪用された可能性が報告されています。KEVに掲載されています。",
+   "summary_ja": "iOSおよびiPadOSで、バックアップ時にSQLiteデータベースを処理するフォルダの制限不備により、細工されたSQLiteデータベースの処理で任意コード実行につながる脆弱性です。iOS 27.3.1およびiPadOS 27.3.1で修正されており、iOS 27.3未満を対象とした高度な標的型攻撃で悪用された可能性が報告されています。",
    "shard": "19"
   },
   {
@@ -90,7 +90,7 @@
    "kev_date_added": "2026-12-22",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-138442",
    "epss_score": 0.02836,
-   "summary_ja": "ServiceNow AI Platformで、認証されていないユーザーがスクリプトのサンドボックス制限を回避して対象インスタンス上で任意のコードを実行できる脆弱性です。修正前に限定的な悪用が検知されており、ホスト型インスタンスには更新が適用済みで、自己ホスト型の顧客にも更新が提供されています。KEVに掲載されています。",
+   "summary_ja": "ServiceNow AI Platformで、認証されていないユーザーがスクリプトのサンドボックス制限を回避して対象インスタンス上で任意のコードを実行できる脆弱性です。修正前に限定的な悪用が検知されており、ホスト型インスタンスには更新が適用済みで、自己ホスト型の顧客にも更新が提供されています。",
    "shard": "10"
   },
   {
@@ -104,7 +104,7 @@
    "kev_date_added": "2026-12-18",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152079",
    "epss_score": 0.03462,
-   "summary_ja": "Linux向けAcronis Backup plugin for cPanel & WHM build 1.9.3.1039未満における、OSコマンドインジェクションによるローカル権限昇格の脆弱性です。低権限のローカル攻撃者が権限を昇格できるおそれがあります。CVSSは8.8で、CISA KEV掲載済みです。",
+   "summary_ja": "Linux向けAcronis Backup plugin for cPanel & WHM build 1.9.3.1039未満における、OSコマンドインジェクションによるローカル権限昇格の脆弱性です。低権限のローカル攻撃者が権限を昇格できるおそれがあります。CVSSは8.8です。",
    "shard": "15"
   },
   {
@@ -118,7 +118,7 @@
    "kev_date_added": "2026-12-18",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152070",
    "epss_score": 0.01,
-   "summary_ja": "Linux向けAcronis Backup plugin for cPanel & WHM build 1.9.3.1039未満における、システムログ収集時の不適切な認可によるローカル権限昇格の脆弱性です。低権限のローカル攻撃者が権限を昇格できるおそれがあります。CVSSは8.8で、CISA KEV掲載済みです。",
+   "summary_ja": "Linux向けAcronis Backup plugin for cPanel & WHM build 1.9.3.1039未満における、システムログ収集時の不適切な認可によるローカル権限昇格の脆弱性です。低権限のローカル攻撃者が権限を昇格できるおそれがあります。CVSSは8.8です。",
    "shard": "06"
   },
   {
@@ -132,7 +132,7 @@
    "kev_date_added": "2026-12-17",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133146",
    "epss_score": 0.02874,
-   "summary_ja": "Ping Identity PingAM（ForgeOps構成やPingIDMをユーザー管理に使う構成を含む）の、既定で未強化なセルフホスト型プラットフォーム展開における不適切な検証の脆弱性です。最上位レルムでセルフサービス登録ジャーニーが公開されている場合、攻撃者が予約済みIDと衝突するユーザー名を登録し、一時的に意図しない昇格アクセスを得られるおそれがあります。影響は7.0.0–7.0.2、7.1.0–7.1.4、7.2.0–7.2.2、7.3.0–7.3.3、7.4.0–7.4.2、7.5.0–7.5.3、8.0.0–8.0.2、8.1.0–8.1.1で、CVSSは9.5、CISA KEV掲載済みです。",
+   "summary_ja": "Ping Identity PingAM（ForgeOps構成やPingIDMをユーザー管理に使う構成を含む）の、既定で未強化なセルフホスト型プラットフォーム展開における不適切な検証の脆弱性です。最上位レルムでセルフサービス登録ジャーニーが公開されている場合、攻撃者が予約済みIDと衝突するユーザー名を登録し、一時的に意図しない昇格アクセスを得られるおそれがあります。影響は7.0.0–7.0.2、7.1.0–7.1.4、7.2.0–7.2.2、7.3.0–7.3.3、7.4.0–7.4.2、7.5.0–7.5.3、8.0.0–8.0.2、8.1.0–8.1.1で、CVSSは9.5です。",
    "shard": "26"
   },
   {
@@ -146,7 +146,7 @@
    "kev_date_added": "2026-12-16",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-86934",
    "epss_score": 0.10487,
-   "summary_ja": "FileMaker Server Web Publishing Engineの認可回避により、拡張権限ヘッダーを含むリクエストが無効化されたXMLカスタムWeb公開設定を迂回し、XML Web公開インターフェースへアクセスできた。FileMaker Server 26.0.3で修正済み。KEV掲載済み。",
+   "summary_ja": "FileMaker Server Web Publishing Engineの認可回避により、拡張権限ヘッダーを含むリクエストが無効化されたXMLカスタムWeb公開設定を迂回し、XML Web公開インターフェースへアクセスできた。FileMaker Server 26.0.3で修正済み。",
    "shard": "22"
   },
   {
@@ -160,7 +160,7 @@
    "kev_date_added": "2026-12-16",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-58073",
    "epss_score": 0.0163,
-   "summary_ja": "Veeam Service Provider Console 9.3未満で、認証されていない攻撃者が管理対象エージェントになりすましてそのエージェントの資格情報を取得できる脆弱性です。KEVに掲載されています。",
+   "summary_ja": "Veeam Service Provider Console 9.3未満で、認証されていない攻撃者が管理対象エージェントになりすましてそのエージェントの資格情報を取得できる脆弱性です。",
    "shard": "25"
   },
   {
@@ -174,7 +174,7 @@
    "kev_date_added": "2026-12-16",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-58072",
    "epss_score": 0.01444,
-   "summary_ja": "Veeam Service Provider Console 9.3未満で、管理サーバーへの任意ファイル書き込みが可能で、リモートコード実行につながる脆弱性です。KEVに掲載されています。",
+   "summary_ja": "Veeam Service Provider Console 9.3未満で、管理サーバーへの任意ファイル書き込みが可能で、リモートコード実行につながる脆弱性です。",
    "shard": "24"
   },
   {
@@ -188,7 +188,7 @@
    "kev_date_added": "2026-12-16",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-41225",
    "epss_score": 0.0086,
-   "summary_ja": "F5 BIG-IPのiControl RESTで、Manager以上の高い特権を持つ認証済み攻撃者が構成オブジェクトを作成して任意のコマンドを実行できる脆弱性です。KEVに掲載されています。",
+   "summary_ja": "F5 BIG-IPのiControl RESTで、Manager以上の高い特権を持つ認証済み攻撃者が構成オブジェクトを作成して任意のコマンドを実行できる脆弱性です。",
    "shard": "09"
   },
   {
@@ -209,7 +209,7 @@
    "kev_date_added": "2026-12-16",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145705",
    "epss_score": 0.80786,
-   "summary_ja": "Windows HTTP.sysの境界外読み取りにより、認証されていない攻撃者がネットワーク経由で情報を漏えいできる。KEV掲載済み。",
+   "summary_ja": "Windows HTTP.sysの境界外読み取りにより、認証されていない攻撃者がネットワーク経由で情報を漏えいできる。",
    "shard": "09"
   },
   {
@@ -223,7 +223,7 @@
    "kev_date_added": "2026-12-16",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142383",
    "epss_score": 0.71915,
-   "summary_ja": "FortiWeb 8.0.2〜8.0.5、7.6.5〜7.6.9、7.4.10〜7.4.13、7.2.12のパストラバーサルにより、未認証の遠隔攻撃者が認証を回避し、管理者として任意のリクエストを実行できる。KEV掲載済みで、CISA判定は悪用中。",
+   "summary_ja": "FortiWeb 8.0.2〜8.0.5、7.6.5〜7.6.9、7.4.10〜7.4.13、7.2.12のパストラバーサルにより、未認証の遠隔攻撃者が認証を回避し、管理者として任意のリクエストを実行できる。",
    "shard": "15"
   },
   {
@@ -237,7 +237,7 @@
    "kev_date_added": "2026-12-16",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-120017",
    "epss_score": 0.01303,
-   "summary_ja": "SAP NetWeaver AS ABAPおよびABAP PlatformのSAML2 Service Providerで、特定の構成において受信した認証アサーションの検証が不十分な脆弱性です。認証されていない攻撃者が細工したデータを送ることで認証を回避し、特権アカウントを含む任意のユーザーになりすましてシステム全体を侵害でき、影響が接続先のコンポーネントやシステムへ及ぶ可能性があります。KEVに掲載されています。",
+   "summary_ja": "SAP NetWeaver AS ABAPおよびABAP PlatformのSAML2 Service Providerで、特定の構成において受信した認証アサーションの検証が不十分な脆弱性です。認証されていない攻撃者が細工したデータを送ることで認証を回避し、特権アカウントを含む任意のユーザーになりすましてシステム全体を侵害でき、影響が接続先のコンポーネントやシステムへ及ぶ可能性があります。",
    "shard": "17"
   },
   {
@@ -251,7 +251,7 @@
    "kev_date_added": "2026-12-16",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-54249",
    "epss_score": 0.25785,
-   "summary_ja": "Adobe Experience Manager 6.5.23.0以前におけるSSRFの脆弱性で、低特権の攻撃者がサーバー側リクエストを操作してセキュリティ制御を回避し、不正な読み取りアクセスを得られる可能性があります。KEVに掲載されています。",
+   "summary_ja": "Adobe Experience Manager 6.5.23.0以前におけるSSRFの脆弱性で、低特権の攻撃者がサーバー側リクエストを操作してセキュリティ制御を回避し、不正な読み取りアクセスを得られる可能性があります。",
    "shard": "09"
   },
   {
@@ -265,7 +265,7 @@
    "kev_date_added": "2026-12-16",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-46337",
    "epss_score": 0.01602,
-   "summary_ja": "PHPのデータベース抽象化ライブラリADOdb 5.22.9未満のPostgreSQLドライバで、pg_insert_id()にユーザー入力を渡した場合にクエリパラメータのエスケープ不備により任意のSQL文を実行できるSQLインジェクションの脆弱性です。バージョン5.22.9で修正されています。KEVに掲載されています。",
+   "summary_ja": "PHPのデータベース抽象化ライブラリADOdb 5.22.9未満のPostgreSQLドライバで、pg_insert_id()にユーザー入力を渡した場合にクエリパラメータのエスケープ不備により任意のSQL文を実行できるSQLインジェクションの脆弱性です。バージョン5.22.9で修正されています。",
    "shard": "01"
   },
   {
@@ -280,7 +280,7 @@
    "kev_date_added": "2026-12-16",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-4576",
    "epss_score": 0.03507,
-   "summary_ja": "Liferay PortalおよびDXPのブログカバー画像キャプション画面（entry_cover_image_caption.jsp）に、認証されていないリモート攻撃者がJavaScriptを注入できる反射型XSSの脆弱性です。KEVに掲載されています。",
+   "summary_ja": "Liferay PortalおよびDXPのブログカバー画像キャプション画面（entry_cover_image_caption.jsp）に、認証されていないリモート攻撃者がJavaScriptを注入できる反射型XSSの脆弱性です。",
    "shard": "00"
   },
   {
@@ -295,7 +295,7 @@
    "kev_date_added": "2026-12-16",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-4388",
    "epss_score": 0.17143,
-   "summary_ja": "Liferay PortalおよびDXPのマーケットプレイスアプリ管理画面（marketplace-app-manager-web）に、認証されていないリモート攻撃者がJavaScriptを注入できる反射型XSSの脆弱性です。KEVに掲載されています。",
+   "summary_ja": "Liferay PortalおよびDXPのマーケットプレイスアプリ管理画面（marketplace-app-manager-web）に、認証されていないリモート攻撃者がJavaScriptを注入できる反射型XSSの脆弱性です。",
    "shard": "04"
   },
   {
@@ -309,7 +309,7 @@
    "kev_date_added": "2026-12-16",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-4123",
    "epss_score": 0.9881,
-   "summary_ja": "Grafanaで、クライアント側パストラバーサルとオープンリダイレクトを組み合わせることで、任意のJavaScriptを実行するフロントエンドプラグインをホストするサイトへユーザーをリダイレクトできるXSSの脆弱性です。編集権限は不要で匿名アクセス有効時にも成立し、Grafana Image Rendererプラグインがある場合はSSRFにもつながりますが、デフォルトのCSPでXSSは遮断されます。KEVに掲載されています。",
+   "summary_ja": "Grafanaで、クライアント側パストラバーサルとオープンリダイレクトを組み合わせることで、任意のJavaScriptを実行するフロントエンドプラグインをホストするサイトへユーザーをリダイレクトできるXSSの脆弱性です。編集権限は不要で匿名アクセス有効時にも成立し、Grafana Image Rendererプラグインがある場合はSSRFにもつながりますが、デフォルトのCSPでXSSは遮断されます。",
    "shard": "27"
   },
   {
@@ -323,7 +323,7 @@
    "kev_date_added": "2026-12-16",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-29927",
    "epss_score": 0.99705,
-   "summary_ja": "Next.jsで、認可チェックをミドルウェアで行っている場合に、細工したリクエストで認可チェックを回避できる脆弱性です。12.3.5、13.5.9、14.2.25、15.2.3で修正されており、更新できない場合はx-middleware-subrequestヘッダを含む外部リクエストを遮断することが推奨されています。KEVに掲載されています。",
+   "summary_ja": "Next.jsで、認可チェックをミドルウェアで行っている場合に、細工したリクエストで認可チェックを回避できる脆弱性です。12.3.5、13.5.9、14.2.25、15.2.3で修正されており、更新できない場合はx-middleware-subrequestヘッダを含む外部リクエストを遮断することが推奨されています。",
    "shard": "07"
   },
   {
@@ -337,7 +337,7 @@
    "kev_date_added": "2026-12-16",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-38474",
    "epss_score": 0.04449,
-   "summary_ja": "Apache HTTP Server 2.4.59以前のmod_rewriteにおける置換エンコーディングの問題で、構成上は許可されているがURLでは直接到達できないディレクトリ内のスクリプト実行や、CGIとしてのみ実行されるべきスクリプトのソース開示が可能な脆弱性です。バージョン2.4.60で修正されています。KEVに掲載されています。",
+   "summary_ja": "Apache HTTP Server 2.4.59以前のmod_rewriteにおける置換エンコーディングの問題で、構成上は許可されているがURLでは直接到達できないディレクトリ内のスクリプト実行や、CGIとしてのみ実行されるべきスクリプトのソース開示が可能な脆弱性です。バージョン2.4.60で修正されています。",
    "shard": "10"
   },
   {
@@ -351,7 +351,7 @@
    "kev_date_added": "2026-12-16",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-37152",
    "epss_score": 0.20011,
-   "summary_ja": "Argo CDで、/api/v1/settingsエンドポイントの機微な設定に認証なしでアクセスできる脆弱性です（passwordPattern以外の設定は隠蔽されています）。2.11.3、2.10.12、2.9.17で修正されています。KEVに掲載されています。",
+   "summary_ja": "Argo CDで、/api/v1/settingsエンドポイントの機微な設定に認証なしでアクセスできる脆弱性です（passwordPattern以外の設定は隠蔽されています）。2.11.3、2.10.12、2.9.17で修正されています。",
    "shard": "00"
   },
   {
@@ -365,7 +365,7 @@
    "kev_date_added": "2026-12-16",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-3157",
    "epss_score": 0.01891,
-   "summary_ja": "Google Chrome 123.0.6312.122未満のCompositingにおける境界外メモリアクセスの脆弱性です。GPUプロセスを侵害済みのリモート攻撃者が特定のUIジェスチャを通じてサンドボックスエスケープを行える可能性があります。KEVに掲載されています。",
+   "summary_ja": "Google Chrome 123.0.6312.122未満のCompositingにおける境界外メモリアクセスの脆弱性です。GPUプロセスを侵害済みのリモート攻撃者が特定のUIジェスチャを通じてサンドボックスエスケープを行える可能性があります。",
    "shard": "21"
   },
   {
@@ -380,7 +380,7 @@
    "kev_date_added": "2026-12-16",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-25608",
    "epss_score": 0.02058,
-   "summary_ja": "Liferay PortalおよびDXPのHtmlUtil.escapeRedirectが置換文字（U+FFFD）で回避でき、redirectなどのパラメータを通じてユーザーを任意の外部URLへリダイレクトできる脆弱性です。KEVに掲載されています。",
+   "summary_ja": "Liferay PortalおよびDXPのHtmlUtil.escapeRedirectが置換文字（U+FFFD）で回避でき、redirectなどのパラメータを通じてユーザーを任意の外部URLへリダイレクトできる脆弱性です。",
    "shard": "08"
   },
   {
@@ -394,7 +394,7 @@
    "kev_date_added": "2026-12-16",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-45648",
    "epss_score": 0.27812,
-   "summary_ja": "Apache TomcatでHTTPトレーラヘッダの解析が緩く、細工した不正なトレーラヘッダにより単一のリクエストを複数リクエストとして処理させることができ、リバースプロキシの背後ではリクエストスマグリングにつながる脆弱性です。各系統の修正版（11.0.0-M12、10.1.14、8.5.94以降など）への更新が推奨されています。KEVに掲載されています。",
+   "summary_ja": "Apache TomcatでHTTPトレーラヘッダの解析が緩く、細工した不正なトレーラヘッダにより単一のリクエストを複数リクエストとして処理させることができ、リバースプロキシの背後ではリクエストスマグリングにつながる脆弱性です。各系統の修正版（11.0.0-M12、10.1.14、8.5.94以降など）への更新が推奨されています。",
    "shard": "16"
   },
   {
@@ -410,7 +410,7 @@
    "kev_date_added": "2026-12-16",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-32793",
    "epss_score": 0.02247,
-   "summary_ja": "複数の境界外書き込みの問題が境界チェックの改善で修正された。macOS Monterey 12.5、watchOS 8.7、tvOS 15.6、iOS 15.6、iPadOS 15.6で修正済み。アプリがカーネルメモリを漏えいできる可能性があった。KEV掲載済み。",
+   "summary_ja": "複数の境界外書き込みの問題が境界チェックの改善で修正された。macOS Monterey 12.5、watchOS 8.7、tvOS 15.6、iOS 15.6、iPadOS 15.6で修正済み。アプリがカーネルメモリを漏えいできる可能性があった。",
    "shard": "25"
   },
   {
@@ -424,7 +424,7 @@
    "kev_date_added": "2026-12-16",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-26771",
    "epss_score": 0.028,
-   "summary_ja": "メモリ破壊の問題が状態管理の改善で修正された。watchOS 8.6、tvOS 15.5、iOS 15.5、iPadOS 15.5で修正済み。悪意あるアプリがカーネル権限で任意コードを実行できる可能性があった。KEV掲載済み。",
+   "summary_ja": "メモリ破壊の問題が状態管理の改善で修正された。watchOS 8.6、tvOS 15.5、iOS 15.5、iPadOS 15.5で修正済み。悪意あるアプリがカーネル権限で任意コードを実行できる可能性があった。",
    "shard": "19"
   },
   {
@@ -445,7 +445,7 @@
    "kev_date_added": "2026-12-10",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-105519",
    "epss_score": 0.9918,
-   "summary_ja": "Microsoft Internet Information Services（IIS）のパス等価性解決の不備により、認証されていない攻撃者がネットワーク経由でコードを実行できる。KEV掲載済み。",
+   "summary_ja": "Microsoft Internet Information Services（IIS）のパス等価性解決の不備により、認証されていない攻撃者がネットワーク経由でコードを実行できる。",
    "shard": "15"
   },
   {
@@ -459,7 +459,7 @@
    "kev_date_added": "2026-12-09",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-52910",
    "epss_score": 0.00668,
-   "summary_ja": "Linuxカーネルのbpfにおけるreuseport用cBPFプログラムの解放処理で、RCUの猶予期間を待たずに解放するため、解放済みメモリへの参照などの不具合が生じる脆弱性です。ローカルの低権限ユーザーによる操作が前提となります。KEVに掲載されています。",
+   "summary_ja": "Linuxカーネルのbpfにおけるreuseport用cBPFプログラムの解放処理で、RCUの猶予期間を待たずに解放するため、解放済みメモリへの参照などの不具合が生じる脆弱性です。ローカルの低権限ユーザーによる操作が前提となります。",
    "shard": "14"
   },
   {
@@ -479,7 +479,7 @@
    "kev_date_added": "2026-12-09",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142748",
    "epss_score": 0.9984,
-   "summary_ja": ".NET Frameworkのコード生成制御の不備（コードインジェクション）により、認証されていない攻撃者がネットワーク経由でコードを実行できる。KEV掲載済み。",
+   "summary_ja": ".NET Frameworkのコード生成制御の不備（コードインジェクション）により、認証されていない攻撃者がネットワーク経由でコードを実行できる。",
    "shard": "28"
   },
   {
@@ -493,7 +493,7 @@
    "kev_date_added": "2026-12-07",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145693",
    "epss_score": 0.30282,
-   "summary_ja": "Microsoft Exchange Serverのクロスサイトスクリプティングにより、認証されていない攻撃者がネットワーク経由でなりすましを行える。KEV掲載済み。",
+   "summary_ja": "Microsoft Exchange Serverのクロスサイトスクリプティングにより、認証されていない攻撃者がネットワーク経由でなりすましを行える。",
    "shard": "29"
   },
   {
@@ -507,7 +507,7 @@
    "kev_date_added": "2026-12-04",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934",
    "epss_score": 0.11676,
-   "summary_ja": "Azure API Managementの認可の不備により、認証されていない攻撃者がネットワーク経由で権限を昇格できる。KEV掲載済み。",
+   "summary_ja": "Azure API Managementの認可の不備により、認証されていない攻撃者がネットワーク経由で権限を昇格できる。",
    "shard": "30"
   },
   {
@@ -521,7 +521,7 @@
    "kev_date_added": "2026-11-20",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-76466",
    "epss_score": 0.02697,
-   "summary_ja": "Cisco Expressway Seriesのデータベースサービス機能の脆弱性により、未認証の遠隔攻撃者がroot権限で任意のOSコマンドを実行できる。永続Cookieの使用と、TLS検証モード時のクライアント証明書検証不足が原因。KEV掲載済み。",
+   "summary_ja": "Cisco Expressway Seriesのデータベースサービス機能の脆弱性により、未認証の遠隔攻撃者がroot権限で任意のOSコマンドを実行できる。永続Cookieの使用と、TLS検証モード時のクライアント証明書検証不足が原因。",
    "shard": "18"
   },
   {
@@ -535,7 +535,7 @@
    "kev_date_added": "2026-10-13",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-104935",
    "epss_score": 0.93096,
-   "summary_ja": "Ivanti Connect Secure（ICS）25.1.3.0未満のなりすましによる認証回避により、未認証の遠隔攻撃者が任意のコマンドを実行できる。22.7R2.14以前は影響を受けない。KEV掲載済み。",
+   "summary_ja": "Ivanti Connect Secure（ICS）25.1.3.0未満のなりすましによる認証回避により、未認証の遠隔攻撃者が任意のコマンドを実行できる。22.7R2.14以前は影響を受けない。",
    "shard": "07"
   },
   {
@@ -549,7 +549,7 @@
    "kev_date_added": "2026-09-18",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-39964",
    "epss_score": 0.01597,
-   "summary_ja": "Linuxカーネルのaf_algで、同一ソケットへの並行書き込みによりデータが予測不能に混在し、ソケット内部状態の不整合が生じる脆弱性です。ローカルの低権限ユーザーによる操作が前提となります。KEVに掲載されています。",
+   "summary_ja": "Linuxカーネルのaf_algで、同一ソケットへの並行書き込みによりデータが予測不能に混在し、ソケット内部状態の不整合が生じる脆弱性です。ローカルの低権限ユーザーによる操作が前提となります。",
    "shard": "28"
   },
   {
@@ -565,7 +565,7 @@
    "kev_date_added": "2026-08-18",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-55040",
    "epss_score": 0.69536,
-   "summary_ja": "Microsoft Office SharePointの弱い認証により、認証されていない攻撃者がネットワーク経由でセキュリティ機能を回避できる。KEV掲載済み。",
+   "summary_ja": "Microsoft Office SharePointの弱い認証により、認証されていない攻撃者がネットワーク経由でセキュリティ機能を回避できる。",
    "shard": "00"
   },
   {
@@ -581,7 +581,7 @@
    "kev_date_added": "2026-07-22",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-50522",
    "epss_score": 0.99163,
-   "summary_ja": "Microsoft Office SharePointの信頼できないデータのデシリアライゼーションにより、認証されていない攻撃者がネットワーク経由でコードを実行できる。KEV掲載済み。",
+   "summary_ja": "Microsoft Office SharePointの信頼できないデータのデシリアライゼーションにより、認証されていない攻撃者がネットワーク経由でコードを実行できる。",
    "shard": "26"
   },
   {
@@ -596,7 +596,7 @@
    "kev_date_added": "2026-05-26",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-48172",
    "epss_score": 0.18211,
-   "summary_ja": "LiteSpeedのユーザー向けcPanelプラグイン2.4.5未満で、Redisの有効化・無効化機能の処理不備により権限昇格（rootへの昇格の可能性）が可能な脆弱性で、2026年5月に実環境での悪用が確認されています。推奨される最低バージョンはcPanelプラグイン2.4.7およびWHMプラグイン5.3.1.0です。KEVに掲載されています。",
+   "summary_ja": "LiteSpeedのユーザー向けcPanelプラグイン2.4.5未満で、Redisの有効化・無効化機能の処理不備により権限昇格（rootへの昇格の可能性）が可能な脆弱性で、2026年5月に実環境での悪用が確認されています。推奨される最低バージョンはcPanelプラグイン2.4.7およびWHMプラグイン5.3.1.0です。",
    "shard": "12"
   },
   {
@@ -610,7 +610,7 @@
    "kev_date_added": "2024-08-07",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-36971",
    "epss_score": 0.02701,
-   "summary_ja": "Linuxカーネルの__dst_negative_advice()で、RCUルールに反した順序でキャッシュをクリアするためUse-After-Freeが生じる競合状態の脆弱性で、UDPソケットの使用で顕在化します。ローカルの低権限ユーザーによる操作が前提となります。KEVに掲載されています。",
+   "summary_ja": "Linuxカーネルの__dst_negative_advice()で、RCUルールに反した順序でキャッシュをクリアするためUse-After-Freeが生じる競合状態の脆弱性で、UDPソケットの使用で顕在化します。ローカルの低権限ユーザーによる操作が前提となります。",
    "shard": "11"
   }
  ]
