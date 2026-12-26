@@ -624,7 +624,7 @@
    "kev_date_added": "2024-05-01",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-7028",
    "epss_score": 0.95094,
-   "summary_ja": null,
+   "summary_ja": "GitLab CE/EEにおけるパスワードリセットメールの宛先検証不足の脆弱性です。ユーザーアカウントのパスワードリセットメールが、未検証のメールアドレスへ配送されるおそれがあります。影響を受けるのは16.1.6、16.2.9、16.3.7、16.4.5、16.5.6、16.6.4、16.7.2より前の各系列です。",
    "shard": "20"
   }
  ]
