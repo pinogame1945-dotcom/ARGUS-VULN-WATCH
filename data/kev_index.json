@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-26T04:02:20Z",
- "count": 41,
+ "updated_at": "2026-12-26T04:31:59Z",
+ "count": 42,
  "items": [
   {
    "cve_id": "CVE-2026-156442",
@@ -612,6 +612,20 @@
    "epss_score": 0.02701,
    "summary_ja": "Linuxカーネルの__dst_negative_advice()で、RCUルールに反した順序でキャッシュをクリアするためUse-After-Freeが生じる競合状態の脆弱性で、UDPソケットの使用で顕在化します。ローカルの低権限ユーザーによる操作が前提となります。",
    "shard": "11"
+  },
+  {
+   "cve_id": "CVE-2023-7028",
+   "vendor": "GitLab",
+   "products": [
+    "GitLab"
+   ],
+   "title": "Weak Password Recovery Mechanism for Forgotten Password in GitLab",
+   "cvss_score": 10,
+   "kev_date_added": "2024-05-01",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-7028",
+   "epss_score": 0.95094,
+   "summary_ja": null,
+   "shard": "20"
   }
  ]
 }
