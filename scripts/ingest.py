@@ -1238,9 +1238,50 @@ def write_kev_index(ledger):
         json.dump(index, f, ensure_ascii=False, indent=1)
 
 
+def write_mcss_both_index(ledger):
+    """MCSS V1・V2両方該当分だけの軽量索引 data/mcss_both_index.json。
+
+    KEV深掘りの対象が尽きたとき、深掘り対象選定（ChatGPT）が
+    MCSS両方該当の未深掘り項目を選べるようにするための索引。
+    深掘り公開済みを除き、公開日の新しい順に最大100件だけ載せる
+    （公開が進むと次の候補が繰り上がる）。判定ロジックは非公開側にあり、ここでは
+    結果JSON（mcss_badges.json / mcss_v2_badges.json）の積集合を
+    台帳情報と突き合わせるだけ。詳細は shard 番号の
+    data/ledger/NN.json を参照。
+    """
+    both = MCSS_BADGES & MCSS_V2_BADGES
+    rows = []
+    for it in ledger["items"]:
+        if it["cve_id"] not in both:
+            continue
+        num = int(it["cve_id"].rsplit("-", 1)[1])
+        rows.append({
+            "cve_id": it["cve_id"],
+            "vendor": it.get("vendor"),
+            "products": it.get("products"),
+            "title": it.get("title"),
+            "cvss_score": (it.get("cvss") or {}).get("score"),
+            "epss_score": (it.get("epss") or {}).get("score"),
+            "date_published": it.get("date_published"),
+            "kev_date_added": (it.get("kev") or {}).get("date_added"),
+            "deep_dive_published": it["cve_id"] in DEEP_DIVE,
+            "shard": f"{num % 32:02d}",
+        })
+    rows.sort(key=lambda r: (r["date_published"] or "", r["cve_id"]),
+              reverse=True)
+    unpublished = [r for r in rows if not r["deep_dive_published"]]
+    index = {"updated_at": ledger.get("updated_at"),
+             "count": len(rows), "unpublished_count": len(unpublished),
+             "items": unpublished[:100]}
+    with open(os.path.join(ROOT, "data", "mcss_both_index.json"), "w",
+              encoding="utf-8") as f:
+        json.dump(index, f, ensure_ascii=False, separators=(",", ":"))
+
+
 def write_outputs(ledger):
     save_ledger(ledger)
     write_kev_index(ledger)
+    write_mcss_both_index(ledger)
     with open(os.path.join(ROOT, "style.css"), "w", encoding="utf-8") as f:
         f.write(CSS)
     with open(INDEX_PATH, "w", encoding="utf-8") as f:
