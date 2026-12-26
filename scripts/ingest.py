@@ -423,6 +423,7 @@ def _nav(active):
 
 NAV = _nav("vuln")
 NAV_MCSS = _nav("mcss")
+ADSENSE_HEAD = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3943883617105663" crossorigin="anonymous"></script>'
 
 LICENCE = ("CVE data: Copyright &copy; The MITRE Corporation. CVE is a "
            "registered trademark of The MITRE Corporation. Used under the "
@@ -865,7 +866,7 @@ def render_index(ledger):
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>脆弱性情報 — ARGUS</title>
-<link rel="stylesheet" href="style.css"></head><body><main>{NAV}
+<link rel="stylesheet" href="style.css">{ADSENSE_HEAD}</head><body><main>{NAV}
 <h1>脆弱性速報台帳</h1>
 <p class="meta">台帳 {ledger['count']} 件／台帳更新 {html.escape(str(ledger.get('updated_at')))} (UTC)／出典 CVEProject/cvelistV5</p>
 <details class="about"><summary>この台帳について</summary>
@@ -1131,7 +1132,7 @@ def render_detail(it):
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(it['cve_id'])} — ARGUS 脆弱性情報</title>
-<link rel="stylesheet" href="../style.css"></head><body><main>{NAV}
+<link rel="stylesheet" href="../style.css">{ADSENSE_HEAD}</head><body><main>{NAV}
 <p class="sub"><a href="../index.html">← 一覧へ戻る</a></p>
 <h1>{esc(it['cve_id'])}{kev}</h1>
 <table>{table}</table>
@@ -1176,7 +1177,7 @@ def render_mcss_index(ledger):
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MCSS WATCH — ARGUS</title>
-<link rel="stylesheet" href="style.css"></head><body><main>{NAV_MCSS}
+<link rel="stylesheet" href="style.css">{ADSENSE_HEAD}</head><body><main>{NAV_MCSS}
 <h1>MCSS WATCH</h1>
 <p class="meta">{len(items)} 件／的中🎯 {len(MCSS_HITS)} 件（V1 {sum(1 for h in MCSS_HITS.values() if 'v1' in h)} 件・V2 {sum(1 for h in MCSS_HITS.values() if 'v2' in h)} 件）／台帳更新 {html.escape(str(ledger.get('updated_at')))} (UTC)／出典 CVEProject/cvelistV5</p>
 <details class="about"><summary>MCSSについて</summary>
