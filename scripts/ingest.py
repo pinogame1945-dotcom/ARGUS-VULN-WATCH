@@ -1011,7 +1011,9 @@ def deep_dive_block(it):
     d = DEEP_DIVE.get(it["cve_id"])
     if not d:
         return ""
-    return (f"<section class='deepdive'><h2>深掘り — KEV対応分析</h2>"
+    # KEV掲載項目は対応分析、MCSS両方該当などKEV未掲載項目は警戒分析。
+    heading = "深掘り — KEV対応分析" if it.get("kev") else "深掘り — 警戒分析"
+    return (f"<section class='deepdive'><h2>{heading}</h2>"
             f"{d.get('html', '')}</section>")
 
 
