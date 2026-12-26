@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T18:02:19Z",
+ "updated_at": "2026-12-26T00:04:05Z",
  "count": 41,
  "items": [
   {
@@ -12,7 +12,7 @@
    "cvss_score": 7.7,
    "kev_date_added": "2026-12-23",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-156442",
-   "epss_score": 0.00868,
+   "epss_score": 0.01143,
    "summary_ja": "Quantum CatDV Server 10.8.1未満において、認証済みユーザーがネットワーク経由で機密性と完全性を損なえる脆弱性です。2026年12月に実環境での悪用が確認されています。対策はCatDV Server 10.8.1以降への更新で、CVSSは7.7です。",
    "shard": "26"
   },
@@ -26,7 +26,7 @@
    "cvss_score": 9.1,
    "kev_date_added": "2026-12-23",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-156441",
-   "epss_score": 0.01404,
+   "epss_score": 0.01624,
    "summary_ja": "Quantum CatDV Server 10.8.1未満におけるユーザーアカウント作成の制限不備です。リモート攻撃者が管理者アカウントなどを作成し、認証済みアクセスを取得できるおそれがあり、2026年12月に実環境での悪用が確認されています。対策はCatDV Server 10.8.1以降への更新で、CVSSは9.1です。",
    "shard": "25"
   },
@@ -43,7 +43,7 @@
    "cvss_score": 8.7,
    "kev_date_added": "2026-12-23",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-144980",
-   "epss_score": 0.01172,
+   "epss_score": 0.01298,
    "summary_ja": "Six ApartのMovable Type、Movable Type Advanced、Movable Type Premium、Movable Type Premium Advanced Editionにおける、観測可能な差異（CWE-203）に関する脆弱性です。リモートの未認証攻撃者が機密情報を取得できるおそれがあります。影響を受けない版として9.3.3、9.0.13、8.8.9（Premium系は9.3.3と9.0.13）が示されています。",
    "shard": "20"
   },
@@ -61,7 +61,7 @@
    "cvss_score": 9.8,
    "kev_date_added": "2026-12-23",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-125615",
-   "epss_score": 0.74634,
+   "epss_score": 0.8246,
    "summary_ja": "Movable TypeおよびPowerCMSにおけるOSコマンドインジェクションの脆弱性です。リモートの未認証攻撃者がmt-wizard.cgiへ細工したリクエストを送ることで、任意のOSコマンドを実行できるおそれがあります。Movable Type系では9.3.2、9.0.12、8.8.8が影響なしとされ、CVSSは9.8です。",
    "shard": "15"
   },
@@ -75,7 +75,7 @@
    "cvss_score": 7,
    "kev_date_added": "2026-12-22",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145459",
-   "epss_score": 0.00574,
+   "epss_score": 0.01835,
    "summary_ja": "iOSおよびiPadOSで、バックアップ時にSQLiteデータベースを処理するフォルダの制限不備により、細工されたSQLiteデータベースの処理で任意コード実行につながる脆弱性です。iOS 27.3.1およびiPadOS 27.3.1で修正されており、iOS 27.3未満を対象とした高度な標的型攻撃で悪用された可能性が報告されています。",
    "shard": "19"
   },
@@ -89,7 +89,7 @@
    "cvss_score": 9.3,
    "kev_date_added": "2026-12-22",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-138442",
-   "epss_score": 0.02836,
+   "epss_score": 0.03128,
    "summary_ja": "ServiceNow AI Platformで、認証されていないユーザーがスクリプトのサンドボックス制限を回避して対象インスタンス上で任意のコードを実行できる脆弱性です。修正前に限定的な悪用が検知されており、ホスト型インスタンスには更新が適用済みで、自己ホスト型の顧客にも更新が提供されています。",
    "shard": "10"
   },
@@ -236,7 +236,7 @@
    "cvss_score": 10,
    "kev_date_added": "2026-12-16",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-120017",
-   "epss_score": 0.01303,
+   "epss_score": 0.01286,
    "summary_ja": "SAP NetWeaver AS ABAPおよびABAP PlatformのSAML2 Service Providerで、特定の構成において受信した認証アサーションの検証が不十分な脆弱性です。認証されていない攻撃者が細工したデータを送ることで認証を回避し、特権アカウントを含む任意のユーザーになりすましてシステム全体を侵害でき、影響が接続先のコンポーネントやシステムへ及ぶ可能性があります。",
    "shard": "17"
   },
