@@ -432,7 +432,8 @@ LICENCE = ("CVE data: Copyright &copy; The MITRE Corporation. CVE is a "
            "licence to reproduce, prepare derivative works of, publicly "
            "display, publicly perform, sublicense, and distribute CVE, "
            "provided MITRE's copyright designation and this licence are "
-           "reproduced in any copy.")
+           "reproduced in any copy. "
+           '<a href="/privacy.html">プライバシーポリシー</a>')
 
 
 SEV_JA = {"CRITICAL": "緊急", "HIGH": "高", "MEDIUM": "中",
