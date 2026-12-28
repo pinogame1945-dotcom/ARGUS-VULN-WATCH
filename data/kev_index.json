@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T16:02:32Z",
- "count": 45,
+ "updated_at": "2026-12-28T17:17:06Z",
+ "count": 55,
  "items": [
   {
    "cve_id": "CVE-2026-156442",
@@ -525,6 +525,43 @@
    "shard": "18"
   },
   {
+   "cve_id": "CVE-2026-124194",
+   "vendor": "Microsoft",
+   "products": [
+    "Microsoft 365 Apps for Enterprise",
+    "Microsoft Office LTSC 2021",
+    "Microsoft Office LTSC 2024"
+   ],
+   "title": "Microsoft Outlook Spoofing Vulnerability",
+   "cvss_score": 6.5,
+   "kev_date_added": "2026-11-10",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-124194",
+   "epss_score": 0.27802,
+   "summary_ja": null,
+   "shard": "02"
+  },
+  {
+   "cve_id": "CVE-2026-96951",
+   "vendor": "Microsoft",
+   "products": [
+    "Microsoft Edge (Chromium-based)",
+    "Outlook.com",
+    "Windows 10 Version 1607",
+    "Windows 10 Version 1809",
+    "Windows 10 Version 21H2",
+    "Windows 10 Version 22H2",
+    "Windows 11 version 23H2",
+    "Windows 11 Version 23H2"
+   ],
+   "title": "Windows Shell Security Feature Bypass Vulnerability",
+   "cvss_score": 8.8,
+   "kev_date_added": "2026-10-13",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-96951",
+   "epss_score": 0.14472,
+   "summary_ja": null,
+   "shard": "23"
+  },
+  {
    "cve_id": "CVE-2026-104935",
    "vendor": "Ivanti",
    "products": [
@@ -537,6 +574,22 @@
    "epss_score": 0.93096,
    "summary_ja": "Ivanti Connect Secure（ICS）25.1.3.0未満のなりすましによる認証回避により、未認証の遠隔攻撃者が任意のコマンドを実行できる。22.7R2.14以前は影響を受けない。",
    "shard": "07"
+  },
+  {
+   "cve_id": "CVE-2026-65660",
+   "vendor": "Microsoft",
+   "products": [
+    "Microsoft SharePoint Enterprise Server 2016",
+    "Microsoft SharePoint Server 2019",
+    "Microsoft SharePoint Server Subscription Edition"
+   ],
+   "title": "Microsoft SharePoint Server Remote Code Execution Vulnerability",
+   "cvss_score": 8.8,
+   "kev_date_added": "2026-09-25",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-65660",
+   "epss_score": 0.09852,
+   "summary_ja": null,
+   "shard": "28"
   },
   {
    "cve_id": "CVE-2025-39964",
@@ -553,6 +606,47 @@
    "shard": "28"
   },
   {
+   "cve_id": "CVE-2026-85880",
+   "vendor": "Microsoft",
+   "products": [
+    "Windows 10 Version 1607",
+    "Windows 10 Version 1809",
+    "Windows 10 Version 21H2",
+    "Windows 10 Version 22H2",
+    "Windows Server 2012",
+    "Windows Server 2012 (Server Core installation)",
+    "Windows Server 2012 R2",
+    "Windows Server 2012 R2 (Server Core installation)"
+   ],
+   "title": "Windows Advanced Local Procedure Call (ALPC) Elevation of Privilege Vulnerability",
+   "cvss_score": 7.8,
+   "kev_date_added": "2026-09-08",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-85880",
+   "epss_score": 0.05798,
+   "summary_ja": null,
+   "shard": "24"
+  },
+  {
+   "cve_id": "CVE-2026-81963",
+   "vendor": "Microsoft",
+   "products": [
+    "Windows 11 version 23H2",
+    "Windows 11 Version 23H2",
+    "Windows 11 Version 24H2",
+    "Windows 11 Version 25H2",
+    "Windows 11 version 26H1",
+    "Windows Server 2025",
+    "Windows Server 2025 (Server Core installation)"
+   ],
+   "title": "Windows Update Stack Elevation of Privilege Vulnerability",
+   "cvss_score": 7.8,
+   "kev_date_added": "2026-09-08",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-81963",
+   "epss_score": 0.09709,
+   "summary_ja": null,
+   "shard": "11"
+  },
+  {
    "cve_id": "CVE-2026-55040",
    "vendor": "Microsoft",
    "products": [
@@ -567,6 +661,27 @@
    "epss_score": 0.69536,
    "summary_ja": "Microsoft Office SharePointの弱い認証により、認証されていない攻撃者がネットワーク経由でセキュリティ機能を回避できる。",
    "shard": "00"
+  },
+  {
+   "cve_id": "CVE-2026-68820",
+   "vendor": "Microsoft",
+   "products": [
+    "Windows 10 Version 1607",
+    "Windows 10 Version 1809",
+    "Windows 10 Version 21H2",
+    "Windows 10 Version 22H2",
+    "Windows 11 version 23H2",
+    "Windows 11 Version 23H2",
+    "Windows 11 Version 24H2",
+    "Windows 11 Version 25H2"
+   ],
+   "title": "Windows Ancillary Function Driver for WinSock Elevation of Privilege Vulnerability",
+   "cvss_score": 7,
+   "kev_date_added": "2026-08-11",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-68820",
+   "epss_score": 0.08567,
+   "summary_ja": null,
+   "shard": "20"
   },
   {
    "cve_id": "CVE-2026-50522",
@@ -636,6 +751,62 @@
    "epss_score": 0.02467,
    "summary_ja": "Active Directory Federation Services（AD FS）にアクセス制御の粒度が不十分な脆弱性です。認証された攻撃者がローカルで権限を昇格できるおそれがあります。",
    "shard": "27"
+  },
+  {
+   "cve_id": "CVE-2026-56291",
+   "vendor": "balbooa.com",
+   "products": [
+    "balbooa.com Balbooa Forms extension for Joomla"
+   ],
+   "title": "Joomla Extension - balbooa.com - Unauthenticated file upload in Balbooa Forms extension < 2.4.1",
+   "cvss_score": 10,
+   "kev_date_added": "2026-07-10",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-56291",
+   "epss_score": 0.93205,
+   "summary_ja": null,
+   "shard": "03"
+  },
+  {
+   "cve_id": "CVE-2026-48939",
+   "vendor": "icagenda.com",
+   "products": [
+    "iCagenda extension for Joomla"
+   ],
+   "title": "Joomla Extension - icagenda.com - Remote Code Execution in iCaganda extension for Joomla < 4.0.8/3.9.15",
+   "cvss_score": 10,
+   "kev_date_added": "2026-07-10",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-48939",
+   "epss_score": 0.91809,
+   "summary_ja": null,
+   "shard": "11"
+  },
+  {
+   "cve_id": "CVE-2026-56290",
+   "vendor": "joomlack.fr",
+   "products": [
+    "JoomlaCK.fr Page Builder CK extension for Joomla"
+   ],
+   "title": "Joomla Extension - joomlack.fr - Unauthenticated file upload in Page Builder CK extension < 3.6.0",
+   "cvss_score": 10,
+   "kev_date_added": "2026-07-07",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-56290",
+   "epss_score": 0.85179,
+   "summary_ja": null,
+   "shard": "02"
+  },
+  {
+   "cve_id": "CVE-2026-48908",
+   "vendor": "joomshaper.net",
+   "products": [
+    "SP Page Builder extension for Joomla"
+   ],
+   "title": "Joomla Extension - joomshaper.com - Remote Code Execution in SP Pagebuilder extension for Joomla < 6.6.2",
+   "cvss_score": 10,
+   "kev_date_added": "2026-07-07",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-48908",
+   "epss_score": 0.88412,
+   "summary_ja": null,
+   "shard": "12"
   },
   {
    "cve_id": "CVE-2026-48172",
