@@ -1,7 +1,38 @@
 {
- "updated_at": "2026-12-28T21:02:24Z",
- "count": 55,
+ "updated_at": "2026-12-28T21:16:42Z",
+ "count": 57,
  "items": [
+  {
+   "cve_id": "CVE-2026-152654",
+   "vendor": "SonicWall",
+   "products": [
+    "SMA1000"
+   ],
+   "title": null,
+   "cvss_score": 9.8,
+   "kev_date_added": "2026-12-28",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152654",
+   "epss_score": 0.01991,
+   "summary_ja": "ファームウェア12.4.xを実行するSonicWall SMA 1000 Seriesアプライアンスの管理コンソールREST APIに、認証回避の脆弱性です。管理インターフェースに到達できる認証されていない遠隔の攻撃者がアプライアンス設定を読み取り、セキュリティ上重要な設定を変更できるおそれがあります。SSHに到達できるアプライアンスでは、基盤のオペレーティングシステムを掌握されるおそれもあります。",
+   "shard": "14"
+  },
+  {
+   "cve_id": "CVE-2026-139968",
+   "vendor": "JPCERT/CC",
+   "products": [
+    "Movable Type",
+    "Movable Type Advanced",
+    "Movable Type Premium",
+    "Movable Type Premium Advanced Edition"
+   ],
+   "title": null,
+   "cvss_score": 9.8,
+   "kev_date_added": "2026-12-28",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139968",
+   "epss_score": 0.02231,
+   "summary_ja": "Movable Type（Advanced／Premium等を含む）のコードインジェクション脆弱性で、リモートの未認証攻撃者が任意のPerlコードを実行できるおそれがあります。9.3.3、9.0.13、8.8.9は影響を受けない版として挙げられています。CVSSは9.8です。",
+   "shard": "00"
+  },
   {
    "cve_id": "CVE-2026-156442",
    "vendor": "Quantum",
