@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T21:16:28Z",
+ "updated_at": "2026-12-28T00:05:16Z",
  "count": 42,
  "items": [
   {
@@ -393,7 +393,7 @@
    "cvss_score": 5.3,
    "kev_date_added": "2026-12-16",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-45648",
-   "epss_score": 0.35464,
+   "epss_score": 0.36562,
    "summary_ja": "Apache TomcatでHTTPトレーラヘッダの解析が緩く、細工した不正なトレーラヘッダにより単一のリクエストを複数リクエストとして処理させることができ、リバースプロキシの背後ではリクエストスマグリングにつながる脆弱性です。各系統の修正版（11.0.0-M12、10.1.14、8.5.94以降など）への更新が推奨されています。",
    "shard": "16"
   },
