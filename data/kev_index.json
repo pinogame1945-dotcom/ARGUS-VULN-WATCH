@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T18:19:40Z",
+ "updated_at": "2026-12-28T18:32:39Z",
  "count": 55,
  "items": [
   {
@@ -537,7 +537,7 @@
    "kev_date_added": "2026-11-10",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-124194",
    "epss_score": 0.27802,
-   "summary_ja": null,
+   "summary_ja": "Microsoft Office Outlookに、危険な操作についてユーザーへ警告しない脆弱性です。認証されていない攻撃者がネットワーク経由でなりすましを行えるおそれがあります。",
    "shard": "02"
   },
   {
@@ -558,7 +558,7 @@
    "kev_date_added": "2026-10-13",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-96951",
    "epss_score": 0.14472,
-   "summary_ja": null,
+   "summary_ja": "Windows Shellにコマンド内の特殊要素の中和が不適切な、コマンドインジェクションの脆弱性です。認証されていない攻撃者がネットワーク経由でセキュリティ機能を回避できるおそれがあります。",
    "shard": "23"
   },
   {
@@ -588,7 +588,7 @@
    "kev_date_added": "2026-09-25",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-65660",
    "epss_score": 0.09852,
-   "summary_ja": null,
+   "summary_ja": "Microsoft Office SharePointにコード生成の制御が不適切な、コードインジェクションの脆弱性です。認証された攻撃者がネットワーク経由でコードを実行できるおそれがあります。",
    "shard": "28"
   },
   {
@@ -623,7 +623,7 @@
    "kev_date_added": "2026-09-08",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-85880",
    "epss_score": 0.05798,
-   "summary_ja": null,
+   "summary_ja": "Windows Advanced Local Procedure Call（ALPC）にヒープベースのバッファオーバーフローの脆弱性です。認証された攻撃者がローカルで権限を昇格できるおそれがあります。",
    "shard": "24"
   },
   {
@@ -643,7 +643,7 @@
    "kev_date_added": "2026-09-08",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-81963",
    "epss_score": 0.09709,
-   "summary_ja": null,
+   "summary_ja": "Windows Update Stackにファイルアクセス前のリンク解決が不適切な、リンクフォローイングの脆弱性です。認証された攻撃者がローカルで権限を昇格できるおそれがあります。",
    "shard": "11"
   },
   {
@@ -680,7 +680,7 @@
    "kev_date_added": "2026-08-11",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-68820",
    "epss_score": 0.08567,
-   "summary_ja": null,
+   "summary_ja": "Windows Ancillary Function Driver for WinSockに解放済みメモリの使用（Use After Free）の脆弱性です。認証された攻撃者がローカルで権限を昇格できるおそれがあります。",
    "shard": "20"
   },
   {
@@ -763,7 +763,7 @@
    "kev_date_added": "2026-07-10",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-56291",
    "epss_score": 0.93205,
-   "summary_ja": null,
+   "summary_ja": "Joomla拡張機能Balbooa Forms 2.4.1未満に、認証なしで任意のファイルをアップロードできる脆弱性です。実行可能ファイルをアップロードされ、リモートコード実行につながるおそれがあります。",
    "shard": "03"
   },
   {
@@ -777,7 +777,7 @@
    "kev_date_added": "2026-07-10",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-48939",
    "epss_score": 0.91809,
-   "summary_ja": null,
+   "summary_ja": "Joomla拡張機能iCagenda 4.0.8／3.9.15未満のファイル添付機能に、任意のファイルをアップロードできる脆弱性です。PHPコードをアップロードして実行されるおそれがあります。",
    "shard": "11"
   },
   {
@@ -791,7 +791,7 @@
    "kev_date_added": "2026-07-07",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-56290",
    "epss_score": 0.85179,
-   "summary_ja": null,
+   "summary_ja": "Joomla拡張機能Page Builder CK 3.6.0未満に、認証なしで任意のファイルをアップロードできる脆弱性です。実行可能ファイルをアップロードされ、リモートコード実行につながるおそれがあります。",
    "shard": "02"
   },
   {
@@ -805,7 +805,7 @@
    "kev_date_added": "2026-07-07",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-48908",
    "epss_score": 0.88412,
-   "summary_ja": null,
+   "summary_ja": "Joomla向けSP Page Builder 6.6.2未満に、認証なしで任意のファイルをアップロードできる脆弱性です。PHPコードをアップロードして実行されるおそれがあります。",
    "shard": "12"
   },
   {
