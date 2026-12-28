@@ -1,7 +1,21 @@
 {
- "updated_at": "2026-12-28T21:16:42Z",
- "count": 57,
+ "updated_at": "2026-12-28T21:32:04Z",
+ "count": 58,
  "items": [
+  {
+   "cve_id": "CVE-2026-155261",
+   "vendor": "Rocket Software",
+   "products": [
+    "Rocket Terminal Emulator Web Edition (RTE Web)"
+   ],
+   "title": "Rocket Terminal Emulator Web Edition (RTE Web) unauthenticated WebSocket",
+   "cvss_score": 7.2,
+   "kev_date_added": "2026-12-28",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155261",
+   "epss_score": 0.00584,
+   "summary_ja": "Rocket Terminal Emulator Web Edition（RTE Web）の10.*系全バージョンに、認証なしでWebSocket経由のTCP接続を行える脆弱性です。認証されていない遠隔の攻撃者が、脆弱なRTE Webアプリケーションから到達可能な任意のアドレスへ接続し、通常は到達できないネットワークやホストを列挙・接続できるおそれがあります。",
+   "shard": "29"
+  },
   {
    "cve_id": "CVE-2026-152654",
    "vendor": "SonicWall",
