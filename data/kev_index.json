@@ -597,7 +597,7 @@
    "kev_date_added": "2026-07-16",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-58644",
    "epss_score": 0.59698,
-   "summary_ja": null,
+   "summary_ja": "Microsoft Office SharePointに信頼できないデータのデシリアライゼーションの脆弱性です。認証されていない攻撃者がネットワーク経由でコードを実行できるおそれがあります。",
    "shard": "20"
   },
   {
@@ -613,7 +613,7 @@
    "kev_date_added": "2026-07-14",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-56164",
    "epss_score": 0.82005,
-   "summary_ja": null,
+   "summary_ja": "Microsoft Office SharePointに重要な機能に対する認証が欠落している脆弱性です。認証されていない攻撃者がネットワーク経由で権限を昇格できるおそれがあります。",
    "shard": "04"
   },
   {
@@ -634,7 +634,7 @@
    "kev_date_added": "2026-07-14",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-56155",
    "epss_score": 0.02467,
-   "summary_ja": null,
+   "summary_ja": "Active Directory Federation Services（AD FS）にアクセス制御の粒度が不十分な脆弱性です。認証された攻撃者がローカルで権限を昇格できるおそれがあります。",
    "shard": "27"
   },
   {
