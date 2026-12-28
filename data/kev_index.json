@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T15:47:06Z",
- "count": 42,
+ "updated_at": "2026-12-28T16:02:32Z",
+ "count": 45,
  "items": [
   {
    "cve_id": "CVE-2026-156442",
@@ -583,6 +583,59 @@
    "epss_score": 0.994,
    "summary_ja": "Microsoft Office SharePointの信頼できないデータのデシリアライゼーションにより、認証されていない攻撃者がネットワーク経由でコードを実行できる。",
    "shard": "26"
+  },
+  {
+   "cve_id": "CVE-2026-58644",
+   "vendor": "Microsoft",
+   "products": [
+    "Microsoft SharePoint Enterprise Server 2016",
+    "Microsoft SharePoint Server 2019",
+    "Microsoft SharePoint Server Subscription Edition"
+   ],
+   "title": "Microsoft SharePoint Remote Code Execution Vulnerability",
+   "cvss_score": 9.8,
+   "kev_date_added": "2026-07-16",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-58644",
+   "epss_score": 0.59698,
+   "summary_ja": null,
+   "shard": "20"
+  },
+  {
+   "cve_id": "CVE-2026-56164",
+   "vendor": "Microsoft",
+   "products": [
+    "Microsoft SharePoint Enterprise Server 2016",
+    "Microsoft SharePoint Server 2019",
+    "Microsoft SharePoint Server Subscription Edition"
+   ],
+   "title": "Microsoft SharePoint Server Elevation of Privilege Vulnerability",
+   "cvss_score": 5.3,
+   "kev_date_added": "2026-07-14",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-56164",
+   "epss_score": 0.82005,
+   "summary_ja": null,
+   "shard": "04"
+  },
+  {
+   "cve_id": "CVE-2026-56155",
+   "vendor": "Microsoft",
+   "products": [
+    "Windows 10 Version 1607",
+    "Windows 10 Version 1809",
+    "Windows Server 2012",
+    "Windows Server 2012 (Server Core installation)",
+    "Windows Server 2012 R2",
+    "Windows Server 2012 R2 (Server Core installation)",
+    "Windows Server 2016",
+    "Windows Server 2016 (Server Core installation)"
+   ],
+   "title": "Active Directory Federation Services Elevation of Privilege Vulnerability",
+   "cvss_score": 7.8,
+   "kev_date_added": "2026-07-14",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-56155",
+   "epss_score": 0.02467,
+   "summary_ja": null,
+   "shard": "27"
   },
   {
    "cve_id": "CVE-2026-48172",
