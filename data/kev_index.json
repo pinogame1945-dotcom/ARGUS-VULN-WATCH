@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T23:32:15Z",
+ "updated_at": "2026-12-29T00:04:19Z",
  "count": 58,
  "items": [
   {
@@ -57,7 +57,7 @@
    "cvss_score": 7.7,
    "kev_date_added": "2026-12-23",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-156442",
-   "epss_score": 0.01143,
+   "epss_score": 0.02174,
    "summary_ja": "Quantum CatDV Server 10.8.1未満において、認証済みユーザーがネットワーク経由で機密性と完全性を損なえる脆弱性です。2026年12月に実環境での悪用が確認されています。対策はCatDV Server 10.8.1以降への更新で、CVSSは7.7です。",
    "shard": "26"
   },
@@ -71,7 +71,7 @@
    "cvss_score": 9.1,
    "kev_date_added": "2026-12-23",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-156441",
-   "epss_score": 0.01624,
+   "epss_score": 0.03033,
    "summary_ja": "Quantum CatDV Server 10.8.1未満におけるユーザーアカウント作成の制限不備です。リモート攻撃者が管理者アカウントなどを作成し、認証済みアクセスを取得できるおそれがあり、2026年12月に実環境での悪用が確認されています。対策はCatDV Server 10.8.1以降への更新で、CVSSは9.1です。",
    "shard": "25"
   },
