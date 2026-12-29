@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T20:17:42Z",
+ "updated_at": "2026-12-29T20:32:20Z",
  "count": 77,
  "items": [
   {
@@ -1225,7 +1225,7 @@
    "kev_date_added": "2022-05-23",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2018-8589",
    "epss_score": 0.03376,
-   "summary_ja": null,
+   "summary_ja": "WindowsがWin32k.sysへの呼び出しを不適切に処理する権限昇格の脆弱性です。ログオン済みの攻撃者が細工したアプリケーションを実行すると、ローカルシステムの権限で任意のコードを実行し、システムを乗っ取れるおそれがあります。更新プログラムではWin32kへの呼び出しの処理が修正されています。",
    "shard": "13"
   },
   {
@@ -1242,7 +1242,7 @@
    "kev_date_added": "2022-03-03",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2018-8581",
    "epss_score": 0.72641,
-   "summary_ja": null,
+   "summary_ja": "Microsoft Exchange Serverに権限昇格の脆弱性です。中間者攻撃で認証要求をExchange Serverへ転送できると、攻撃者が他のExchangeユーザーを装えるおそれがあります。対策としてネットワークループバックアダプターでNTLM認証を有効化するレジストリ値の削除が必要で、今後の累積更新でも設定が正しく構成されます。",
    "shard": "05"
   }
  ]
