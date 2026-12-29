@@ -1,14 +1,15 @@
 {
- "updated_at": "2026-12-29T16:18:26Z",
+ "updated_at": "2026-12-29T16:32:26Z",
  "count": 75,
  "items": [
   {
    "cve_id": "CVE-2026-155261",
    "vendor": "Rocket Software",
    "products": [
-    "Rocket Terminal Emulator Web Edition (RTE Web)"
+    "Rocket Terminal Emulator Web Edition (RTE Web)",
+    "Rocket Web Deployment Manager (WDM)"
    ],
-   "title": "Rocket Terminal Emulator Web Edition (RTE Web) unauthenticated WebSocket",
+   "title": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) unauthenticated WebSocket proxy",
    "cvss_score": 7.2,
    "kev_date_added": "2026-12-28",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155261",
