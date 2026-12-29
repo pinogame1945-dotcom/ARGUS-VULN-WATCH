@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T22:29:49Z",
+ "updated_at": "2026-12-29T22:47:15Z",
  "count": 88,
  "items": [
   {
@@ -193,7 +193,7 @@
    "kev_date_added": "2026-12-18",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155117",
    "epss_score": 0.0057,
-   "summary_ja": null,
+   "summary_ja": "Mitel MiCollab 10.3（10.3.0.18）までのNuPoint Unified Messaging（NPM）コンポーネントには、外部から与えられた設定ファイルの検証不足による脆弱性です。ローカルアクセスを持つ認証済み攻撃者が、昇格した権限で任意コマンドを実行できるおそれがあります。2026年12月に実環境での悪用が確認されています。",
    "shard": "13"
   },
   {
@@ -207,7 +207,7 @@
    "kev_date_added": "2026-12-18",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155112",
    "epss_score": 0.03128,
-   "summary_ja": null,
+   "summary_ja": "Mitel MiCollab 10.3（10.3.0.18）までのAudio, Web and Video Conferencing（AWV）コンポーネントには、パラメーターの無害化不足によるコマンドインジェクションの脆弱性です。認証済み攻撃者がシステムの権限で任意コマンドを実行し、リモートコード実行に至るおそれがあります。2026年12月に実環境での悪用が確認されています。",
    "shard": "08"
   },
   {
@@ -221,7 +221,7 @@
    "kev_date_added": "2026-12-18",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155111",
    "epss_score": 0.01739,
-   "summary_ja": null,
+   "summary_ja": "Mitel MiCollab 10.3（10.3.0.18）までのAudio, Web and Video Conferencing（AWV）コンポーネントには、安全でないWebサーバー設定による脆弱性です。未認証攻撃者が事前に仕込まれた悪性コンテンツを実行させ、Webサーバーの権限で任意コードを実行できるおそれがあります。2026年12月に実環境での悪用が確認されています。",
    "shard": "07"
   },
   {
@@ -263,7 +263,7 @@
    "kev_date_added": "2026-12-18",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146888",
    "epss_score": 0.03843,
-   "summary_ja": null,
+   "summary_ja": "Mitel MiCollab 10.3（10.3.0.18）までのAudio, Web, and Video（AWV）会議コンポーネントには、パラメーターの無害化不足によるコマンドインジェクションの脆弱性です。進行中の会議通話IDを事前に知る未認証のリモート攻撃者が、システムの権限で任意コマンドを実行できるおそれがあります。2026年12月に実環境での悪用が確認されています。",
    "shard": "08"
   },
   {
@@ -277,7 +277,7 @@
    "kev_date_added": "2026-12-18",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146879",
    "epss_score": 0.01376,
-   "summary_ja": null,
+   "summary_ja": "Mitel MiCollab 10.3（10.3.0.18）までのAudio, Web and Video Conferencing（AWV）コンポーネントには、ハードコードされた認証情報の使用による脆弱性です。埋め込まれたサービスアカウント認証情報により、未認証のリモート攻撃者が会議機能へ不正アクセスし、会議の作成・予約や会議メタデータへのアクセスができるおそれがあります。2026年12月に実環境での悪用が確認されています。",
    "shard": "31"
   },
   {
@@ -292,7 +292,7 @@
    "kev_date_added": "2026-12-18",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146868",
    "epss_score": 0.02451,
-   "summary_ja": null,
+   "summary_ja": "Mitel MiCollabおよびMiVoice Business Solution Virtual Instance（MiVB SVI）のMiCollab Client Serviceには、アップロード内容の検証不足による任意ファイルアップロードの脆弱性です。認証済み攻撃者が細工したファイルを送るとWebサーバーの権限で任意コードを実行でき、機密情報へのアクセスや設定・データの改変、サービス妨害のおそれがあります。対象はMiCollab 10.3（10.3.0.18）までとMiVB SVI 2.1（2.1.0.9）までで、2026年12月に実環境での悪用が確認されています。",
    "shard": "20"
   },
   {
@@ -306,7 +306,7 @@
    "kev_date_added": "2026-12-18",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146859",
    "epss_score": 0.0556,
-   "summary_ja": null,
+   "summary_ja": "Mitel MiCollab 10.3（10.3.0.18）までのAudio, Web, and Video Conferencing（AWV）コンポーネントには、ユーザー制御入力の処理不足によるコマンドインジェクションの脆弱性です。管理者権限を持つ認証済み攻撃者がシステムの権限で任意コマンドを実行できるおそれがあります。2026年12月に実環境での悪用が確認されています。",
    "shard": "11"
   },
   {
@@ -320,7 +320,7 @@
    "kev_date_added": "2026-12-18",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146857",
    "epss_score": 0.01634,
-   "summary_ja": null,
+   "summary_ja": "Mitel MiCollab 10.3（10.3.0.18）までのAudio, Web and Video Conferencing（AWV）コンポーネントには、入力検証不足によるSQLインジェクションの脆弱性です。管理者権限を持つ認証済み攻撃者が、任意のOSコマンドを実行できるおそれがあります。2026年12月に実環境での悪用が確認されています。",
    "shard": "09"
   },
   {
