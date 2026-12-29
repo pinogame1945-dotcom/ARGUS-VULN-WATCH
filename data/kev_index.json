@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T18:20:31Z",
- "count": 75,
+ "updated_at": "2026-12-29T18:34:12Z",
+ "count": 77,
  "items": [
   {
    "cve_id": "CVE-2026-155261",
@@ -14,7 +14,7 @@
    "kev_date_added": "2026-12-28",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155261",
    "epss_score": 0.00584,
-   "summary_ja": "Rocket Terminal Emulator Web Edition（RTE Web）の10.*系全バージョンに、認証なしでWebSocket経由のTCP接続を行える脆弱性です。認証されていない遠隔の攻撃者が、脆弱なRTE Webアプリケーションから到達可能な任意のアドレスへ接続し、通常は到達できないネットワークやホストを列挙・接続できるおそれがあります。",
+   "summary_ja": "Rocket Terminal Emulator Web Edition（RTE Web）およびRocket Web Deployment Manager（WDM）に、認証されていないリモート攻撃者がWebSocket経由でTCP接続を任意のアドレス・ポートへ中継できる脆弱性です。攻撃者は本来到達できないネットワークやホストを列挙して接続できるおそれがあります。10.3.1.5で修正されています。",
    "shard": "29"
   },
   {
@@ -1207,6 +1207,43 @@
    "epss_score": 0.95094,
    "summary_ja": "GitLab CE/EEにおけるパスワードリセットメールの宛先検証不足の脆弱性です。ユーザーアカウントのパスワードリセットメールが、未検証のメールアドレスへ配送されるおそれがあります。影響を受けるのは16.1.6、16.2.9、16.3.7、16.4.5、16.5.6、16.6.4、16.7.2より前の各系列です。",
    "shard": "20"
+  },
+  {
+   "cve_id": "CVE-2018-8589",
+   "vendor": "Microsoft",
+   "products": [
+    "Windows 7",
+    "Windows 7 Service Pack 1",
+    "Windows Server 2008 R2 Service Pack 1",
+    "Windows Server 2008 R2 Service Pack 1 (Server Core installation)",
+    "Windows Server 2008 R2 Systems Service Pack 1",
+    "Windows Server 2008 Service Pack 2",
+    "Windows Server 2008 Service Pack 2 (Server Core installation)"
+   ],
+   "title": "Windows Win32k Elevation of Privilege Vulnerability",
+   "cvss_score": 7.8,
+   "kev_date_added": "2022-05-23",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2018-8589",
+   "epss_score": 0.03376,
+   "summary_ja": null,
+   "shard": "13"
+  },
+  {
+   "cve_id": "CVE-2018-8581",
+   "vendor": "Microsoft",
+   "products": [
+    "Microsoft Exchange Server 2010",
+    "Microsoft Exchange Server 2013",
+    "Microsoft Exchange Server 2016",
+    "Microsoft Exchange Server 2019"
+   ],
+   "title": "Microsoft Exchange Server Elevation of Privilege Vulnerability",
+   "cvss_score": 7.4,
+   "kev_date_added": "2022-03-03",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2018-8581",
+   "epss_score": 0.72641,
+   "summary_ja": null,
+   "shard": "05"
   }
  ]
 }
