@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T23:02:43Z",
- "count": 88,
+ "updated_at": "2026-12-29T23:16:37Z",
+ "count": 89,
  "items": [
   {
    "cve_id": "CVE-2026-52728",
@@ -1335,6 +1335,20 @@
    "epss_score": 0.11307,
    "summary_ja": "Desktop Window Managerに機密情報が権限のない者に公開される脆弱性です。認証済みの攻撃者がローカルで情報を開示できるおそれがあります。",
    "shard": "05"
+  },
+  {
+   "cve_id": "CVE-2025-23209",
+   "vendor": "craftcms",
+   "products": [
+    "cms"
+   ],
+   "title": "Potential RCE with a compromised security key in craft/cms",
+   "cvss_score": 8,
+   "kev_date_added": "2025-02-20",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-23209",
+   "epss_score": 0.23539,
+   "summary_ja": null,
+   "shard": "09"
   },
   {
    "cve_id": "CVE-2024-36971",
