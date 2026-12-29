@@ -1,7 +1,50 @@
 {
- "updated_at": "2026-12-29T21:02:14Z",
- "count": 77,
+ "updated_at": "2026-12-29T21:16:36Z",
+ "count": 84,
  "items": [
+  {
+   "cve_id": "CVE-2026-52728",
+   "vendor": "pluginsGLPI",
+   "products": [
+    "genericobject"
+   ],
+   "title": "GenericObject: Authenticated RCE via type-name substitution into generated locale PHP file",
+   "cvss_score": 8.9,
+   "kev_date_added": "2026-12-29",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-52728",
+   "epss_score": 0.00685,
+   "summary_ja": "GLPI用プラグインGenericObjectの2.12.0から2.14.14では、カスタムオブジェクトタイプ名が生成されるPHPロケールコードに安全にデータとして扱われずに組み込まれていました。オブジェクトタイプを更新できる認証済みユーザーがタイプ名を変更すると、サーバー上で実行されるPHPを注入できるおそれがあります。2.14.15で修正されています。",
+   "shard": "24"
+  },
+  {
+   "cve_id": "CVE-2026-161211",
+   "vendor": "validator",
+   "products": [
+    "validator",
+    "vnu-jar"
+   ],
+   "title": "Nu Html Checker: Remote code execution in the checker service through request-supplied schemas",
+   "cvss_score": 9.8,
+   "kev_date_added": "2026-12-29",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-161211",
+   "epss_score": 0.02955,
+   "summary_ja": "Nu Html Checker（vnu）の26.12.22未満のWebサービス配備では、schemaやpresetパラメーターで信頼できないスキーマの場所を受け付けていました。Schematronスキーマを処理する際、認証されていないリモート攻撃者がチェッカーサービスのアカウント権限でコマンドを実行したり、そのアカウントが読めるローカルファイルを漏えいさせたりできるおそれがあります。26.12.22で修正されています。",
+   "shard": "27"
+  },
+  {
+   "cve_id": "CVE-2020-15175",
+   "vendor": "glpi-project",
+   "products": [
+    "glpi"
+   ],
+   "title": "Unauthenticated File Deletion in GLPI",
+   "cvss_score": 7.4,
+   "kev_date_added": "2026-12-29",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2020-15175",
+   "epss_score": 0.69859,
+   "summary_ja": "GLPI 9.5.2未満では、pluginimage.send.phpエンドポイントのパラメーターを細工してfilesディレクトリの.htaccessファイルを削除できます。これにより/files/内の全ファイルやフォルダーを読み取れるようになり、ユーザーセッションやログなどの機密情報が漏えいするおそれがあります。9.5.2で修正されています。",
+   "shard": "07"
+  },
   {
    "cve_id": "CVE-2026-155261",
    "vendor": "Rocket Software",
@@ -166,6 +209,63 @@
    "epss_score": 0.00916,
    "summary_ja": "Linux向けAcronis Backup plugin for cPanel & WHM build 1.9.3.1039未満における、システムログ収集時の不適切な認可によるローカル権限昇格の脆弱性です。低権限のローカル攻撃者が権限を昇格できるおそれがあります。CVSSは8.8です。",
    "shard": "06"
+  },
+  {
+   "cve_id": "CVE-2026-146888",
+   "vendor": "Mitel",
+   "products": [
+    "MiCollab"
+   ],
+   "title": null,
+   "cvss_score": 9,
+   "kev_date_added": "2026-12-18",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146888",
+   "epss_score": 0.03843,
+   "summary_ja": null,
+   "shard": "08"
+  },
+  {
+   "cve_id": "CVE-2026-146879",
+   "vendor": "Mitel",
+   "products": [
+    "MiCollab"
+   ],
+   "title": null,
+   "cvss_score": 6.5,
+   "kev_date_added": "2026-12-18",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146879",
+   "epss_score": 0.01376,
+   "summary_ja": null,
+   "shard": "31"
+  },
+  {
+   "cve_id": "CVE-2026-146868",
+   "vendor": "Mitel",
+   "products": [
+    "MiCollab",
+    "MiVoice Business Solution Virtual Instance (MiVB SVI)"
+   ],
+   "title": null,
+   "cvss_score": 9.9,
+   "kev_date_added": "2026-12-18",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146868",
+   "epss_score": 0.02451,
+   "summary_ja": null,
+   "shard": "20"
+  },
+  {
+   "cve_id": "CVE-2026-146859",
+   "vendor": "Mitel",
+   "products": [
+    "MiCollab"
+   ],
+   "title": null,
+   "cvss_score": 7.2,
+   "kev_date_added": "2026-12-18",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146859",
+   "epss_score": 0.0556,
+   "summary_ja": null,
+   "shard": "11"
   },
   {
    "cve_id": "CVE-2026-133146",
