@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T00:04:19Z",
- "count": 58,
+ "updated_at": "2026-12-29T02:05:13Z",
+ "count": 75,
  "items": [
   {
    "cve_id": "CVE-2026-155261",
@@ -708,6 +708,27 @@
    "shard": "00"
   },
   {
+   "cve_id": "CVE-2026-33824",
+   "vendor": "Microsoft",
+   "products": [
+    "Windows 10 Version 1607",
+    "Windows 10 Version 1809",
+    "Windows 10 Version 21H2",
+    "Windows 10 Version 22H2",
+    "Windows 11 version 23H2",
+    "Windows 11 Version 23H2",
+    "Windows 11 Version 24H2",
+    "Windows 11 Version 25H2"
+   ],
+   "title": "Windows Internet Key Exchange (IKE) Service Extensions Remote Code Execution Vulnerability",
+   "cvss_score": 9.8,
+   "kev_date_added": "2026-08-18",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-33824",
+   "epss_score": 0.7825,
+   "summary_ja": null,
+   "shard": "00"
+  },
+  {
    "cve_id": "CVE-2026-68820",
    "vendor": "Microsoft",
    "products": [
@@ -854,6 +875,22 @@
    "shard": "12"
   },
   {
+   "cve_id": "CVE-2026-45659",
+   "vendor": "Microsoft",
+   "products": [
+    "Microsoft SharePoint Enterprise Server 2016",
+    "Microsoft SharePoint Server 2019",
+    "Microsoft SharePoint Server Subscription Edition"
+   ],
+   "title": "Microsoft SharePoint Remote Code Execution Vulnerability",
+   "cvss_score": 8.8,
+   "kev_date_added": "2026-07-01",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-45659",
+   "epss_score": 0.78913,
+   "summary_ja": null,
+   "shard": "27"
+  },
+  {
    "cve_id": "CVE-2026-48172",
    "vendor": "LiteSpeed Technologies",
    "products": [
@@ -867,6 +904,280 @@
    "epss_score": 0.18827,
    "summary_ja": "LiteSpeedのユーザー向けcPanelプラグイン2.4.5未満で、Redisの有効化・無効化機能の処理不備により権限昇格（rootへの昇格の可能性）が可能な脆弱性で、2026年5月に実環境での悪用が確認されています。推奨される最低バージョンはcPanelプラグイン2.4.7およびWHMプラグイン5.3.1.0です。",
    "shard": "12"
+  },
+  {
+   "cve_id": "CVE-2026-45498",
+   "vendor": "Microsoft",
+   "products": [
+    "Microsoft Defender Antimalware Platform"
+   ],
+   "title": "Microsoft Defender Denial of Service Vulnerability",
+   "cvss_score": 4,
+   "kev_date_added": "2026-05-20",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-45498",
+   "epss_score": 0.11121,
+   "summary_ja": null,
+   "shard": "26"
+  },
+  {
+   "cve_id": "CVE-2026-41091",
+   "vendor": "Microsoft",
+   "products": [
+    "Microsoft Malware Protection Engine"
+   ],
+   "title": "Microsoft Defender Elevation of Privilege Vulnerability",
+   "cvss_score": 7.8,
+   "kev_date_added": "2026-05-20",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-41091",
+   "epss_score": 0.08343,
+   "summary_ja": null,
+   "shard": "03"
+  },
+  {
+   "cve_id": "CVE-2026-42897",
+   "vendor": "Microsoft",
+   "products": [
+    "Microsoft Exchange Server 2016 Cumulative Update 23",
+    "Microsoft Exchange Server 2019 Cumulative Update 14",
+    "Microsoft Exchange Server 2019 Cumulative Update 15",
+    "Microsoft Exchange Server Subscription Edition RTM"
+   ],
+   "title": "Microsoft Exchange Server Spoofing Vulnerability",
+   "cvss_score": 8.1,
+   "kev_date_added": "2026-05-15",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-42897",
+   "epss_score": 0.8154,
+   "summary_ja": null,
+   "shard": "17"
+  },
+  {
+   "cve_id": "CVE-2026-32202",
+   "vendor": "Microsoft",
+   "products": [
+    "Windows 10 Version 1607",
+    "Windows 10 Version 1809",
+    "Windows 10 Version 21H2",
+    "Windows 10 Version 22H2",
+    "Windows 11 version 23H2",
+    "Windows 11 Version 23H2",
+    "Windows 11 Version 24H2",
+    "Windows 11 Version 25H2"
+   ],
+   "title": "Windows Shell Spoofing Vulnerability",
+   "cvss_score": 4.3,
+   "kev_date_added": "2026-04-28",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-32202",
+   "epss_score": 0.76973,
+   "summary_ja": null,
+   "shard": "10"
+  },
+  {
+   "cve_id": "CVE-2026-33825",
+   "vendor": "Microsoft",
+   "products": [
+    "Microsoft Defender Antimalware Platform"
+   ],
+   "title": "Microsoft Defender Elevation of Privilege Vulnerability",
+   "cvss_score": 7.8,
+   "kev_date_added": "2026-04-22",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-33825",
+   "epss_score": 0.06962,
+   "summary_ja": null,
+   "shard": "01"
+  },
+  {
+   "cve_id": "CVE-2026-32201",
+   "vendor": "Microsoft",
+   "products": [
+    "Microsoft SharePoint Enterprise Server 2016",
+    "Microsoft SharePoint Server 2019",
+    "Microsoft SharePoint Server Subscription Edition"
+   ],
+   "title": "Microsoft SharePoint Server Spoofing Vulnerability",
+   "cvss_score": 6.5,
+   "kev_date_added": "2026-04-14",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-32201",
+   "epss_score": 0.78766,
+   "summary_ja": null,
+   "shard": "09"
+  },
+  {
+   "cve_id": "CVE-2026-20963",
+   "vendor": "Microsoft",
+   "products": [
+    "Microsoft SharePoint Enterprise Server 2016",
+    "Microsoft SharePoint Server 2019",
+    "Microsoft SharePoint Server Subscription Edition"
+   ],
+   "title": "Microsoft SharePoint Remote Code Execution Vulnerability",
+   "cvss_score": 9.8,
+   "kev_date_added": "2026-03-18",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-20963",
+   "epss_score": 0.80974,
+   "summary_ja": null,
+   "shard": "03"
+  },
+  {
+   "cve_id": "CVE-2026-21533",
+   "vendor": "Microsoft",
+   "products": [
+    "Windows 10 Version 1607",
+    "Windows 10 Version 1809",
+    "Windows 10 Version 21H2",
+    "Windows 10 Version 22H2",
+    "Windows 11 version 23H2",
+    "Windows 11 Version 23H2",
+    "Windows 11 Version 24H2",
+    "Windows 11 Version 25H2"
+   ],
+   "title": "Windows Remote Desktop Services Elevation of Privilege Vulnerability",
+   "cvss_score": 7.8,
+   "kev_date_added": "2026-02-10",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-21533",
+   "epss_score": 0.04621,
+   "summary_ja": null,
+   "shard": "29"
+  },
+  {
+   "cve_id": "CVE-2026-21525",
+   "vendor": "Microsoft",
+   "products": [
+    "Windows 10 Version 1607",
+    "Windows 10 Version 1809",
+    "Windows 10 Version 21H2",
+    "Windows 10 Version 22H2",
+    "Windows 11 version 23H2",
+    "Windows 11 Version 23H2",
+    "Windows 11 Version 24H2",
+    "Windows 11 Version 25H2"
+   ],
+   "title": "Windows Remote Access Connection Manager Denial of Service Vulnerability",
+   "cvss_score": 6.2,
+   "kev_date_added": "2026-02-10",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-21525",
+   "epss_score": 0.05373,
+   "summary_ja": null,
+   "shard": "21"
+  },
+  {
+   "cve_id": "CVE-2026-21519",
+   "vendor": "Microsoft",
+   "products": [
+    "Windows 10 Version 1607",
+    "Windows 10 Version 1809",
+    "Windows 10 Version 21H2",
+    "Windows 10 Version 22H2",
+    "Windows 11 version 23H2",
+    "Windows 11 Version 23H2",
+    "Windows 11 Version 24H2",
+    "Windows 11 Version 25H2"
+   ],
+   "title": "Desktop Window Manager Elevation of Privilege Vulnerability",
+   "cvss_score": 7.8,
+   "kev_date_added": "2026-02-10",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-21519",
+   "epss_score": 0.02761,
+   "summary_ja": null,
+   "shard": "15"
+  },
+  {
+   "cve_id": "CVE-2026-21514",
+   "vendor": "Microsoft",
+   "products": [
+    "Microsoft 365 Apps for Enterprise",
+    "Microsoft Office LTSC 2021",
+    "Microsoft Office LTSC 2024",
+    "Microsoft Office LTSC for Mac 2021",
+    "Microsoft Office LTSC for Mac 2024"
+   ],
+   "title": "Microsoft Word Security Feature Bypass Vulnerability",
+   "cvss_score": 7.8,
+   "kev_date_added": "2026-02-10",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-21514",
+   "epss_score": 0.01977,
+   "summary_ja": null,
+   "shard": "10"
+  },
+  {
+   "cve_id": "CVE-2026-21513",
+   "vendor": "Microsoft",
+   "products": [
+    "Windows 10 Version 1607",
+    "Windows 10 Version 1809",
+    "Windows 10 Version 21H2",
+    "Windows 10 Version 22H2",
+    "Windows 11 version 23H2",
+    "Windows 11 Version 23H2",
+    "Windows 11 Version 24H2",
+    "Windows 11 Version 25H2"
+   ],
+   "title": "MSHTML Framework Security Feature Bypass Vulnerability",
+   "cvss_score": 8.8,
+   "kev_date_added": "2026-02-10",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-21513",
+   "epss_score": 0.15852,
+   "summary_ja": null,
+   "shard": "09"
+  },
+  {
+   "cve_id": "CVE-2026-21510",
+   "vendor": "Microsoft",
+   "products": [
+    "Windows 10 Version 1607",
+    "Windows 10 Version 1809",
+    "Windows 10 Version 21H2",
+    "Windows 10 Version 22H2",
+    "Windows 11 version 23H2",
+    "Windows 11 Version 23H2",
+    "Windows 11 Version 24H2",
+    "Windows 11 Version 25H2"
+   ],
+   "title": "Windows Shell Security Feature Bypass Vulnerability",
+   "cvss_score": 8.8,
+   "kev_date_added": "2026-02-10",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-21510",
+   "epss_score": 0.60568,
+   "summary_ja": null,
+   "shard": "06"
+  },
+  {
+   "cve_id": "CVE-2026-21509",
+   "vendor": "Microsoft",
+   "products": [
+    "Microsoft 365 Apps for Enterprise",
+    "Microsoft Office 2016",
+    "Microsoft Office 2019",
+    "Microsoft Office LTSC 2021",
+    "Microsoft Office LTSC 2024"
+   ],
+   "title": "Microsoft Office Security Feature Bypass Vulnerability",
+   "cvss_score": 7.8,
+   "kev_date_added": "2026-01-26",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-21509",
+   "epss_score": 0.73811,
+   "summary_ja": null,
+   "shard": "05"
+  },
+  {
+   "cve_id": "CVE-2026-20805",
+   "vendor": "Microsoft",
+   "products": [
+    "Windows 10 Version 1607",
+    "Windows 10 Version 1809",
+    "Windows 10 Version 21H2",
+    "Windows 10 Version 22H2",
+    "Windows 11 version 23H2",
+    "Windows 11 Version 23H2",
+    "Windows 11 Version 24H2",
+    "Windows 11 Version 25H2"
+   ],
+   "title": "Desktop Window Manager Information Disclosure Vulnerability",
+   "cvss_score": 5.5,
+   "kev_date_added": "2026-01-13",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-20805",
+   "epss_score": 0.11307,
+   "summary_ja": null,
+   "shard": "05"
   },
   {
    "cve_id": "CVE-2024-36971",
