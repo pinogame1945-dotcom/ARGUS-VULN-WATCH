@@ -725,7 +725,7 @@
    "kev_date_added": "2026-08-18",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-33824",
    "epss_score": 0.7825,
-   "summary_ja": null,
+   "summary_ja": "Windows IKE Extensionに二重解放（Double Free）の脆弱性です。認証されていない攻撃者がネットワーク経由でコードを実行できるおそれがあります。",
    "shard": "00"
   },
   {
@@ -887,7 +887,7 @@
    "kev_date_added": "2026-07-01",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-45659",
    "epss_score": 0.78913,
-   "summary_ja": null,
+   "summary_ja": "Microsoft Office SharePointに信頼できないデータのデシリアライゼーションの脆弱性です。認証済みの攻撃者がネットワーク経由でコードを実行できるおそれがあります。",
    "shard": "27"
   },
   {
@@ -916,7 +916,7 @@
    "kev_date_added": "2026-05-20",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-45498",
    "epss_score": 0.11121,
-   "summary_ja": null,
+   "summary_ja": "Microsoft Defenderにリソース消費が制御されない脆弱性です。認証されていない攻撃者がローカルでサービスを停止させるおそれがあります。",
    "shard": "26"
   },
   {
@@ -930,7 +930,7 @@
    "kev_date_added": "2026-05-20",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-41091",
    "epss_score": 0.08343,
-   "summary_ja": null,
+   "summary_ja": "Microsoft Defenderにファイルアクセス前のリンク解決が不適切（リンクフォロー）な脆弱性です。認証済みの攻撃者がローカルで権限を昇格できるおそれがあります。",
    "shard": "03"
   },
   {
@@ -947,7 +947,7 @@
    "kev_date_added": "2026-05-15",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-42897",
    "epss_score": 0.8154,
-   "summary_ja": null,
+   "summary_ja": "Microsoft Exchange Serverにクロスサイトスクリプティング（XSS）の脆弱性です。認証されていない攻撃者がネットワーク経由でなりすましを行えるおそれがあります。",
    "shard": "17"
   },
   {
@@ -968,7 +968,7 @@
    "kev_date_added": "2026-04-28",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-32202",
    "epss_score": 0.76973,
-   "summary_ja": null,
+   "summary_ja": "Windows Shellに保護メカニズムの不具合の脆弱性です。認証されていない攻撃者がネットワーク経由でなりすましを行えるおそれがあります。",
    "shard": "10"
   },
   {
@@ -982,7 +982,7 @@
    "kev_date_added": "2026-04-22",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-33825",
    "epss_score": 0.06962,
-   "summary_ja": null,
+   "summary_ja": "Microsoft Defenderにアクセス制御の粒度が不十分な脆弱性です。認証済みの攻撃者がローカルで権限を昇格できるおそれがあります。",
    "shard": "01"
   },
   {
@@ -998,7 +998,7 @@
    "kev_date_added": "2026-04-14",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-32201",
    "epss_score": 0.78766,
-   "summary_ja": null,
+   "summary_ja": "Microsoft Office SharePointに入力検証が不適切な脆弱性です。認証されていない攻撃者がネットワーク経由でなりすましを行えるおそれがあります。",
    "shard": "09"
   },
   {
@@ -1014,7 +1014,7 @@
    "kev_date_added": "2026-03-18",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-20963",
    "epss_score": 0.80974,
-   "summary_ja": null,
+   "summary_ja": "Microsoft Office SharePointに信頼できないデータのデシリアライゼーションの脆弱性です。認証されていない攻撃者がネットワーク経由でコードを実行できるおそれがあります。",
    "shard": "03"
   },
   {
@@ -1035,7 +1035,7 @@
    "kev_date_added": "2026-02-10",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-21533",
    "epss_score": 0.04621,
-   "summary_ja": null,
+   "summary_ja": "Windows Remote Desktopに権限管理が不適切な脆弱性です。認証済みの攻撃者がローカルで権限を昇格できるおそれがあります。",
    "shard": "29"
   },
   {
@@ -1056,7 +1056,7 @@
    "kev_date_added": "2026-02-10",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-21525",
    "epss_score": 0.05373,
-   "summary_ja": null,
+   "summary_ja": "Windows Remote Access Connection ManagerにNULLポインタ参照の脆弱性です。認証されていない攻撃者がローカルでサービスを停止させるおそれがあります。",
    "shard": "21"
   },
   {
@@ -1077,7 +1077,7 @@
    "kev_date_added": "2026-02-10",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-21519",
    "epss_score": 0.02761,
-   "summary_ja": null,
+   "summary_ja": "Desktop Window Managerに型の混同（Type Confusion）の脆弱性です。認証済みの攻撃者がローカルで権限を昇格できるおそれがあります。",
    "shard": "15"
   },
   {
@@ -1095,7 +1095,7 @@
    "kev_date_added": "2026-02-10",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-21514",
    "epss_score": 0.01977,
-   "summary_ja": null,
+   "summary_ja": "Microsoft Office Wordにセキュリティ判断で信頼できない入力に依存する脆弱性です。認証されていない攻撃者がローカルでセキュリティ機能を回避できるおそれがあります。",
    "shard": "10"
   },
   {
@@ -1116,7 +1116,7 @@
    "kev_date_added": "2026-02-10",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-21513",
    "epss_score": 0.15852,
-   "summary_ja": null,
+   "summary_ja": "MSHTML Frameworkに保護メカニズムの不具合の脆弱性です。認証されていない攻撃者がネットワーク経由でセキュリティ機能を回避できるおそれがあります。",
    "shard": "09"
   },
   {
@@ -1137,7 +1137,7 @@
    "kev_date_added": "2026-02-10",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-21510",
    "epss_score": 0.60568,
-   "summary_ja": null,
+   "summary_ja": "Windows Shellに保護メカニズムの不具合の脆弱性です。認証されていない攻撃者がネットワーク経由でセキュリティ機能を回避できるおそれがあります。",
    "shard": "06"
   },
   {
@@ -1155,7 +1155,7 @@
    "kev_date_added": "2026-01-26",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-21509",
    "epss_score": 0.73811,
-   "summary_ja": null,
+   "summary_ja": "Microsoft Officeにセキュリティ判断で信頼できない入力に依存する脆弱性です。認証されていない攻撃者がローカルでセキュリティ機能を回避できるおそれがあります。",
    "shard": "05"
   },
   {
@@ -1176,7 +1176,7 @@
    "kev_date_added": "2026-01-13",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-20805",
    "epss_score": 0.11307,
-   "summary_ja": null,
+   "summary_ja": "Desktop Window Managerに機密情報が権限のない者に公開される脆弱性です。認証済みの攻撃者がローカルで情報を開示できるおそれがあります。",
    "shard": "05"
   },
   {
