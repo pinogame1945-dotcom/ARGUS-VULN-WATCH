@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-30T20:17:31Z",
- "count": 93,
+ "updated_at": "2026-12-30T20:32:06Z",
+ "count": 95,
  "items": [
   {
    "cve_id": "CVE-2026-52728",
@@ -755,6 +755,34 @@
    "epss_score": 0.27802,
    "summary_ja": "Microsoft Office Outlookに、危険な操作についてユーザーへ警告しない脆弱性です。認証されていない攻撃者がネットワーク経由でなりすましを行えるおそれがあります。",
    "shard": "02"
+  },
+  {
+   "cve_id": "CVE-2026-109619",
+   "vendor": "PHP",
+   "products": [
+    "PHP"
+   ],
+   "title": "RCE via stale global state",
+   "cvss_score": 9.2,
+   "kev_date_added": "2026-10-26",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-109619",
+   "epss_score": 0.99999,
+   "summary_ja": null,
+   "shard": "19"
+  },
+  {
+   "cve_id": "CVE-2026-109618",
+   "vendor": "PHP",
+   "products": [
+    "PHP"
+   ],
+   "title": "RCE via OOM corruption",
+   "cvss_score": 9.2,
+   "kev_date_added": "2026-10-26",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-109618",
+   "epss_score": 0.99999,
+   "summary_ja": null,
+   "shard": "18"
   },
   {
    "cve_id": "CVE-2026-96951",
