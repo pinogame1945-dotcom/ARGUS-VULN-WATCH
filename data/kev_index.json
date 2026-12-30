@@ -1,7 +1,122 @@
 {
- "updated_at": "2026-12-30T21:02:26Z",
- "count": 95,
+ "updated_at": "2026-12-30T21:16:44Z",
+ "count": 103,
  "items": [
+  {
+   "cve_id": "CVE-2026-94182",
+   "vendor": "PaperCut",
+   "products": [
+    "PaperCut NG/MF"
+   ],
+   "title": "PaperCut NG/MF: Improper authorization in XMLRPC endpoint",
+   "cvss_score": 9.3,
+   "kev_date_added": "2026-12-30",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-94182",
+   "epss_score": 0.0076,
+   "summary_ja": "PaperCut NG/MFのXML-RPCシステムに、認証の弱さに関する脆弱性があります。状況によっては攻撃者が有効なトークンを取得し、制限された機能を悪用できるおそれがあります。",
+   "shard": "06"
+  },
+  {
+   "cve_id": "CVE-2026-160619",
+   "vendor": "PaperCut",
+   "products": [
+    "NG, MF"
+   ],
+   "title": null,
+   "cvss_score": 9.2,
+   "kev_date_added": "2026-12-30",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160619",
+   "epss_score": 0.01479,
+   "summary_ja": "PaperCut MFのデバイス連携機能が、状況によっては信頼できないデータをデシリアライズする脆弱性があります。ネットワークアクセスを持ち、細工したファイルを重要な場所に書き込める認証されていない攻撃者が、アプリケーションサーバーの権限で任意のコードを実行できるおそれがあります。",
+   "shard": "11"
+  },
+  {
+   "cve_id": "CVE-2026-160618",
+   "vendor": "PaperCut",
+   "products": [
+    "NG, MF"
+   ],
+   "title": "Scan destination validation",
+   "cvss_score": 5.9,
+   "kev_date_added": "2026-12-30",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160618",
+   "epss_score": 0.00613,
+   "summary_ja": "PaperCut MFが、外部API経由で送信されたスキャンジョブの宛先フォルダーを十分に検証していない脆弱性があります。フォルダーへのスキャンが設定されたサーバーでは、特権アクセスとAPIへのネットワークアクセスを持つ攻撃者が、アプリケーションサーバーアカウントが書き込める任意のフォルダーへ、内容を制御したファイルを書き込めるおそれがあります。",
+   "shard": "10"
+  },
+  {
+   "cve_id": "CVE-2026-160616",
+   "vendor": "PaperCut",
+   "products": [
+    "NG, MF"
+   ],
+   "title": "Configuration can be changed by non-privileged users",
+   "cvss_score": 7.1,
+   "kev_date_added": "2026-12-30",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160616",
+   "epss_score": 0.0054,
+   "summary_ja": "PaperCut MF/NGの外部APIが、すべての権限チェックを実施していない脆弱性があります。APIへのネットワークアクセスを持つ認証済みの非特権攻撃者が、制限された設定や連携設定を変更したり、セキュリティ制御を取り除いたりできるおそれがあります。",
+   "shard": "08"
+  },
+  {
+   "cve_id": "CVE-2026-149566",
+   "vendor": "VMware",
+   "products": [
+    "VMware vCenter",
+    "VMware Cloud Foundation (vCenter)",
+    "VMware Telco Cloud Platform (vCenter)",
+    "VMware Telco Cloud Infrastructure (vCenter)"
+   ],
+   "title": "VMware vCenter sendmail authenticated command-injection vulnerability",
+   "cvss_score": 7.2,
+   "kev_date_added": "2026-12-30",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-149566",
+   "epss_score": 0.01263,
+   "summary_ja": "VMware vCenterのsendmailワークフローに、認証済み攻撃者によるコマンドインジェクションの脆弱性があります。vCenterへのネットワークアクセスと管理者権限を持つ攻撃者が、vCenter上で任意のコマンドを実行できるおそれがあります。修正版は9.1.x.x向けの9.1.2.0100と8.0向けの8.0 U3nで、その他の対象製品についてはアドバイザリで対処方法が案内されています。",
+   "shard": "30"
+  },
+  {
+   "cve_id": "CVE-2026-13403",
+   "vendor": "Trellix",
+   "products": [
+    "Trellix HX Console"
+   ],
+   "title": null,
+   "cvss_score": 10,
+   "kev_date_added": "2026-12-30",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-13403",
+   "epss_score": 0.00679,
+   "summary_ja": "Trellix HX Console 10.0.5のPDF生成エンドポイントに、認証なしでアクセスできるサーバーサイドリクエストフォージェリ（SSRF）の脆弱性があります。任意のcodeクエリパラメータを渡すことで、認証されていないユーザーが任意のコマンドを実行できるおそれがあります。",
+   "shard": "27"
+  },
+  {
+   "cve_id": "CVE-2026-107105",
+   "vendor": "Trellix",
+   "products": [
+    "Trellix HX Console"
+   ],
+   "title": null,
+   "cvss_score": 9.2,
+   "kev_date_added": "2026-12-30",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107105",
+   "epss_score": 0.00798,
+   "summary_ja": "HX Console 10.0.5に、認証されていないリモート攻撃者が細工したデータを送ることで、アプリケーション全体の認可制御を回避できる脆弱性があります。これにより、セキュリティコンテンツ更新ディレクトリへ制限なく任意のファイルをアップロードできるおそれがあります。",
+   "shard": "01"
+  },
+  {
+   "cve_id": "CVE-2026-107101",
+   "vendor": "Trellix",
+   "products": [
+    "Trellix HX Console"
+   ],
+   "title": null,
+   "cvss_score": 9.2,
+   "kev_date_added": "2026-12-30",
+   "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107101",
+   "epss_score": 0.00808,
+   "summary_ja": "HX 10.0.5に、Hostヘッダーインジェクションによる認証回避の脆弱性があります。攻撃者が保護された情報を取得できるおそれがあります。",
+   "shard": "29"
+  },
   {
    "cve_id": "CVE-2026-52728",
    "vendor": "pluginsGLPI",
