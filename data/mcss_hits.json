@@ -1,1 +1,1 @@
-{"generated_at":"2026-12-29T18:27:27Z","count":2,"items":{"CVE-2026-139968":{"v2":{"judged_on":"2026-12-24","kev_on":"2026-12-28","days_before":4}},"CVE-2026-161211":{"v2":{"judged_on":"2026-12-28","kev_on":"2026-12-29","days_before":1}}}}
+{"generated_at":"2026-12-30T16:13:11Z","count":3,"items":{"CVE-2026-139968":{"v2":{"judged_on":"2026-12-24","kev_on":"2026-12-28","days_before":4}},"CVE-2026-160619":{"v2":{"judged_on":"2026-12-28","kev_on":"2026-12-30","days_before":2}},"CVE-2026-161211":{"v2":{"judged_on":"2026-12-28","kev_on":"2026-12-29","days_before":1}}}}
