@@ -723,7 +723,7 @@
    "kev_date_added": "2026-11-30",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-61500",
    "epss_score": 0.64275,
-   "summary_ja": null,
+   "summary_ja": "Rejetto HFS 3.0.0から3.2.0では、セッションCookieの署名鍵を暗号用途でないMath.random()から生成し、ログイン時に同じ生成器の出力を未認証クライアントへ開示します。遠隔の攻撃者がログイン応答を少し集めて生成器の状態を復元し、管理者セッションを偽造して完全な管理者アクセスやコード実行に至るおそれがあります。3.2.1未満が対象です。",
    "shard": "28"
   },
   {
@@ -1072,7 +1072,7 @@
    "kev_date_added": "2026-06-03",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-45247",
    "epss_score": 0.8471,
-   "summary_ja": null,
+   "summary_ja": "Mirasvit Full Page Cache Warmer for Magento 2の1.11.12未満にPHPオブジェクトインジェクションの脆弱性があります。未認証の攻撃者がCacheWarmer Cookieに細工したシリアライズ済みPHPオブジェクトを送り、unserialize()とMagento等のガジェットチェーンを悪用してサーバー上で任意コードを実行できるおそれがあります。",
    "shard": "31"
   },
   {
@@ -1148,7 +1148,7 @@
    "kev_date_added": "2026-04-30",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-41940",
    "epss_score": 0.98907,
-   "summary_ja": null,
+   "summary_ja": "WebPros cPanelおよびWHMの11.40より後のバージョンに、ログイン処理の認証回避の脆弱性があります。未認証の遠隔攻撃者がコントロールパネルへ不正にアクセスできるおそれがあります。",
    "shard": "20"
   },
   {
