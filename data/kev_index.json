@@ -1347,7 +1347,7 @@
    "kev_date_added": "2025-06-10",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-24016",
    "epss_score": 0.95672,
-   "summary_ja": null,
+   "summary_ja": "Wazuhサーバーの4.4.0から4.9.1未満には、安全でないデシリアライゼーションによるリモートコード実行の脆弱性です。DistributedAPIのリクエストやレスポンスに細工した辞書を注入できると、任意のPythonコードを評価させることができ、APIアクセスを持つ者や、構成によっては侵害されたエージェントからも悪用できるおそれがあります。4.9.1で修正されています。",
    "shard": "16"
   },
   {
@@ -1361,7 +1361,7 @@
    "kev_date_added": "2025-02-20",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-23209",
    "epss_score": 0.23539,
-   "summary_ja": null,
+   "summary_ja": "Craft CMSの4系および5系には、セキュリティキーが侵害されている場合にリモートコード実行につながる脆弱性です。未修正バージョンで侵害されたセキュリティキーを使用していると影響を受けます。Craft 5.5.8および4.13.8で修正されており、更新できない場合はセキュリティキーのローテーションが案内されています。",
    "shard": "09"
   },
   {
