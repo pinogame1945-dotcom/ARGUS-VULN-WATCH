@@ -882,7 +882,7 @@
    "kev_date_added": "2026-10-26",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-109619",
    "epss_score": 0.99999,
-   "summary_ja": null,
+   "summary_ja": "PHPにおいて、リクエストメモリを一時的に指すグローバル状態が正しくリセットされず、解放済みメモリを参照し続ける場合がある脆弱性です。後続のリクエストが初期化前の古い状態を読み取ったり分岐に使ったりすることで、リモートコード実行につながるおそれがあります。8.2.35、8.3.36、8.4.27、8.5.12より前の各版が影響を受けます。",
    "shard": "19"
   },
   {
@@ -896,7 +896,7 @@
    "kev_date_added": "2026-10-26",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-109618",
    "epss_score": 0.99999,
-   "summary_ja": null,
+   "summary_ja": "PHPにおいて、メモリ不足（OOM）時のlongjmpによる中断を一部の処理が適切に扱えず、リクエストメモリが未初期化のまま残る場合がある脆弱性です。後続のリクエストの後片付け処理がそのメモリを読み取ったり分岐に使ったりすることで、リモートコード実行につながるおそれがあります。8.2.35、8.3.36、8.4.27、8.5.12より前の各版が影響を受けます。",
    "shard": "18"
   },
   {
