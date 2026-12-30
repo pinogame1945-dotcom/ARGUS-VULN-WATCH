@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T23:32:07Z",
+ "updated_at": "2026-12-30T00:04:37Z",
  "count": 90,
  "items": [
   {
@@ -56,7 +56,7 @@
    "cvss_score": 7.2,
    "kev_date_added": "2026-12-28",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155261",
-   "epss_score": 0.00584,
+   "epss_score": 0.01396,
    "summary_ja": "Rocket Terminal Emulator Web Edition（RTE Web）およびRocket Web Deployment Manager（WDM）に、認証されていないリモート攻撃者がWebSocket経由でTCP接続を任意のアドレス・ポートへ中継できる脆弱性です。攻撃者は本来到達できないネットワークやホストを列挙して接続できるおそれがあります。10.3.1.5で修正されています。",
    "shard": "29"
   },
@@ -70,7 +70,7 @@
    "cvss_score": 9.8,
    "kev_date_added": "2026-12-28",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152654",
-   "epss_score": 0.01991,
+   "epss_score": 0.02665,
    "summary_ja": "ファームウェア12.4.xを実行するSonicWall SMA 1000 Seriesアプライアンスの管理コンソールREST APIに、認証回避の脆弱性です。管理インターフェースに到達できる認証されていない遠隔の攻撃者がアプライアンス設定を読み取り、セキュリティ上重要な設定を変更できるおそれがあります。SSHに到達できるアプライアンスでは、基盤のオペレーティングシステムを掌握されるおそれもあります。",
    "shard": "14"
   },
@@ -87,7 +87,7 @@
    "cvss_score": 9.8,
    "kev_date_added": "2026-12-28",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139968",
-   "epss_score": 0.02231,
+   "epss_score": 0.08812,
    "summary_ja": "Movable Type（Advanced／Premium等を含む）のコードインジェクション脆弱性で、リモートの未認証攻撃者が任意のPerlコードを実行できるおそれがあります。9.3.3、9.0.13、8.8.9は影響を受けない版として挙げられています。CVSSは9.8です。",
    "shard": "00"
   },
@@ -646,7 +646,7 @@
    "cvss_score": 8.1,
    "kev_date_added": "2026-12-10",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-105519",
-   "epss_score": 0.99906,
+   "epss_score": 0.98558,
    "summary_ja": "Microsoft Internet Information Services（IIS）のパス等価性解決の不備により、認証されていない攻撃者がネットワーク経由でコードを実行できる。",
    "shard": "15"
   },
