@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T22:46:27Z",
+ "updated_at": "2026-12-31T00:04:47Z",
  "count": 103,
  "items": [
   {
@@ -127,7 +127,7 @@
    "cvss_score": 8.9,
    "kev_date_added": "2026-12-29",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-52728",
-   "epss_score": 0.00685,
+   "epss_score": 0.02113,
    "summary_ja": "GLPI用プラグインGenericObjectの2.12.0から2.14.14では、カスタムオブジェクトタイプ名が生成されるPHPロケールコードに安全にデータとして扱われずに組み込まれていました。オブジェクトタイプを更新できる認証済みユーザーがタイプ名を変更すると、サーバー上で実行されるPHPを注入できるおそれがあります。2.14.15で修正されています。",
    "shard": "24"
   },
@@ -142,7 +142,7 @@
    "cvss_score": 9.8,
    "kev_date_added": "2026-12-29",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-161211",
-   "epss_score": 0.02955,
+   "epss_score": 0.06258,
    "summary_ja": "Nu Html Checker（vnu）の26.12.22未満のWebサービス配備では、schemaやpresetパラメーターで信頼できないスキーマの場所を受け付けていました。Schematronスキーマを処理する際、認証されていないリモート攻撃者がチェッカーサービスのアカウント権限でコマンドを実行したり、そのアカウントが読めるローカルファイルを漏えいさせたりできるおそれがあります。26.12.22で修正されています。",
    "shard": "27"
   },
@@ -156,7 +156,7 @@
    "cvss_score": 7.4,
    "kev_date_added": "2026-12-29",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2020-15175",
-   "epss_score": 0.69859,
+   "epss_score": 0.69753,
    "summary_ja": "GLPI 9.5.2未満では、pluginimage.send.phpエンドポイントのパラメーターを細工してfilesディレクトリの.htaccessファイルを削除できます。これにより/files/内の全ファイルやフォルダーを読み取れるようになり、ユーザーセッションやログなどの機密情報が漏えいするおそれがあります。9.5.2で修正されています。",
    "shard": "07"
   },
@@ -171,7 +171,7 @@
    "cvss_score": 7.2,
    "kev_date_added": "2026-12-28",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155261",
-   "epss_score": 0.01396,
+   "epss_score": 0.01601,
    "summary_ja": "Rocket Terminal Emulator Web Edition（RTE Web）およびRocket Web Deployment Manager（WDM）に、認証されていないリモート攻撃者がWebSocket経由でTCP接続を任意のアドレス・ポートへ中継できる脆弱性です。攻撃者は本来到達できないネットワークやホストを列挙して接続できるおそれがあります。10.3.1.5で修正されています。",
    "shard": "29"
   },
@@ -185,7 +185,7 @@
    "cvss_score": 9.8,
    "kev_date_added": "2026-12-28",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152654",
-   "epss_score": 0.02665,
+   "epss_score": 0.02702,
    "summary_ja": "ファームウェア12.4.xを実行するSonicWall SMA 1000 Seriesアプライアンスの管理コンソールREST APIに、認証回避の脆弱性です。管理インターフェースに到達できる認証されていない遠隔の攻撃者がアプライアンス設定を読み取り、セキュリティ上重要な設定を変更できるおそれがあります。SSHに到達できるアプライアンスでは、基盤のオペレーティングシステムを掌握されるおそれもあります。",
    "shard": "14"
   },
@@ -202,7 +202,7 @@
    "cvss_score": 9.8,
    "kev_date_added": "2026-12-28",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139968",
-   "epss_score": 0.08812,
+   "epss_score": 0.09362,
    "summary_ja": "Movable Type（Advanced／Premium等を含む）のコードインジェクション脆弱性で、リモートの未認証攻撃者が任意のPerlコードを実行できるおそれがあります。9.3.3、9.0.13、8.8.9は影響を受けない版として挙げられています。CVSSは9.8です。",
    "shard": "00"
   },
@@ -504,7 +504,7 @@
    "cvss_score": 9.1,
    "kev_date_added": "2026-12-16",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-41225",
-   "epss_score": 0.0086,
+   "epss_score": 0.00879,
    "summary_ja": "F5 BIG-IPのiControl RESTで、Manager以上の高い特権を持つ認証済み攻撃者が構成オブジェクトを作成して任意のコマンドを実行できる脆弱性です。",
    "shard": "09"
   },
@@ -1533,7 +1533,7 @@
    "cvss_score": 9.9,
    "kev_date_added": "2025-06-10",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-24016",
-   "epss_score": 0.95672,
+   "epss_score": 0.96321,
    "summary_ja": "Wazuhサーバーの4.4.0から4.9.1未満には、安全でないデシリアライゼーションによるリモートコード実行の脆弱性です。DistributedAPIのリクエストやレスポンスに細工した辞書を注入できると、任意のPythonコードを評価させることができ、APIアクセスを持つ者や、構成によっては侵害されたエージェントからも悪用できるおそれがあります。4.9.1で修正されています。",
    "shard": "16"
   },
@@ -1612,7 +1612,7 @@
    "cvss_score": 7.4,
    "kev_date_added": "2022-03-03",
    "kev_reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2018-8581",
-   "epss_score": 0.72641,
+   "epss_score": 0.72023,
    "summary_ja": "Microsoft Exchange Serverに権限昇格の脆弱性です。中間者攻撃で認証要求をExchange Serverへ転送できると、攻撃者が他のExchangeユーザーを装えるおそれがあります。対策としてネットワークループバックアダプターでNTLM認証を有効化するレジストリ値の削除が必要で、今後の累積更新でも設定が正しく構成されます。",
    "shard": "05"
   }
